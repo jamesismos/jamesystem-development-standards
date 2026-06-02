@@ -1,0 +1,10 @@
+README_DEV.md
+README_DEV.*
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+coverage/
