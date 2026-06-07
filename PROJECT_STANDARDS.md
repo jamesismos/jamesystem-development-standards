@@ -84,6 +84,27 @@ Priorize:
 - Formularios com labels reais
 - Performance percebida
 
+## Git E GitHub
+
+Todo projeto JAMESYSTEM e gerenciado via GitHub em `github.com:jamesismos/`.
+
+Acesso ao repositorio e feito via SSH key. Nao usar tokens nem credenciais no codigo.
+
+Acesso ja esta ativo:
+
+- Metodo: SSH
+- Permissao: Read/Write
+- Fingerprint: `SHA256:xORtyrnxiV+Lbn1bWUBQYLZteIT78EGrPUEIcjdCf1M`
+- Adicionado em: Jun 7, 2026
+
+Para novos projetos, configurar o remote:
+
+```bash
+git remote set-url origin git@github.com:jamesismos/nome-do-repo.git
+```
+
+Isso evita exposicao de tokens e padroniza o acesso entre todos os projetos.
+
 ## README_DEV
 
 Todo projeto deve ter `README_DEV.md` local e git-ignored quando o fluxo permitir.
