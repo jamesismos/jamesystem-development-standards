@@ -8,3 +8,16 @@ node_modules/
 dist/
 build/
 coverage/
+
+# Governanca e metodologia interna JAMESYSTEM — nao expor em repositorios publicos
+AGENTS_MASTER.md
+GOVERNANCE.md
+PROJECT_STANDARDS.md
+AGENTS.md
+branding_decision_legal_tools.md
+templates/
+agents/
+skills/
+memory/
+examples/
+.specs/
