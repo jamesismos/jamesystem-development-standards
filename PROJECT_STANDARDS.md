@@ -117,6 +117,14 @@ Ele deve ensinar:
 - Como rodar, testar e publicar
 - Onde ficam decisoes relevantes
 
+## Documentacao Interna
+
+Arquivos como `PROJECT_VISION.md`, `PRODUCT_MEMORY.md`, `DATABASE_SCHEMA.md`, `MODULES_CATALOG.md` e `DEVELOPMENT_PLAYBOOK.md` sao documentacao interna da JAMESYSTEM.
+
+Eles nao precisam ser commitados ou subidos ao repositorio.
+
+Em projetos open source, aplicar os padroes e metodos no codigo, mas nunca expor a documentacao interna.
+
 ## AI Development Best Practices
 
 ### Start Small
