@@ -1,32 +1,37 @@
 # Tools References
 
-## Tier S
+## Tier S+
 
 ### Seance
 
 Status: Adopted
-Categoria: Reversing / Analise
+Categoria: Context Engineering / Memoria
 URL: https://github.com/seance/seance
 
 Principios impactados:
-- Inspecao Profunda
-- Compreensao Total
-- Analise Estatica
+- Context Before Action
+- Contexto Correto > Prompt Gigante
+- Memoria Operacional
 
 Dominios impactados:
-- Reverse Engineering
-- Security Analysis
-- Binary Inspection
+- Context Engineering
+- Memory Systems
+- Long-term Projects
+- AI Governance
 
 Patterns impactados:
-- Static Analysis Pipeline
-- Disassembly as Interface
-- Control Flow Visualization
+- Context Loading
+- Context Prioritization
+- Context Compression
+- Context Retrieval
+- Context Validation
 
 Resumo:
-Ferramenta de analise estatica que demonstra como inspecao profunda gera compreensao total.
+Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que alimenta o modelo. Prompt < Context. A qualidade das decisoes depende da qualidade do contexto disponivel.
 
 ---
+
+## Tier S
 
 ### mini-swe-agent
 

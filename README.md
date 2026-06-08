@@ -43,6 +43,28 @@ Toda recomendacao deve priorizar:
 - Manter `README_DEV.md` local e git-ignored quando o fluxo permitir, explicando o que o site faz, como funciona e por que bibliotecas/decisoes tecnicas foram escolhidas.
 - Nao expor detalhes tecnicos internos na interface publica, salvo quando o usuario pedir uma area tecnica/admin.
 
+## Context Before Action
+
+A qualidade das decisoes depende da qualidade do contexto disponivel.
+
+Nunca executar uma tarefa relevante sem antes carregar o contexto minimo necessario para entende-la corretamente.
+
+Contexto correto > Prompt gigante.
+
+## Fluxo Obrigatorio
+
+1. Entender o projeto
+2. Entender a essencia
+3. Entender o dominio
+4. Ler documentacao do projeto
+5. Ler jamesystem-development-standards
+6. Identificar os dominios envolvidos
+7. Ativar apenas as referencias relevantes
+8. Criar especificacao
+9. Implementar
+10. Validar
+11. Registrar aprendizados
+
 ## Referencias
 
 A JAMESYSTEM mantem uma biblioteca de referencias utilizadas para evolucao continua dos padroes organizacionais.
