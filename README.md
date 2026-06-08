@@ -42,3 +42,23 @@ Toda recomendacao deve priorizar:
 - Em novos sites/apps do usuario, prever secao "Compre um cafe" com Pix `c23396a1-9c0e-4795-919e-d48e528074f2` e Bitcoin `bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz`, salvo quando houver restricao juridica, regulatoria ou de confianca do produto.
 - Manter `README_DEV.md` local e git-ignored quando o fluxo permitir, explicando o que o site faz, como funciona e por que bibliotecas/decisoes tecnicas foram escolhidas.
 - Nao expor detalhes tecnicos internos na interface publica, salvo quando o usuario pedir uma area tecnica/admin.
+
+## Referencias
+
+A JAMESYSTEM mantem uma biblioteca de referencias utilizadas para evolucao continua dos padroes organizacionais.
+
+As referencias nao sao adotadas automaticamente.
+
+Cada referencia e analisada, documentada e relacionada aos principios, dominios, patterns e skills afetados.
+
+Ver:
+references/
+
+## Governanca
+
+Mudancas neste repositorio devem ser tratadas como mudancas de padrao organizacional. Antes de alterar:
+
+- Entenda qual problema organizacional a mudanca resolve.
+- Verifique se o padrao vale para todos os projetos ou somente para uma categoria.
+- Registre exemplos praticos.
+- Evite regras vagas que nao orientam uma decisao real.
