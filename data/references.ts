@@ -581,9 +581,29 @@ export const references: Reference[] = [
     description: "Template para clonagem de sites com IA",
     tags: ["clonagem", "template", "benchmark"],
     keywords: ["ai cloner", "clonagem", "website", "site", "copiar", "replicar", "template", "benchmark", "comparar"]
+  },
+  {
+    id: "jamesystem-site",
+    name: "JAMESYSTEM",
+    url: "https://jamesystem.vercel.app/",
+    category: "Portfolio",
+    section: "JAMESYSTEM",
+    description: "JAMESYSTEM - produtos, aplicativos e softwares",
+    tags: ["portfolio", "produtos", "site oficial", "marca"],
+    keywords: ["jamesystem", "portfolio", "produtos", "apps", "software", "erp controll", "ponto facil", "skillsv", "onze vidas"]
+  },
+  {
+    id: "jamestech-site",
+    name: "JAMESTECH",
+    url: "https://jamestechbr.vercel.app/",
+    category: "Portfolio",
+    section: "JAMESTECH",
+    description: "JAMESTECH - empresa, servicos e consultoria",
+    tags: ["portfolio", "servicos", "site oficial", "empresa"],
+    keywords: ["jamestech", "portfolio", "empresa", "consultoria", "servicos", "negocios"]
   }
 ];
 
 export const sections = [
-  "CORE", "ERP", "MEMORIA", "UX", "IA", "INFRAESTRUTURA", "DADOS", "SEGURANCA", "SEO", "MIDIA", "OPEN-SOURCE", "ESPECIALIZADOS"
+  "CORE", "ERP", "MEMORIA", "UX", "IA", "INFRAESTRUTURA", "DADOS", "SEGURANCA", "SEO", "MIDIA", "OPEN-SOURCE", "ESPECIALIZADOS", "JAMESYSTEM", "JAMESTECH"
 ];
