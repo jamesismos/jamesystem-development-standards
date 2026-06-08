@@ -29,6 +29,7 @@ npm run build
 - UTF-8 em todo o stack: HTML meta charset, HTTP headers, banco de dados, arquivos de codigo.
 - PT-BR por padrao: `lang="pt-BR"`, datas em `DD/MM/YYYY`, moeda em `R$`, decimais com `,`.
 - Verificar `templates/ENCODING_LOCALE_CHECKLIST.md` antes de deploy.
+- Verificar `templates/DESIGN_PRINCIPLES.md` antes de qualquer decisao visual.
 
 ## Publicacao
 

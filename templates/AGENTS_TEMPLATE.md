@@ -18,6 +18,7 @@ Antes de alterar este projeto:
 - Prever "Compre um cafe" com dados de pagamento configurados internamente quando adequado ao produto.
 - Manter `README_DEV.md` local e git-ignored quando o fluxo permitir.
 - Nao expor stack ou detalhes internos na interface publica.
+- Nao criar interfaces que parecam geradas por IA. Priorizar identidade, clareza, proporcao, ritmo visual e refinamento sobre efeitos, animacoes ou tendencias temporarias.
 
 ## Especialistas
 

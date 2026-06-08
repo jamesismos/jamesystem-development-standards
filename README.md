@@ -34,6 +34,28 @@ Toda recomendacao deve priorizar:
 9. Monetizacao
 10. Eficiencia operacional
 
+## Identidade Visual e Anti-Vibe Design
+
+Todo produto da JAMESYSTEM deve possuir identidade visual propria.
+
+Autenticidade antes de tendencia. Um produto nao deve parecer uma variacao generica de um template SaaS.
+
+Toda interface deve possuir:
+
+- Identidade propria
+- Coerencia visual
+- Hierarquia clara
+- Refinamento proporcional ao produto
+
+Detalhes existem para reforcar a experiencia, nao para chamar atencao para si mesmos.
+
+Regra do Logo: se remover o logo, o usuario ainda reconhece que este produto e nosso?
+
+Se a resposta for nao, a identidade falhou.
+
+Ver:
+templates/DESIGN_PRINCIPLES.md
+
 ## Padroes Globais Recorrentes
 
 - **UTF-8 obrigatorio em tudo**: `<meta charset="UTF-8">` no HTML, `Content-Type: text/html; charset=utf-8` no HTTP, banco de dados com `utf8mb4`, arquivos salvos em UTF-8. Nunca usar Latin-1, ISO-8859-1 ou Windows-1252.
