@@ -125,6 +125,15 @@ Contexto correto > Prompt gigante.
 10. Validar
 11. Registrar aprendizados
 
+## Patterns
+
+Padroes de implementacao validados em projetos JAMESYSTEM.
+
+Cada pattern documenta uma solucao recorrente com contexto, estrutura, codigo exemplo e referencia de implementacao.
+
+Ver:
+patterns/
+
 ## Referencias
 
 A JAMESYSTEM mantem uma biblioteca de referencias em 4 niveis:
