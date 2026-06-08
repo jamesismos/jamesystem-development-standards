@@ -26,3 +26,4 @@ Referencias sao estudadas, avaliadas e transformadas em principios, dominios, pa
 - [operations.md](operations.md) - Fluxos, dados e infraestrutura operacional
 - [research.md](research.md) - Pesquisa, educacao e pensamento sistemico
 - [tools.md](tools.md) - Ferramentas, utilitarios e agents especializados
+- [os-product-ecosystem.md](os-product-ecosystem.md) - Pattern de apresentacao de produtos como sistema operacional
