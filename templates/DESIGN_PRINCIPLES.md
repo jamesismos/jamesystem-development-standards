@@ -94,6 +94,22 @@ Refinamento significa:
 - Mais intencao por elemento que sobra
 - Cada pixel justificado pela experiencia do usuario
 
+## Linguagem Direta
+
+Design nao e so visual. E texto tambem.
+
+Eufemismo corporativo e anti-design. O usuario percebe.
+
+Exemplos proibidos:
+- "Colaborador" → use **Funcionario**
+- "Desligamento" → use **Demissao**
+- "Ferramenta de precificacao" → use **Preco**
+- "Solucao integrada" → use o nome real do que faz
+
+O ERPCONTROLL baniu a palavra "colaborador" em 2026-06-08. Decisao de produto registrada como decisao de produto.
+
+**Regra: falar a lingua do usuario. Sem eufemismo. Sem corporativo. Portugues direto.**
+
 ## Anti-Patterns Proibidos
 
 | Anti-Pattern | Por que e proibido |
@@ -106,6 +122,7 @@ Refinamento significa:
 | Fonte Inter em tudo so porque e default | Tipografia e identidade, nao conveniencia |
 | Sombras enormes e difusas em cards | Cria poluicao visual, reduz hierarquia |
 | Icones genericos do mesmo pack em toda secao | Falta de curadoria, falta de personalidade |
+| "Colaborador" em vez de "Funcionario" | Eufemismo corporativo. Fale a lingua do usuario. |
 
 ## O Que Fazer Em vez Disso
 
@@ -129,6 +146,7 @@ Refinamento significa:
 - [ ] Em escala de cinza, a hierarquia ainda funciona
 - [ ] Nao ha 3 ou mais tendencias visuais do ano aplicadas simultaneamente
 - [ ] A interface nao poderia ser trocada por outro produto apenas mudando o texto
+- [ ] O texto usa linguagem direta, sem eufemismo corporativo (funcionario, nao colaborador)
 
 ## Frase Oficial
 

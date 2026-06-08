@@ -1,50 +1,64 @@
 # PRODUCT_MEMORY
 
-## Decisoes Atuais
+Este documento e a memoria oficial do produto.
 
-- Produto publico com linguagem simples.
-- Priorizar mobile.
-- Evitar promessas juridicas.
+Toda decisao aprovada deve ser registrada aqui. Nada importante deve existir apenas em conversa.
 
-## Usuarios
+## Regras de manutencao
 
-Exemplo: usuarios leigos, com urgencia, acessando principalmente pelo celular.
+- Sempre adicionar novas decisoes no topo da secao de decisoes.
+- Nunca apagar decisoes antigas sem registrar o motivo.
+- Quando uma decisao mudar, marcar a anterior como substituida.
+- Toda IA ou desenvolvedor deve ler este arquivo antes de alterar o projeto.
+- Ao fazer git pull, a IA deve reconstruir o contexto pelos arquivos versionados.
+- Nao registrar conversa bruta; registrar decisoes consolidadas, motivos, impacto e status.
 
-## Tom De Voz
+## Decisoes aprovadas
 
-Claro, direto, cauteloso e util.
+### DATA — TIPO: TITULO DA DECISAO
 
-## Regras De Conteudo
+Status: aprovada
 
-- Nao expor detalhes de stack na interface publica.
-- Explicar riscos e limitacoes quando o tema for juridico, financeiro ou de saude.
-- Usar exemplos concretos.
+Decisao:
+1. Descrever o que foi decidido em lista numerada.
+2. Cada item deve ser claro e acionavel.
+3. Explicar o porque da decisao.
 
-## Historico De Decisoes
+Impacto:
+- `arquivo/afetado.ts` — o que mudou
+- `outro/arquivo.tsx` — o que mudou
+- Migrations, variaveis de ambiente, configs afetadas
 
-| Data | Decisao | Motivo |
-| --- | --- | --- |
-| 2026-06-02 | Comecar com MVP estatico | Reduz custo e valida demanda |
+---
 
-## Decisoes De Marca
+## Exemplo real (padrao ERPCONTROLL)
 
-Use esta secao quando uma escolha de branding afetar confianca, conversao ou risco juridico.
+### 2026-06-08 — DECISAO DE PRODUTO: "Colaborador" proibido — usar "Funcionario"
 
-Exemplo para site juridico:
+Status: aprovada.
 
-```txt
-DECISAO
+Decisao:
+1. A palavra "colaborador" esta banida de toda a interface. Usar exclusivamente "funcionario".
+2. Motivo: "colaborador" e eufemismo corporativo. O sistema usa linguagem direta e profissional.
+3. Substituicao aplicada em todos os arquivos Web e Desktop.
 
-Este projeto nao exibira marca JamesTech no footer.
+Impacto:
+- `apps/web/app/e/[slug]/funcionarios/page.tsx` — todas as strings trocadas
+- `apps/web/lib/roles.ts` — role names atualizados
+- `renderer/renderer.js` — labels do desktop atualizados
+- `apps/web/components/Topbar.tsx` — menu de navegacao
 
-O site possui identidade propria e foco exclusivo na experiencia do usuario e na jornada de orientacao juridica.
+---
 
-A JamesTech podera citar este projeto em seu portfolio institucional, mas o projeto nao promovera diretamente os servicos da JamesTech.
+### 2026-06-08 — DECISAO TECNICA: Validações obrigatorias no cadastro
 
-Objetivo:
+Status: aprovada.
 
-- aumentar credibilidade
-- evitar mistura de marcas
-- manter foco na dor do usuario
-- fortalecer posicionamento juridico/informativo
-```
+Decisao:
+1. CPF/CNPJ: obrigatorio, com mascara automatica e validacao real do digito verificador.
+2. Email: validacao de formato regex (`/^[^\s@]+@[^\s@]+\.[^\s@]+$/`).
+3. Telefone: mascara automatica (XX) XXXXX-XXXX, minimo 10 digitos se preenchido.
+
+Impacto:
+- `apps/web/app/cadastro/page.tsx` — validacoes implementadas
+- `apps/web/lib/formatters.ts` — mascaras adicionadas
