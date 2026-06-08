@@ -582,25 +582,147 @@ export const references: Reference[] = [
     tags: ["clonagem", "template", "benchmark"],
     keywords: ["ai cloner", "clonagem", "website", "site", "copiar", "replicar", "template", "benchmark", "comparar"]
   },
+  // JAMESYSTEM
   {
     id: "jamesystem-site",
     name: "JAMESYSTEM",
     url: "https://jamesystem.vercel.app/",
     category: "Portfolio",
     section: "JAMESYSTEM",
-    description: "JAMESYSTEM - produtos, aplicativos e softwares",
+    description: "Site oficial JAMESYSTEM - produtos, aplicativos e softwares",
     tags: ["portfolio", "produtos", "site oficial", "marca"],
-    keywords: ["jamesystem", "portfolio", "produtos", "apps", "software", "erp controll", "ponto facil", "skillsv", "onze vidas"]
+    keywords: ["jamesystem", "portfolio", "produtos", "apps", "site"]
   },
+  {
+    id: "erp-controll",
+    name: "ERP Controll",
+    url: "https://jamesystem.vercel.app/",
+    category: "ERP",
+    section: "JAMESYSTEM",
+    description: "Sistema ERP empresarial completo - gestao de estoque, financeiro e operacoes",
+    tags: ["erp", "empresarial", "gestao", "financeiro", "estoque"],
+    keywords: ["erp controll", "controll", "erp", "sistema empresarial", "gestao", "empresa", "controle", "administracao"]
+  },
+  {
+    id: "ponto-facil",
+    name: "Ponto Facil",
+    url: "https://jamesystem.vercel.app/",
+    category: "RH",
+    section: "JAMESYSTEM",
+    description: "Sistema de ponto eletronico e gestao de jornada",
+    tags: ["ponto", "rh", "jornada", "horas", "trabalhista"],
+    keywords: ["ponto facil", "ponto eletronico", "batida de ponto", "jornada", "horas extras", "folha de ponto", "marcacao"]
+  },
+  {
+    id: "skillsv",
+    name: "SkillsV",
+    url: "https://jamesystem.vercel.app/",
+    category: "Educacao",
+    section: "JAMESYSTEM",
+    description: "Plataforma de skills e desenvolvimento profissional",
+    tags: ["skills", "educacao", "cursos", "carreira", "aprendizado"],
+    keywords: ["skillsv", "skills v", "habilidades", "competencias", "desenvolvimento", "capacitacao", "treinamento"]
+  },
+  {
+    id: "onze-vidas",
+    name: "Onze Vidas",
+    url: "https://jamesystem.vercel.app/",
+    category: "Social",
+    section: "JAMESYSTEM",
+    description: "Projeto social e comunitario Onze Vidas",
+    tags: ["social", "comunidade", "impacto", "solidariedade"],
+    keywords: ["onze vidas", "social", "comunitario", "projeto social", "solidariedade", "ajuda"]
+  },
+  {
+    id: "jamesystem-vaicomigo",
+    name: "VaiComigo",
+    url: "https://github.com/jamesismos/VaiComigo-",
+    category: "Mobilidade",
+    section: "JAMESYSTEM",
+    description: "APP de mobilidade urbana - compartilhamento de transporte",
+    tags: ["mobilidade", "transporte", "urbano", "app"],
+    keywords: ["vaicomigo", "vai comigo", "mobilidade", "transporte", "urbano", "carona", "compartilhamento"]
+  },
+  {
+    id: "jamesystem-vigiadeposto",
+    name: "Vigia de Posto",
+    url: "https://github.com/jamesismos/vigiadeposto",
+    category: "Utilidade",
+    section: "JAMESYSTEM",
+    description: "Monitoramento de precos de combustivel em postos",
+    tags: ["combustivel", "posto", "monitoramento", "preco", "app"],
+    keywords: ["vigia de posto", "combustivel", "gasolina", "etanol", "diesel", "preco", "posto de gasolina"]
+  },
+  {
+    id: "jamesystem-ifidie",
+    name: "IfIDie",
+    url: "https://github.com/jamesismos/IfIdie..",
+    category: "Utilidade",
+    section: "JAMESYSTEM",
+    description: "Plataforma de legado digital e ultimas vontades",
+    tags: ["legado", "digital", "testamento", "vontade"],
+    keywords: ["if i die", "se eu morrer", "legado", "digital", "testamento", "ultimas vontades", "heranca"]
+  },
+  // JAMESTECH
   {
     id: "jamestech-site",
     name: "JAMESTECH",
     url: "https://jamestechbr.vercel.app/",
     category: "Portfolio",
     section: "JAMESTECH",
-    description: "JAMESTECH - empresa, servicos e consultoria",
+    description: "JAMESTECH - empresa, servicos e consultoria de tecnologia",
     tags: ["portfolio", "servicos", "site oficial", "empresa"],
     keywords: ["jamestech", "portfolio", "empresa", "consultoria", "servicos", "negocios"]
+  },
+  {
+    id: "jamestech-calcular-rescisao",
+    name: "Calcular Minha Rescisao",
+    url: "https://jamestechbr.vercel.app/",
+    category: "Calculadora",
+    section: "JAMESTECH",
+    description: "Calculadora de rescisao trabalhista - CLT",
+    tags: ["calculo", "rescisao", "trabalhista", "clt", "direitos"],
+    keywords: ["calcular rescisao", "rescisao", "trabalhista", "clt", "demissao", "fgts", "ferias", "decimo terceiro", "calculo"]
+  },
+  {
+    id: "jamestech-calcular-inss",
+    name: "Calcular INSS",
+    url: "https://jamestechbr.vercel.app/",
+    category: "Calculadora",
+    section: "JAMESTECH",
+    description: "Calculadora de contribuicao INSS e aposentadoria",
+    tags: ["calculo", "inss", "aposentadoria", "previdencia", "contribuicao"],
+    keywords: ["calcular inss", "inss", "aposentadoria", "previdencia", "contribuicao", "beneficio", "salario"]
+  },
+  {
+    id: "jamestech-juros-abusivos",
+    name: "Tem Juros Abusivos?",
+    url: "https://jamestechbr.vercel.app/",
+    category: "Calculadora",
+    section: "JAMESTECH",
+    description: "Analise de juros abusivos em contratos e emprestimos",
+    tags: ["calculo", "juros", "abusivo", "financeiro", "emprestimo"],
+    keywords: ["juros abusivos", "juros", "abusivo", "emprestimo", "financiamento", "banco", "taxa", "analise"]
+  },
+  {
+    id: "jamestech-imc",
+    name: "Calculadora IMC",
+    url: "https://github.com/jamesismos/calculadora-top-imc",
+    category: "Calculadora",
+    section: "JAMESTECH",
+    description: "Calculadora de Indice de Massa Corporal (IMC)",
+    tags: ["calculo", "imc", "saude", "peso", "altura"],
+    keywords: ["calculadora imc", "imc", "indice de massa corporal", "peso", "altura", "saude", "obesidade"]
+  },
+  {
+    id: "jamestech-agenciawase",
+    name: "Agencia Wase",
+    url: "https://github.com/jamesismos/agenciawase",
+    category: "Landing Page",
+    section: "JAMESTECH",
+    description: "Landing page para agencia de design e marketing",
+    tags: ["landing page", "agencia", "design", "marketing"],
+    keywords: ["agencia wase", "agencia", "design", "marketing", "site", "landing page", "portfolio"]
   }
 ];
 

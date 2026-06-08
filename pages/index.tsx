@@ -57,15 +57,18 @@ export default function Home() {
         >
           TODOS
         </button>
-        {sections.map((sec) => (
-          <button
-            key={sec}
-            className={activeSection === sec ? 'section-btn active' : 'section-btn'}
-            onClick={() => setActiveSection(sec)}
-          >
-            {sec}
-          </button>
-        ))}
+        {sections.map((sec) => {
+          const brandClass = sec === 'JAMESYSTEM' ? 'brand-jamesystem' : sec === 'JAMESTECH' ? 'brand-jamestech' : '';
+          return (
+            <button
+              key={sec}
+              className={`section-btn ${brandClass} ${activeSection === sec ? 'active' : ''}`}
+              onClick={() => setActiveSection(sec)}
+            >
+              {sec}
+            </button>
+          );
+        })}
       </div>
 
       <div className="grid">
@@ -73,7 +76,7 @@ export default function Home() {
           <a key={ref.id} href={ref.url} target="_blank" rel="noopener noreferrer" className="card">
             <div className="card-header">
               <h3>{ref.name}</h3>
-              <span className="badge">{ref.section}</span>
+              <span className={`badge ${ref.section === 'JAMESYSTEM' ? 'brand-jamesystem' : ref.section === 'JAMESTECH' ? 'brand-jamestech' : ''}`}>{ref.section}</span>
             </div>
             <p className="desc">{ref.description}</p>
             <div className="tags">

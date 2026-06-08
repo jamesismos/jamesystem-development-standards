@@ -207,3 +207,47 @@ body {
   color: #555;
   font-size: 1rem;
 }
+
+/* Brand JAMESYSTEM */
+.brand-jamesystem.section-btn {
+  border-color: #f97316;
+  color: #f97316;
+}
+
+.brand-jamesystem.section-btn:hover {
+  background: rgba(249, 115, 22, 0.15);
+  color: #fb923c;
+}
+
+.brand-jamesystem.section-btn.active {
+  background: #f97316;
+  border-color: #f97316;
+  color: #fff;
+}
+
+.brand-jamesystem.badge {
+  background: rgba(249, 115, 22, 0.15);
+  color: #f97316;
+}
+
+/* Brand JAMESTECH */
+.brand-jamestech.section-btn {
+  border-color: #14b8a6;
+  color: #14b8a6;
+}
+
+.brand-jamestech.section-btn:hover {
+  background: rgba(20, 184, 166, 0.15);
+  color: #2dd4bf;
+}
+
+.brand-jamestech.section-btn.active {
+  background: #14b8a6;
+  border-color: #14b8a6;
+  color: #fff;
+}
+
+.brand-jamestech.badge {
+  background: rgba(20, 184, 166, 0.15);
+  color: #14b8a6;
+}
