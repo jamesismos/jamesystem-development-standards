@@ -4,9 +4,9 @@
 
 ### Seance
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Context Engineering / Memoria
-URL: https://github.com/seance/seance
+URL: github.com/seance/seance (INVALIDO - buscar URL real)
 
 Principios impactados:
 - Context Before Action
@@ -27,7 +27,7 @@ Patterns impactados:
 - Context Validation
 
 Resumo:
-Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que alimenta o modelo. Prompt < Context. A qualidade das decisoes depende da qualidade do contexto disponivel.
+Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que alimenta o modelo. Uma skill de Context Engineering que prioriza contexto sobre prompts gigantes. URL pendente de verificacao.
 
 ---
 
@@ -35,9 +35,10 @@ Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que ali
 
 ### mini-swe-agent
 
-Status: Adopted
+Status: Validated
 Categoria: Agent de Software
-URL: https://github.com/swe-agent/mini-swe-agent
+URL: https://github.com/SWE-agent/mini-swe-agent
+Stars: 5k | Lang: Python | License: MIT
 
 Principios impactados:
 - Automacao de Engenharia
@@ -55,15 +56,16 @@ Patterns impactados:
 - Test Suite Feedback
 
 Resumo:
-Agent especializado em resolver issues de software, provando que manutencao pode ser parcialmente automatizada.
+"O agente de 100 linhas que resolve issues do GitHub." Minimalista, sem ferramentas alem de bash, scores >74% no SWE-bench verified. Construido por Princeton & Stanford. Suporta local, docker/podman, singularity, todos os models via litellm. Filosofia: colocar o modelo (nao o scaffold) no centro da atencao.
 
 ---
 
 ### FlightGear
 
-Status: Adopted
+Status: Validated
 Categoria: Simulacao / Open Source
-URL: https://github.com/flightgear/flightgear
+URL: https://github.com/FlightGear/flightgear
+Stars: 754 | Lang: C++ | License: GPL-2.0
 
 Principios impactados:
 - Simulacao como Verificacao
@@ -81,7 +83,7 @@ Patterns impactados:
 - Community Governance
 
 Resumo:
-Projeto open source de longa duracao que prova que comunidade + visao clara superam recursos comerciais.
+Simulador de voo open source mantido ha 25+ anos por voluntarios. Usado por 40+ universidades, NASA e DARPA. Multiplataforma (Windows, macOS, Linux), cenario global, multiplayer online. Prova que comunidade + visao clara superam recursos comerciais.
 
 ---
 
@@ -89,27 +91,12 @@ Projeto open source de longa duracao que prova que comunidade + visao clara supe
 
 ### Prism Desktop
 
-Status: Evaluated
+Status: URL_PENDING (404)
 Categoria: Desktop / Cross-Platform
-URL: https://github.com/prism/prism-desktop
-
-Principios impactados:
-- Desktop Moderno
-- Cross-Platform Native
-- UI Consistency
-
-Dominios impactados:
-- Desktop Applications
-- UI Frameworks
-- Cross-Platform Development
-
-Patterns impactados:
-- Native Web Hybrid
-- Component Sharing
-- Platform Abstraction
+URL: github.com/prism/prism-desktop (INVALIDO - buscar URL real)
 
 Resumo:
-Framework desktop que busca conciliar performance nativa com desenvolvimento moderno.
+Framework desktop que busca conciliar performance nativa com desenvolvimento moderno. URL pendente de verificacao.
 
 ---
 
@@ -117,27 +104,12 @@ Framework desktop que busca conciliar performance nativa com desenvolvimento mod
 
 ### OpenCut
 
-Status: Monitored
+Status: URL_PENDING (404)
 Categoria: Video / Editacao
-URL: https://github.com/opencut/opencut
-
-Principios impactados:
-- Edicao como Codigo
-- Automacao de Midia
-- Versionamento de Video
-
-Dominios impactados:
-- Video Editing
-- Media Processing
-- Content Automation
-
-Patterns impactados:
-- Edit Script
-- Render Pipeline
-- Asset Management
+URL: github.com/opencut/opencut (INVALIDO - buscar URL real)
 
 Resumo:
-Editor de video open source que explora automacao e versionamento de conteudo visual.
+Editor de video open source que explora automacao e versionamento de conteudo visual. URL pendente de verificacao.
 
 ---
 

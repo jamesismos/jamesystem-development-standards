@@ -2,11 +2,12 @@
 
 ## Tier S
 
-### Harvard CS249r
+### Harvard CS249r (Machine Learning Systems)
 
-Status: Adopted
+Status: Validated
 Categoria: Pesquisa e Educacao
 URL: https://github.com/harvard-edge/cs249r_book
+Stars: 24.7k | Lang: Python | License: CC-BY-NC-SA 4.0 / MIT
 
 Principios impactados:
 - Systems Thinking
@@ -24,15 +25,16 @@ Patterns impactados:
 - Systematic Evaluation
 
 Resumo:
-Framework academico para pensar sistemas de ML como engenharia completa, nao apenas modelos.
+MIT Press textbook e curriculo integrado que ensina engenharia de AI como disciplina completa. Dois volumes com TinyTorch (build your own ML framework), labs interativos, kits de hardware, simulador MLSys.im e StaffML (entrevistas). Aborda desde single-machine ate warehouse-scale.
 
 ---
 
-### CAI (Computer-Assisted Intelligence)
+### CAI (Cybersecurity AI)
 
-Status: Adopted
+Status: Validated
 Categoria: Governanca e Observabilidade
-URL: https://github.com/AliasRobotics/CAI
+URL: https://github.com/aliasrobotics/cai
+Stars: 9k | Lang: Python | License: MIT
 
 Principios impactados:
 - Governanca
@@ -50,85 +52,44 @@ Patterns impactados:
 - Trust Boundary
 
 Resumo:
-Modelo de governanca para agents autonomos com foco em seguranca, observabilidade e avaliacao.
+Framework open-source leve para construir agents de ciberseguranca. Suporta 300+ modelos (OpenAI, Anthropic, DeepSeek, Ollama), tem ferramentas integradas de recon, exploit e escalacao de privilegios. Battle-tested em HackTheBox CTFs e bug bounties reais. Arquitetura baseada em agents com handoffs, patterns, tracing com Phoenix e guardrails contra prompt injection.
 
 ---
 
 ### OpenClaw Skills
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Skills Reutilizaveis
-URL: https://github.com/openclaw/skills
+URL: github.com/openclaw/skills (INVALIDO - buscar URL real)
 
 Principios impactados:
 - Reutilizacao
 - Modularidade
 - Contexto Operacional
 
-Dominios impactados:
-- Agent Skills
-- Workflows
-- Automation
-
-Patterns impactados:
-- Skill Composition
-- Context Injection
-- Tool Abstraction
-
 Resumo:
-Biblioteca de skills reutilizaveis para agents, provando que conhecimento operacional pode ser encapsulado.
+Biblioteca de skills reutilizaveis para agents, provando que conhecimento operacional pode ser encapsulado. URL pendente de verificacao.
 
 ---
 
 ### Application Skills
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Conhecimento Operacional
-URL: https://github.com/openclaw/application-skills
-
-Principios impactados:
-- Domain Knowledge as Code
-- Reutilizacao
-- Encapsulamento
-
-Dominios impactados:
-- Business Logic
-- Domain Modeling
-- Application Architecture
-
-Patterns impactados:
-- Domain Skill
-- Business Rule Engine
-- Knowledge Graph
+URL: github.com/openclaw/application-skills (INVALIDO - buscar URL real)
 
 Resumo:
-Demonstra que conhecimento de dominio pode ser transformado em skills reutilizaveis por agents.
+Demonstra que conhecimento de dominio pode ser transformado em skills reutilizaveis por agents. URL pendente de verificacao.
 
 ---
 
 ### MCP Toolbox
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Tool Layer
-URL: https://github.com/modelcontextprotocol/toolbox
+URL: github.com/modelcontextprotocol/toolbox (INVALIDO - buscar URL real)
 
-Principios impactados:
-- Desacoplamento
-- Tool Layer
-- Business Tools
-
-Dominios impactados:
-- Agent Tools
-- API Integration
-- Business Operations
-
-Patterns impactados:
-- Tool Registry
-- Capability Discovery
-- Resource Abstraction
-
-Resumo:
-Camada de ferramentas desacoplada que permite agents interagirem com sistemas de negocio sem acoplamento direto.
+Nota: Model Context Protocol existe em github.com/modelcontextprotocol (spec, servers, etc.), mas o repo "toolbox" nao foi encontrado.
 
 ---
 
@@ -136,35 +97,21 @@ Camada de ferramentas desacoplada que permite agents interagirem com sistemas de
 
 ### SuperClaude
 
-Status: Evaluated
+Status: URL_PENDING (404)
 Categoria: Framework de Agents
-URL: https://github.com/superclaude/superclaude
-
-Principios impactados:
-- Composicao de Agents
-- Workflow Orchestration
-- Human-in-the-Loop
-
-Dominios impactados:
-- Agent Orchestration
-- Task Decomposition
-- Multi-Agent Systems
-
-Patterns impactados:
-- Agent Chain
-- Supervisor Pattern
-- Feedback Loop
+URL: github.com/superclaude/superclaude (INVALIDO - buscar URL real)
 
 Resumo:
-Framework para orquestracao de agents com padroes de supervisao e decomposicao de tarefas.
+Framework para orquestracao de agents com padroes de supervisao e decomposicao de tarefas. URL pendente de verificacao.
 
 ---
 
 ### AI Agents for Beginners
 
-Status: Evaluated
+Status: Validated
 Categoria: Educacao
 URL: https://github.com/microsoft/ai-agents-for-beginners
+Stars: 66.7k | Lang: Jupyter Notebook | License: MIT
 
 Principios impactados:
 - Democratizacao
@@ -182,7 +129,7 @@ Patterns impactados:
 - Planning Patterns
 
 Resumo:
-Material didatico da Microsoft sobre construcao de agents, util para nivelamento de conhecimento.
+Curso da Microsoft com 16 licoes cobrindo todos os fundamentos de AI Agents. Inclui Agentic RAG, Multi-Agent, Context Engineering, Metacognition, Browser Use, Planning, Tool Use, e Agent Memory. Multi-lingua (50+ idiomas).
 
 ---
 
@@ -190,27 +137,12 @@ Material didatico da Microsoft sobre construcao de agents, util para nivelamento
 
 ### GENesis-AGI
 
-Status: Monitored
+Status: URL_PENDING (404)
 Categoria: Autonomous Systems
-URL: https://github.com/genesis-agi/genesis
-
-Principios impactados:
-- Autonomy
-- Self-Evolution
-- Goal Decomposition
-
-Dominios impactados:
-- Autonomous Agents
-- Self-Improvement
-- Long-horizon Tasks
-
-Patterns impactados:
-- Recursive Planning
-- Self-Evaluation
-- Goal Tree
+URL: github.com/genesis-agi/genesis (INVALIDO - buscar URL real)
 
 Resumo:
-Framework experimental para agentes autonomos com capacidade de autodesenvolvimento.
+Framework experimental para agentes autonomos com capacidade de autodesenvolvimento. URL pendente de verificacao.
 
 ---
 

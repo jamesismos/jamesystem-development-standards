@@ -1,89 +1,145 @@
 # Repositorios e Aplicabilidade
 
+Legenda de Status:
+
+- `VALID` = URL confirmada, repositorio acessado
+- `404` = URL atual retorna 404, precisa correcao
+- `NO_URL` = Sem URL cadastrada, necessario pesquisar
+
+---
+
 ## Tier S+ (Mudaram a forma da JAMESYSTEM pensar)
 
-| Repositorio | Aplicabilidade |
-| --- | --- |
-| **Harvard CS249r** | Pensamento sistemico, trade-offs, arquitetura, engenharia. Usar em qualquer projeto. |
-| **Filipe Deschamps** | Simplicidade, pragmatismo, evitar overengineering. Usar em qualquer projeto. |
-| **CAI** | Governanca, observabilidade, avaliacao. Usar em IA, automacao, sistemas complexos. |
-| **Stirrup** | Benchmark, avaliacao, medicao. Usar em escolha tecnologica, IA, comparacoes. |
-| **ModernWMS** | Operacoes, fluxos operacionais, estoque. Usar em ERP, sistemas empresariais. |
-| **Isoflow** | Fluxogramas, processos, mapeamento operacional. Usar em ERP, workflow, automacao. |
-| **Databasus** | Modelagem da informacao, dados. Usar em banco de dados, ERP, analytics. |
-| **Firefly III** | Dominio financeiro, contabilidade, fluxo financeiro. Usar em financeiro, ERP, controle financeiro. |
-| **MCP Toolbox** | Tool Layer, Business Tools, integracoes IA. Usar em IA, ERP, integracoes. |
-| **OpenClaw Skills** | Skills reutilizaveis. Usar ao criar skills, processos. |
-| **Application Skills** | Capacidades reutilizaveis. Usar ao criar biblioteca de skills. |
-| **Runtipi** | Self-hosting, independencia tecnologica. Usar em infraestrutura, plataformas pessoais. |
-| **mini-swe-agent** | Automacao de engenharia, issue-to-patch. Usar em manutencao, bug fixing, code review. |
-| **FlightGear** | Longevidade, projetos de decadas. Usar em projetos de longo prazo, sustentabilidade open source. |
-| **Seance** | Context Engineering, memoria, contexto. Usar em projetos longos, IA, governanca. |
+| # | Repositorio | Status | Stars | URL | Aplicabilidade |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Harvard CS249r** | VALID | 24.7k | https://github.com/harvard-edge/cs249r_book | Pensamento sistemico, trade-offs, arquitetura, engenharia. Usar em qualquer projeto. |
+| 2 | **Filipe Deschamps** | VALID | -- | https://medium.com/@filipedeschamps | Simplicidade, pragmatismo, evitar overengineering. Usar em qualquer projeto. |
+| 3 | **CAI (Cybersecurity AI)** | VALID | 9k | https://github.com/aliasrobotics/cai | Governanca, observabilidade, avaliacao. Usar em IA, automacao, sistemas complexos. |
+| 4 | **Stirrup** | 404 | -- | github.com/stirrup/stirrup (buscar URL real) | Benchmark, avaliacao, medicao. Usar em escolha tecnologica. |
+| 5 | **ModernWMS** | VALID | 1.5k | https://github.com/fjykTec/ModernWMS | Operacoes, fluxos operacionais, estoque. Usar em ERP. |
+| 6 | **Isoflow** | 404 | -- | github.com/isoflow/isoflow (buscar URL real) | Fluxogramas, processos, mapeamento operacional. |
+| 7 | **Databasus** | VALID | 7.2k | https://github.com/databasus/databasus | Modelagem da informacao, dados, backup. Usar em banco de dados, ERP. |
+| 8 | **Firefly III** | VALID | 23.7k | https://github.com/firefly-iii/firefly-iii | Dominio financeiro, contabilidade, fluxo financeiro. |
+| 9 | **MCP Toolbox** | 404 | -- | github.com/modelcontextprotocol/toolbox (buscar URL real) | Tool Layer, Business Tools, integracoes IA. |
+| 10 | **OpenClaw Skills** | 404 | -- | github.com/openclaw/skills (buscar URL real) | Skills reutilizaveis. |
+| 11 | **Application Skills** | 404 | -- | github.com/openclaw/application-skills (buscar URL real) | Capacidades reutilizaveis. |
+| 12 | **Runtipi** | VALID | 9.5k | https://github.com/runtipi/runtipi | Self-hosting, independencia tecnologica. |
+| 13 | **mini-swe-agent** | VALID | 5k | https://github.com/SWE-agent/mini-swe-agent | Automacao de engenharia, issue-to-patch. |
+| 14 | **FlightGear** | VALID | 754 | https://github.com/FlightGear/flightgear | Longevidade, projetos de decadas. |
+| 15 | **Seance** | 404 | -- | github.com/seance/seance (buscar URL real) | Context Engineering, memoria, contexto. |
+
+---
 
 ## Tier A (Fortemente recomendados)
 
-| Repositorio | Aplicabilidade |
-| --- | --- |
-| **SuperClaude** | Especialistas dinamicos. Usar em orquestracao de agents, workflows. |
-| **AI Agents for Beginners** | Fundamentos. Usar para nivelamento de conhecimento. |
-| **Memoh** | Memoria organizacional. Usar em gestao de conhecimento. |
-| **Memanto** | Memoria persistente. Usar em agent memory, contexto entre sessoes. |
-| **Kwipu** | Knowledge Graph, relacionamentos. Usar em analytics, exploracao de dados. |
-| **Prism Desktop** | Desktop profissional, instaladores. Usar em aplicacoes desktop. |
-| **Traccar** | Frotas, GPS, equipamentos, telemetria. Usar em tracking, IoT, fleet management. |
-| **DeadReckoning** | Offline First, resiliencia, fallback. Usar em aplicacoes criticas, mobilidade. |
+| # | Repositorio | Status | Stars | URL | Aplicabilidade |
+| --- | --- | --- | --- | --- | --- |
+| 16 | **SuperClaude** | 404 | -- | github.com/superclaude/superclaude (buscar URL real) | Especialistas dinamicos. |
+| 17 | **AI Agents for Beginners** | VALID | 66.7k | https://github.com/microsoft/ai-agents-for-beginners | Fundamentos. Nivelamento de conhecimento. |
+| 18 | **Memoh** | 404 | -- | github.com/memoh/memoh (buscar URL real) | Memoria organizacional. |
+| 19 | **Memanto** | 404 | -- | github.com/memanto/memanto (buscar URL real) | Memoria persistente. Agent memory. |
+| 20 | **Kwipu** | 404 | -- | github.com/kwipu/kwipu (buscar URL real) | Knowledge Graph, relacionamentos. |
+| 21 | **Prism Desktop** | 404 | -- | github.com/prism/prism-desktop (buscar URL real) | Desktop profissional, instaladores. |
+| 22 | **Traccar** | VALID | 7.4k | https://github.com/traccar/traccar | Frotas, GPS, equipamentos, telemetria. |
+| 23 | **DeadReckoning** | NO_URL | -- | (buscar) | Offline First, resiliencia, fallback. |
+
+---
 
 ## Tier B (Boas referencias)
 
-| Repositorio | Aplicabilidade |
-| --- | --- |
-| **GENesis-AGI** | Pesquisa, arquiteturas experimentais. Usar para exploracao, nao producao. |
-| **Awesome Self-Evolving Agents** | Radar tecnologico. Usar para monitorar tendencias. |
-| **OpenCut** | Experiencia do usuario. Usar em edicao de video, midia. |
-| **TableCruncher** | Analise de dados. Usar em processamento tabular. |
-| **TensorFlow** | ML/AI. Usar quando framework maduro e necessario. |
-| **Folio** | Portfolio, apresentacao. Usar em sites pessoais, showcases. |
+| # | Repositorio | Status | Stars | URL | Aplicabilidade |
+| --- | --- | --- | --- | --- | --- |
+| 24 | **GENesis-AGI** | 404 | -- | github.com/genesis-agi/genesis (buscar URL real) | Pesquisa, arquiteturas experimentais. |
+| 25 | **Awesome Self-Evolving Agents** | NO_URL | -- | (buscar) | Radar tecnologico. Monitorar tendencias. |
+| 26 | **OpenCut** | 404 | -- | github.com/opencut/opencut (buscar URL real) | Experiencia do usuario. Edicao de video. |
+| 27 | **TableCruncher** | NO_URL | -- | (buscar) | Analise de dados. Processamento tabular. |
+| 28 | **TensorFlow** | VALID | 196k | https://github.com/tensorflow/tensorflow | ML/AI. Framework maduro e necessario. |
+| 29 | **Folio** | NO_URL | -- | (buscar) | Portfolio, apresentacao. |
+
+---
 
 ## Radar (Monitorar)
 
-| Repositorio | Aplicabilidade |
-| --- | --- |
-| **500 AI Agents Projects** | Tendencias de agents. Monitorar evolucao. |
-| **Qualcomm AI Hub** | Edge AI, local AI. Monitorar para dispositivos moveis. |
-| **Vibe Coding** | Novos paradigmas. Monitorar mudancas culturais. |
-| **Godot Make Professional 2D Games** | Games, simulacao. Monitorar para projetos interativos. |
+| # | Repositorio | Status | Stars | URL | Aplicabilidade |
+| --- | --- | --- | --- | --- | --- |
+| 30 | **500 AI Agents Projects** | NO_URL | -- | (buscar) | Tendencias de agents. |
+| 31 | **Qualcomm AI Hub** | NO_URL | -- | (buscar) | Edge AI, local AI. Dispositivos moveis. |
+| 32 | **Vibe Coding** | NO_URL | -- | (buscar) | Novos paradigmas. Mudancas culturais. |
+| 33 | **Godot Make Professional 2D Games** | NO_URL | -- | (buscar) | Games, simulacao. Projetos interativos. |
+
+---
 
 ## Outros (Especificos)
 
-| Repositorio | Aplicabilidade |
+| # | Repositorio | Status | URL |
+| --- | --- | --- | --- |
+| 34 | **Invidious** | VALID | https://github.com/iv-org/invidious (20.4k stars, Crystal, AGPL-3.0, YouTube front-end alternativo) |
+| 35 | **UseSend** | NO_URL | (buscar) - Notificacoes, comunicacao |
+| 36 | **AI Text Humanizer** | NO_URL | (buscar) - Clareza textual, copywriting |
+| 37 | **Claude for Legal** | NO_URL | (buscar) - Dominios juridicos especializados |
+| 38 | **Dirsearch** | NO_URL | (buscar) - Surface review, seguranca |
+| 39 | **Malicious PDF** | NO_URL | (buscar) - Threat modeling |
+| 40 | **ProxyBridge** | NO_URL | (buscar) - Gateways, proxies |
+| 41 | **FFN** | NO_URL | (buscar) - KPIs, metricas, performance |
+| 42 | **Cactus** | NO_URL | (buscar) - Escalabilidade, infraestrutura |
+| 43 | **Markdown Viewer/Skills** | NO_URL | (buscar) - Visualizacao de documentacao |
+| 44 | **Alt SendMe** | NO_URL | (buscar) - Transferencia de arquivos |
+| 45 | **Go-iOS** | NO_URL | (buscar) - Mobile, iOS |
+| 46 | **Waza** | NO_URL | (buscar) - Automacao especifica |
+| 47 | **KohakuTerrarium** | NO_URL | (buscar) - Simulacao visual |
+| 48 | **ClashMac** | NO_URL | (buscar) - Proxy, networking |
+| 49 | **Espectre** | NO_URL | (buscar) - Performance, profiling |
+| 50 | **Dia2** | NO_URL | (buscar) - Diagramas |
+| 51 | **Reclip** | NO_URL | (buscar) - PKM, organizacao de conhecimento |
+| 52 | **UI UX Pro Max** | NO_URL | (buscar) - UX, design |
+| 53 | **Awesome Open Source AI** | NO_URL | (buscar) - Curadoria, descoberta |
+| 54 | **Generative Manim** | NO_URL | (buscar) - Animacoes, educacao |
+| 55 | **Geo SEO Claude** | NO_URL | (buscar) - SEO local, geolocalizacao |
+| 56 | **Show Me The Money** | NO_URL | (buscar) - Monetizacao |
+| 57 | **OpenDroneMap (ODM)** | VALID | https://github.com/OpenDroneMap/ODM (6.1k stars, Python, AGPL-3.0, mapeamento de drones e fotogrametria) |
+| 58 | **PipeShub AI** | NO_URL | (buscar) - Pipelines IA |
+| 59 | **Medical Research Skills** | NO_URL | (buscar) - Saude, pesquisa |
+| 60 | **MiniStack** | NO_URL | (buscar) - Arquitetura simples, MVPs |
+| 61 | **AI Website Cloner Template** | NO_URL | (buscar) - Benchmarking |
+
+---
+
+## Referencias Nao-GitHub
+
+| # | Referencia | Status | URL |
+| --- | --- | --- | --- |
+| 62 | **Filipe Deschamps (Medium)** | VALID | https://medium.com/@filipedeschamps |
+| 63 | **Repository Driven Development (Tom Doerr)** | NO_URL | (buscar) |
+| 64 | **UI Skills** | NO_URL | (buscar) |
+| 65 | **DesignTools.fyi** | NO_URL | (buscar) |
+| 66 | **CAI Documentation (site oficial)** | NO_URL | (buscar) |
+| 67 | **Reddit r/brdev** | NO_URL | (buscar) |
+| 68 | **Substack Gio Mangoni** | NO_URL | (buscar) |
+| 69 | **Substack Daniel Folloni** | NO_URL | (buscar) |
+| 70 | **Substack Kamelo** | NO_URL | (buscar) |
+| 71 | **Alias Robotics CAI Docs** | NO_URL | (buscar) |
+| 72 | **TabNews** | NO_URL | (buscar) |
+
+---
+
+## Resumo da Validacao (Jun 2026)
+
+- **Total de referencias**: 72
+- **Validadas (URL real confirmada)**: 14
+- **404 (URL no arquivo esta errada)**: 14
+- **Sem URL cadastrada**: 44
+- **Percentual validado**: 19.4%
+
+Os 14 repositorios validados cobrem areas criticas:
+
+| Area | Repos |
 | --- | --- |
-| **Invidious** | Alternativas independentes. Usar em projetos de soberania tecnologica. |
-| **UseSend** | Notificacoes, comunicacao. Usar em sistemas com alertas. |
-| **AI Text Humanizer** | Clareza textual. Usar em comunicacao, copywriting. |
-| **Claude for Legal** | Dominios especializados. Usar em projetos juridicos. |
-| **Dirsearch** | Surface review. Usar em seguranca, pentest. |
-| **Malicious PDF** | Threat modeling. Usar em seguranca, analise de ameacas. |
-| **ProxyBridge** | Integracoes seguras. Usar em gateways, proxies. |
-| **FFN** | KPIs, metricas, performance. Usar em dashboards, analytics. |
-| **Cactus** | Escalabilidade, uso eficiente de recursos. Usar em infraestrutura. |
-| **Markdown Viewer/Skills** | Visualizacao de documentacao. Usar em docs, wikis. |
-| **Alt SendMe** | Transferencia de arquivos. Usar em utilitarios. |
-| **Go-iOS** | Mobile, iOS. Usar em projetos Apple. |
-| **Waza** | Automacao especifica. Usar em workflows pontuais. |
-| **KohakuTerrarium** | Simulacao visual. Usar em projetos criativos. |
-| **ClashMac** | Proxy, networking. Usar em ferramentas de rede. |
-| **Espectre** | Performance, profiling. Usar em otimizacao. |
-| **Dia2** | Diagramas. Usar em documentacao visual. |
-| **Reclip** | Organizacao de conhecimento. Usar em PKM. |
-| **UI UX Pro Max** | UX, design. Usar em interfaces. |
-| **Awesome Open Source AI** | Curadoria. Usar para descoberta. |
-| **Generative Manim** | Animacoes, educacao. Usar em conteudo tecnico. |
-| **Geo SEO Claude** | SEO local. Usar em projetos com geolocalizacao. |
-| **Show Me The Money** | Monetizacao. Usar em produtos com receita. |
-| **OpenDroneMap** | Mapeamento, GIS. Usar em projetos de drones, cartografia. |
-| **PipeShub AI** | Pipelines IA. Usar em fluxos de dados ML. |
-| **Medical Research Skills** | Saude, pesquisa. Usar em projetos medicos. |
-| **MiniStack** | Arquitetura simples. Usar em MVPs, stacks leves. |
-| **FlightGear** | Simulacao. Usar em treinamento, modelagem. |
-| **AI Website Cloner Template** | Benchmarking. Usar em pesquisa competitiva. |
-| **Seance** | Context Engineering. Usar em todos os projetos longos. |
+| AI/ML | Harvard CS249r, TensorFlow, AI Agents for Beginners |
+| Seguranca | CAI (Cybersecurity AI) |
+| Financas | Firefly III |
+| Operacoes | ModernWMS, Databasus |
+| Infraestrutura | Runtipi, Traccar |
+| Engenharia | mini-swe-agent |
+| Longevidade | FlightGear |
+| Midia/Dados | Invidious, OpenDroneMap |
+| Pensamento | Filipe Deschamps |

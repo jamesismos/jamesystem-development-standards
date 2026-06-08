@@ -4,7 +4,7 @@
 
 ### Filipe Deschamps
 
-Status: Adopted
+Status: Validated
 Categoria: Pensamento / Comunicacao
 URL: https://medium.com/@filipedeschamps
 
@@ -24,7 +24,7 @@ Patterns impactados:
 - Progressive Disclosure
 
 Resumo:
-Metodo de comunicacao tecnica que forca simplificacao radical. Aplicavel a documentacao interna e produtos.
+Criador de conteudo e desenvolvedor brasileiro que forca simplificacao radical na comunicacao tecnica. Metodo aplicavel a documentacao interna, produtos e educacao.
 
 ---
 
@@ -32,53 +32,23 @@ Metodo de comunicacao tecnica que forca simplificacao radical. Aplicavel a docum
 
 ### Memoh
 
-Status: Evaluated
+Status: URL_PENDING (404)
 Categoria: Memoria / Pesquisa
-URL: https://github.com/memoh/memoh
-
-Principios impactados:
-- External Cognition
-- Note-taking as Thinking
-- Knowledge Synthesis
-
-Dominios impactados:
-- Personal Knowledge Management
-- Research
-- Writing
-
-Patterns impactados:
-- Zettelkasten
-- Progressive Summarization
-- Concept Mapping
+URL: github.com/memoh/memoh (INVALIDO - buscar URL real)
 
 Resumo:
-Ferramenta de memorizacao e pesquisa pessoal baseada em tecnicas de externalizacao cognitiva.
+Ferramenta de memorizacao e pesquisa pessoal baseada em tecnicas de externalizacao cognitiva. URL pendente de verificacao.
 
 ---
 
 ### Kwipu
 
-Status: Evaluated
+Status: URL_PENDING (404)
 Categoria: Analytics / Dados
-URL: https://github.com/kwipu/kwipu
-
-Principios impactados:
-- Query as Interface
-- SQL Everywhere
-- Data Democratization
-
-Dominios impactados:
-- Analytics
-- Data Exploration
-- Business Intelligence
-
-Patterns impactados:
-- SQL-First Interface
-- Ad-hoc Query
-- Metric Store
+URL: github.com/kwipu/kwipu (INVALIDO - buscar URL real)
 
 Resumo:
-Ferramenta que coloca SQL no centro da interface de dados, eliminando camadas desnecessarias.
+Ferramenta que coloca SQL no centro da interface de dados, eliminando camadas desnecessarias. URL pendente de verificacao.
 
 ---
 

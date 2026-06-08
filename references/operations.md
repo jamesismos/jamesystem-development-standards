@@ -4,35 +4,21 @@
 
 ### Isoflow
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Diagramas e Fluxos
-URL: https://github.com/isoflow/isoflow
-
-Principios impactados:
-- Visualizacao como Codigo
-- Comunicacao Tecnica
-- Diagramas Vivos
-
-Dominios impactados:
-- System Architecture
-- Documentation
-- Team Communication
-
-Patterns impactados:
-- Diagram as Code
-- Live Documentation
-- Collaborative Modeling
+URL: github.com/isoflow/isoflow (INVALIDO - buscar URL real)
 
 Resumo:
-Prova que diagramas tecnicos podem ser mantidos como codigo, evitando staleness.
+Prova que diagramas tecnicos podem ser mantidos como codigo, evitando staleness. URL pendente de verificacao.
 
 ---
 
 ### Databasus
 
-Status: Adopted
+Status: Validated
 Categoria: Dados / Banco de Dados
 URL: https://github.com/databasus/databasus
+Stars: 7.2k | Lang: Go / TypeScript | License: Apache-2.0
 
 Principios impactados:
 - Data as Product
@@ -42,7 +28,7 @@ Principios impactados:
 Dominios impactados:
 - Data Management
 - Database Design
-- API Generation
+- Backup & Recovery
 
 Patterns impactados:
 - Database as API
@@ -50,41 +36,27 @@ Patterns impactados:
 - Data Contract
 
 Resumo:
-Demonstra que banco de dados deve ser tratado como produto com contratos explicitos.
+Ferramenta open source self-hosted de backup para PostgreSQL (tambem MySQL, MariaDB, MongoDB). Point-In-Time Recovery (PITR), verificacao de restore, AES-256-GCM encryption, retention policies (GFS), multi-storage (S3, GDrive, SFTP, etc.), notificacoes (Slack, Discord, Telegram). Seguranca enterprise-grade com zero-trust storage, auditoria e RBAC.
 
 ---
 
 ### Stirrup
 
-Status: Adopted
+Status: URL_PENDING (404)
 Categoria: Automacao / DevOps
-URL: https://github.com/stirrup/stirrup
-
-Principios impactados:
-- Automacao Declarativa
-- Infraestrutura como Codigo
-- Operacionalizacao Rapida
-
-Dominios impactados:
-- DevOps
-- Deployment Automation
-- Environment Management
-
-Patterns impactados:
-- Declarative Deployment
-- Environment Parity
-- Self-Service Infrastructure
+URL: github.com/stirrup/stirrup (INVALIDO - buscar URL real)
 
 Resumo:
-Ferramenta que reduz a friccao entre desenvolvimento e producao via automacao declarativa.
+Ferramenta que reduz a friccao entre desenvolvimento e producao via automacao declarativa. URL pendente de verificacao.
 
 ---
 
 ### Runtipi
 
-Status: Adopted
+Status: Validated
 Categoria: Self-Hosting / Plataforma
 URL: https://github.com/runtipi/runtipi
+Stars: 9.5k | Lang: TypeScript | License: GPL-3.0
 
 Principios impactados:
 - Independencia Tecnologica
@@ -102,7 +74,7 @@ Patterns impactados:
 - Personal Cloud
 
 Resumo:
-Plataforma de self-hosting que prova que infraestrutura pode ser pessoal sem sacrificar conveniencia.
+Orquestrador de homeserver pessoal. Um comando para instalar, um clique para deploy de apps self-hosted. Baseado em Docker, interface web simples (NestJS + React), App Store com dezenas de apps, suporte a community app stores. Filosofia: infraestrutura pessoal sem sacrificar conveniencia.
 
 ---
 
@@ -110,9 +82,10 @@ Plataforma de self-hosting que prova que infraestrutura pode ser pessoal sem sac
 
 ### Traccar
 
-Status: Evaluated
+Status: Validated
 Categoria: Tracking / IoT
 URL: https://github.com/traccar/traccar
+Stars: 7.4k | Lang: Java | License: Apache-2.0
 
 Principios impactados:
 - Open Tracking
@@ -130,7 +103,7 @@ Patterns impactados:
 - Real-time Stream
 
 Resumo:
-Sistema de rastreamento open source que abstrai protocolos proprietarios em dados abertos.
+Sistema de rastreamento GPS open source. Suporta 200+ protocolos GPS e 2000+ modelos de dispositivos. Backend Java com REST API, web app, apps mobile (Android/iOS). Features: real-time tracking, geofencing, alarmes, relatorios, driver behavior monitoring.
 
 ---
 
