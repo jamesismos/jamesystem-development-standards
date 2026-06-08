@@ -16,7 +16,6 @@ PROJECT_STANDARDS.md
 AGENTS.md
 branding_decision_legal_tools.md
 agents/
-skills/
 memory/
 .specs/
 
@@ -24,7 +23,6 @@ memory/
 principles/
 domains/
 patterns/
-research/
 
 # Contexto e conhecimento organizacional — nao expor em repositorios publicos
 context/

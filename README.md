@@ -21,6 +21,8 @@ Exemplos:
 
 A IA acelera produtividade, mas nao substitui entendimento de produto, decisao arquitetural, estrategia de negocio e validacao humana.
 
+### Principios Fundamentais
+
 Toda recomendacao deve priorizar:
 
 1. Valor ao usuario
@@ -33,6 +35,40 @@ Toda recomendacao deve priorizar:
 8. Escalabilidade
 9. Monetizacao
 10. Eficiencia operacional
+
+### Utilidade > Elegancia Tecnica
+
+Resolve problema real? Usa. Nao resolve? Nao usa.
+
+Muitos devs odeiam WordPress. O mercado ama. Por que? Resolve problema real.
+
+Aplicacao: nao escolher tecnologia pela aparencia ou complexidade. Escolher pelo valor entregue.
+
+### Research Before Build
+
+Regra: antes de desenvolver uma solucao relevante:
+
+1. Pesquisar referencias existentes.
+2. Pesquisar projetos open source que resolvem o mesmo problema.
+3. Identificar padroes e solucoes ja estabelecidos.
+4. Documentar alternativas encontradas.
+5. Justificar a implementacao (build vs adopt).
+
+Nao reinventar problemas ja resolvidos.
+
+### Time To First Value
+
+Pergunta obrigatoria em toda feature: **quanto tempo ate o usuario obter valor real?**
+
+Instala → Usa. Se precisa de tutorial de 30min, repense.
+
+### Study Survivors
+
+**Tendencias sao observadas. Padroes sobreviventes sao estudados.**
+
+Antes de estudar o framework da semana, estude projetos que sobreviveram 10+ anos.
+
+Ver: references/foundations.md
 
 ## Identidade Visual e Anti-Vibe Design
 
@@ -77,8 +113,8 @@ Contexto correto > Prompt gigante.
 
 ## Fluxo Obrigatorio
 
-1. Entender o projeto
-2. Entender a essencia
+1. Entender o problema
+2. Pesquisar referencias e solucoes existentes
 3. Entender o dominio
 4. Ler documentacao do projeto
 5. Ler jamesystem-development-standards
@@ -91,7 +127,12 @@ Contexto correto > Prompt gigante.
 
 ## Referencias
 
-A JAMESYSTEM mantem uma biblioteca de referencias utilizadas para evolucao continua dos padroes organizacionais.
+A JAMESYSTEM mantem uma biblioteca de referencias em 4 niveis:
+
+- **FOUNDATIONS**: Projetos 10+ anos que ensinam principios duradouros (Linux, Git, PostgreSQL, Docker, etc.)
+- **ARCHITECTURE**: Modelagem de dominio e operacoes (ModernWMS, Firefly III, Databasus, etc.)
+- **KNOWLEDGE & AI**: Governanca, skills e contexto (CAI, Seance, OpenClaw, etc.)
+- **DISCOVERY & RADAR**: Inspiracao e monitoramento (Awesome Useful Projects, 500 AI Agents, etc.)
 
 As referencias nao sao adotadas automaticamente.
 

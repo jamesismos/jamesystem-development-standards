@@ -19,6 +19,63 @@ As referencias NAO devem ser carregadas automaticamente.
 
 ---
 
+# FOUNDATIONS (Projetos 10+ anos)
+
+Estes projetos ensinam principios duradouros. Antes de estudar frameworks da moda, estude survivors.
+
+Ver: references/foundations.md
+
+## Linux
+
+Licao: Construa para durar decadas.
+- Modularidade, comunidade, longevidade
+- Relaciona: FlightGear, Runtipi, Firefly III
+
+## Git
+
+Licao: Toda mudanca deve ter contexto.
+- Versionamento, historico, rastreabilidade
+- Relaciona: CHANGELOG, .specs
+
+## PostgreSQL
+
+Licao: Dados primeiro. Confiabilidade acima de tudo.
+- Consistencia, extensibilidade, padroes
+- Relaciona: Databasus, Firefly III
+
+## Docker
+
+Licao: Funciona na minha maquina nao e suficiente.
+- Portabilidade, reprodutibilidade
+- Relaciona: Runtipi, Cactus
+- Nota: Estudar, nao aplicar K8s em projetos pequenos (overengineering)
+
+## Python
+
+Licao: Produtividade importa.
+- Simplicidade, legibilidade, ecossistema
+- Relaciona: Deschamps, MiniStack, mini-swe-agent
+
+## WordPress
+
+Licao: Utilidade > Elegancia tecnica.
+- Resolveu problema real. Mercado ama. Devs odeiam.
+- Aplicacao: nao escolher tecnologia pela aparencia.
+
+## Firefox
+
+Licao: Alternativas independentes importam.
+- Soberania do usuario, vendor independence
+- Relaciona: Invidious, Runtipi
+
+## VS Code
+
+Licao: Comunidade > Codigo.
+- Extensibilidade, documentacao, ecossistema
+- Aplicacao: padroes claros > features escondidas
+
+---
+
 # CORE (Sempre Ativar)
 
 ## Harvard CS249r
