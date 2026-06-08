@@ -38,8 +38,8 @@ Toda recomendacao deve priorizar:
 
 - Incluir Vercel Analytics em projetos web hospedados na Vercel.
 - Usar o Google SEO Starter Guide como referencia base: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=pt_BR
-- Quando AdSense fizer sentido, usar o client `ca-pub-3090285265842642` via `pagead2.googlesyndication.com/pagead/js/adsbygoogle.js`.
-- Em novos sites/apps do usuario, prever secao "Compre um cafe" com Pix `c23396a1-9c0e-4795-919e-d48e528074f2` e Bitcoin `bc1qzewr447fjwln66es26qdzkwmpqy3ukfvs89nnz`, salvo quando houver restricao juridica, regulatoria ou de confianca do produto.
+- Quando AdSense fizer sentido, usar o client configurado internamente via `pagead2.googlesyndication.com/pagead/js/adsbygoogle.js`.
+- Em novos sites/apps do usuario, prever secao "Compre um cafe" com dados de pagamento configurados internamente, salvo quando houver restricao juridica, regulatoria ou de confianca do produto.
 - Manter `README_DEV.md` local e git-ignored quando o fluxo permitir, explicando o que o site faz, como funciona e por que bibliotecas/decisoes tecnicas foram escolhidas.
 - Nao expor detalhes tecnicos internos na interface publica, salvo quando o usuario pedir uma area tecnica/admin.
 
