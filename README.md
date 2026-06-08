@@ -129,10 +129,67 @@ Contexto correto > Prompt gigante.
 
 A JAMESYSTEM mantem uma biblioteca de referencias em 4 niveis:
 
-- **FOUNDATIONS**: Projetos 10+ anos que ensinam principios duradouros (Linux, Git, PostgreSQL, Docker, etc.)
-- **ARCHITECTURE**: Modelagem de dominio e operacoes (ModernWMS, Firefly III, Databasus, etc.)
-- **KNOWLEDGE & AI**: Governanca, skills e contexto (CAI, Seance, OpenClaw, etc.)
-- **DISCOVERY & RADAR**: Inspiracao e monitoramento (Awesome Useful Projects, 500 AI Agents, etc.)
+### FOUNDATIONS (Projetos 10+ anos)
+[Linux](https://kernel.org) · [Git](https://git-scm.com) · [PostgreSQL](https://postgresql.org) · [Docker](https://docker.com) · [WordPress](https://wordpress.org) · [Firefox](https://mozilla.org) · [Python](https://python.org) · [VS Code](https://code.visualstudio.com)
+
+Ver: [references/foundations.md](references/foundations.md)
+
+### ARCHITECTURE (Dominio e Operacoes)
+
+| ERP / Negocio | Operacoes | Dados |
+|---|---|---|
+| [ModernWMS](https://github.com/fjykTec/ModernWMS) | [Isoflow](https://github.com/markmanx/isoflow) | [Databasus](https://github.com/databasus/databasus) |
+| [Firefly III](https://github.com/firefly-iii/firefly-iii) | [MCP Toolbox](https://github.com/googleapis/mcp-toolbox) | [TableCruncher](https://github.com/Tablecruncher/tablecruncher) |
+| [DeadReckoning](https://github.com/nisargnp/DeadReckoning) | [Stirrup](https://github.com/ArtificialAnalysis/Stirrup) | [FFN](https://github.com/pmorissette/ffn) |
+| | [TensorFlow](https://github.com/tensorflow/tensorflow) | [Kwipu](https://github.com/benmaster82/Kwipu) |
+
+UX: [OpenCut](https://github.com/OpenCut-app/OpenCut) · [Folio](https://github.com/carlos7ags/folio) · [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [Godot](https://github.com/gdquest-demos/godot-make-pro-2d-games)
+
+Ver: [references/erp.md](references/erp.md) · [references/operations.md](references/operations.md)
+
+### KNOWLEDGE & AI
+
+| Governanca | Skills | Memoria |
+|---|---|---|
+| [CAI](https://github.com/aliasrobotics/cai) | [OpenClaw](https://github.com/LeoYeAI/openclaw-master-skills) | [Memoh](https://github.com/memohai/Memoh) |
+| [Seance](https://github.com/no1msd/seance) | [Application Skills](https://github.com/membranedev/application-skills) | [Memanto](https://github.com/moorcheh-ai/memanto) |
+| [SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework) | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | [Reclip](https://github.com/averygan/reclip) |
+| [AI Agents Beginners](https://github.com/microsoft/ai-agents-for-beginners) | [Harvard CS249r](https://github.com/harvard-edge/cs249r_book) | |
+
+Ferramentas: [Prism Desktop](https://github.com/lasselian/prism-desktop) · [FlightGear](https://github.com/FlightGear/flightgear)
+
+Ver: [references/ai.md](references/ai.md) · [references/tools.md](references/tools.md)
+
+### DISCOVERY & RADAR
+
+| Monitorar | Especificos |
+|---|---|
+| [Awesome Self-Evolving Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents) | [Invidious](https://github.com/iv-org/invidious) |
+| [500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | [OpenDroneMap](https://github.com/OpenDroneMap/ODM) |
+| [GENesis AGI](https://github.com/WingedGuardian/GENesis-AGI) | [Claude for Legal](https://github.com/anthropics/claude-for-legal) |
+| [Qualcomm AI Hub](https://github.com/qualcomm/ai-hub-models) | [Geo SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) |
+| [Runtipi](https://github.com/runtipi/runtipi) | [Dirsearch](https://github.com/maurosoria/dirsearch) |
+| [Cactus](https://github.com/cactus-compute/cactus) | [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) |
+| [Traccar](https://github.com/traccar/traccar) | [Malicious PDF](https://github.com/jonaslejon/malicious-pdf) |
+| [MiniStack](https://github.com/ministackorg/ministack) | [UseSend](https://github.com/usesend/useSend) |
+| [AI Website Cloner](https://github.com/JCodesMore/ai-website-cloner-template) | [AI Text Humanizer](https://github.com/DadaNanjesha/AI-Text-Humanizer-App) |
+| [Show Me The Money](https://github.com/iamzifei/show-me-the-money) | [Generative Manim](https://github.com/marcelo-earth/generative-manim) |
+
+Especializados: [Medical Research](https://github.com/aipoch/medical-research-skills) · [Go-iOS](https://github.com/danielpaulus/go-ios) · [Waza](https://github.com/tw93/Waza) · [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) · [ClashMac](https://github.com/666OS/ClashMac) · [Espectre](https://github.com/francescopace/espectre) · [Dia2](https://github.com/nari-labs/dia2)
+
+### PORTFOLIO JAMESYSTEM
+
+[JAMESYSTEM](https://jamesystem.vercel.app) · [ERP Controll](https://github.com/jamesismos/ERPCONTROLL) · [Ponto Facil](https://jamesystem.vercel.app) · [SkillsV](https://jamesystem.vercel.app) · [Onze Vidas](https://jamesystem.vercel.app) · [VaiComigo](https://github.com/jamesismos/VaiComigo-) · [Vigia de Posto](https://github.com/jamesismos/vigiadeposto)
+
+### PORTFOLIO JAMESTECH
+
+[JAMESTECH](https://jamestechbr.vercel.app) · [Calcular Rescisao](https://jamestechbr.vercel.app) · [Calcular INSS](https://jamestechbr.vercel.app) · [Juros Abusivos](https://jamestechbr.vercel.app) · [Calculadora IMC](https://github.com/jamesismos/calculadora-top-imc) · [Agencia Wase](https://github.com/jamesismos/agenciawase)
+
+### REFERENCIAS NAO-GITHUB
+
+[Filipe Deschamps](https://medium.com/@filipedeschamps) · [Repository Driven Development (Tom Doerr)](https://medium.com) · [CAI Docs](https://aliasrobotics.com) · [Reddit r/brdev](https://reddit.com/r/brdev) · [TabNews](https://tabnews.com.br) · [DesignTools.fyi](https://designtools.fyi) · Substack Gio Mangoni · Substack Daniel Folloni · Substack Kamelo
+
+---
 
 As referencias nao sao adotadas automaticamente.
 
