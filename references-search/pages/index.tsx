@@ -14,6 +14,7 @@ export default function Home() {
         ref.name.toLowerCase().includes(q) ||
         ref.description.toLowerCase().includes(q) ||
         ref.tags.some((t) => t.toLowerCase().includes(q)) ||
+        ref.keywords.some((k) => k.toLowerCase().includes(q)) ||
         ref.category.toLowerCase().includes(q);
       return matchesSection && matchesQuery;
     });
@@ -35,6 +36,18 @@ export default function Home() {
           className="search-input"
         />
         <span className="count">{filtered.length} resultado(s)</span>
+      </div>
+
+      <div className="search-tips">
+        <span>Tente buscar:</span>
+        <button className="tip-btn" onClick={() => setQuery('estoque')}>estoque</button>
+        <button className="tip-btn" onClick={() => setQuery('seguranca')}>seguranca</button>
+        <button className="tip-btn" onClick={() => setQuery('memoria')}>memoria</button>
+        <button className="tip-btn" onClick={() => setQuery('backup')}>backup</button>
+        <button className="tip-btn" onClick={() => setQuery('skills')}>skills</button>
+        <button className="tip-btn" onClick={() => setQuery('financas')}>financas</button>
+        <button className="tip-btn" onClick={() => setQuery('drones')}>drones</button>
+        <button className="tip-btn" onClick={() => setQuery('polish')}>polish</button>
       </div>
 
       <div className="sections">

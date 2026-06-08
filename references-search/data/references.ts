@@ -6,6 +6,7 @@ export interface Reference {
   section: string;
   description: string;
   tags: string[];
+  keywords: string[];
 }
 
 export const references: Reference[] = [
@@ -17,7 +18,8 @@ export const references: Reference[] = [
     category: "Arquitetura",
     section: "CORE",
     description: "Machine Learning Systems - MIT Press textbook e curriculo integrado",
-    tags: ["arquitetura", "engenharia", "trade-offs", "sistemas", "ml"]
+    tags: ["arquitetura", "engenharia", "trade-offs", "sistemas", "ml"],
+    keywords: ["harvard", "machine learning", "sistemas", "arquitetura de software", "engenharia", "trade-offs", "textbook", "livro", "curso", "educacao", "ml systems", "tinytorch", "edge", "embedded"]
   },
   {
     id: "filipe-deschamps",
@@ -26,7 +28,8 @@ export const references: Reference[] = [
     category: "Principios",
     section: "CORE",
     description: "Simplicidade, pragmatismo, evitar overengineering",
-    tags: ["principios", "simplicidade", "comunicacao", "educacao"]
+    tags: ["principios", "simplicidade", "comunicacao", "educacao"],
+    keywords: ["filipe", "deschamps", "simplicidade", "pragmatismo", "overengineering", "principios", "comunicacao", "educacao", "conteudo", "youtube", "dev", "desenvolvimento", "boas praticas"]
   },
   {
     id: "cai",
@@ -35,7 +38,8 @@ export const references: Reference[] = [
     category: "Governanca IA",
     section: "CORE",
     description: "Cybersecurity AI - framework para agents de seguranca",
-    tags: ["governanca", "observabilidade", "seguranca", "agents", "ia"]
+    tags: ["governanca", "observabilidade", "seguranca", "agents", "ia"],
+    keywords: ["cai", "cybersecurity", "seguranca", "ai security", "governanca", "observabilidade", "pentest", "hacking", "ctf", "vulnerabilidade", "automation", "autonomia", "alias robotics"]
   },
   {
     id: "seance",
@@ -44,7 +48,8 @@ export const references: Reference[] = [
     category: "Context Engineering",
     section: "CORE",
     description: "Contexto, memoria, recuperacao de conhecimento",
-    tags: ["contexto", "memoria", "context-engineering"]
+    tags: ["contexto", "memoria", "context-engineering"],
+    keywords: ["seance", "contexto", "context engineering", "memoria", "recuperacao", "knowledge", "contexto antes de acao", "context before action", "memoria operacional"]
   },
   // ERP
   {
@@ -54,7 +59,8 @@ export const references: Reference[] = [
     category: "ERP",
     section: "ERP",
     description: "Sistema open source de gerenciamento de armazem (WMS)",
-    tags: ["estoque", "operacoes", "logistica", "workflow", "erp"]
+    tags: ["estoque", "operacoes", "logistica", "workflow", "erp"],
+    keywords: ["modernwms", "wms", "warehouse", "armazem", "estoque", "logistica", "erp", "sistema empresarial", "gestao de estoque", "recebimento", "picking", "shipping", "inventario"]
   },
   {
     id: "isoflow",
@@ -63,7 +69,8 @@ export const references: Reference[] = [
     category: "ERP",
     section: "ERP",
     description: "Fluxos, BPM, processos",
-    tags: ["fluxos", "bpm", "processos", "diagramas"]
+    tags: ["fluxos", "bpm", "processos", "diagramas"],
+    keywords: ["isoflow", "fluxos", "bpm", "processos", "diagramas", "mapeamento", "workflow", "operacional", "fluxograma", "business process"]
   },
   {
     id: "databasus",
@@ -72,7 +79,8 @@ export const references: Reference[] = [
     category: "ERP",
     section: "ERP",
     description: "PostgreSQL backup tool com PITR e verificacao",
-    tags: ["dados", "modelagem", "backup", "governanca", "postgresql"]
+    tags: ["dados", "modelagem", "backup", "governanca", "postgresql"],
+    keywords: ["databasus", "backup", "postgresql", "mysql", "mongodb", "banco de dados", "pit recovery", "verificacao", "restore", "dados", "modelagem", "governanca", "devops"]
   },
   {
     id: "firefly-iii",
@@ -81,7 +89,8 @@ export const references: Reference[] = [
     category: "ERP",
     section: "ERP",
     description: "Sistema de financas pessoais self-hosted",
-    tags: ["financeiro", "contabilidade", "fluxo-de-caixa", "auditoria"]
+    tags: ["financeiro", "contabilidade", "fluxo-de-caixa", "auditoria"],
+    keywords: ["firefly", "financas", "contabilidade", "dinheiro", "orcamento", "budget", "double entry", "auditoria", "pessoal", "self-hosted", "fluxo de caixa", "banco"]
   },
   {
     id: "mcp-toolbox",
@@ -90,7 +99,8 @@ export const references: Reference[] = [
     category: "ERP",
     section: "ERP",
     description: "Tool Layer e integracoes IA",
-    tags: ["tool-layer", "business-tools", "integracoes", "ia"]
+    tags: ["tool-layer", "business-tools", "integracoes", "ia"],
+    keywords: ["mcp", "toolbox", "tool layer", "ferramentas", "integracoes", "business tools", "api", "agents", "model context protocol", "google"]
   },
   // MEMORIA
   {
@@ -100,7 +110,8 @@ export const references: Reference[] = [
     category: "Memoria",
     section: "MEMORIA",
     description: "Memoria organizacional",
-    tags: ["memoria", "organizacional", "knowledge"]
+    tags: ["memoria", "organizacional", "knowledge"],
+    keywords: ["memoh", "memoria", "organizacional", "conhecimento", "knowledge management", "pkm", "memoria de trabalho", "notas"]
   },
   {
     id: "memanto",
@@ -109,7 +120,8 @@ export const references: Reference[] = [
     category: "Memoria",
     section: "MEMORIA",
     description: "Agent Memory e Long Term Memory",
-    tags: ["agent-memory", "long-term-memory", "memoria"]
+    tags: ["agent-memory", "long-term-memory", "memoria"],
+    keywords: ["memanto", "memoria", "agent memory", "long term", "persistencia", "sessoes", "contexto entre sessoes", "lembrar", "historico"]
   },
   {
     id: "kwipu",
@@ -118,7 +130,8 @@ export const references: Reference[] = [
     category: "Memoria",
     section: "MEMORIA",
     description: "Knowledge Graph e relacionamentos",
-    tags: ["knowledge-graph", "relacionamentos", "analytics"]
+    tags: ["knowledge-graph", "relacionamentos", "analytics"],
+    keywords: ["kwipu", "knowledge graph", "grafo", "relacionamentos", "entidades", "conexoes", "analytics", "dados", "exploracao"]
   },
   {
     id: "reclip",
@@ -127,7 +140,8 @@ export const references: Reference[] = [
     category: "Memoria",
     section: "MEMORIA",
     description: "PKM e organizacao de conhecimento",
-    tags: ["pkm", "conhecimento", "organizacao"]
+    tags: ["pkm", "conhecimento", "organizacao"],
+    keywords: ["reclip", "pkm", "personal knowledge management", "conhecimento", "organizacao", "notas", "clips", "recortes", "pesquisa"]
   },
   // UX
   {
@@ -137,7 +151,8 @@ export const references: Reference[] = [
     category: "UX",
     section: "UX",
     description: "Experiencia de usuario e interface",
-    tags: ["ux", "experiencia", "interface"]
+    tags: ["ux", "experiencia", "interface"],
+    keywords: ["opencut", "video", "edicao", "editor", "experiencia", "ux", "interface", "midia", "cortes", "open source"]
   },
   {
     id: "folio",
@@ -146,7 +161,8 @@ export const references: Reference[] = [
     category: "UX",
     section: "UX",
     description: "Portfolio, showcase e storytelling",
-    tags: ["portfolio", "showcase", "storytelling", "design"]
+    tags: ["portfolio", "showcase", "storytelling", "design"],
+    keywords: ["folio", "portfolio", "showcase", "storytelling", "apresentacao", "design", "visual", "marca", "identidade"]
   },
   {
     id: "ui-ux-pro-max",
@@ -155,7 +171,8 @@ export const references: Reference[] = [
     category: "UX",
     section: "UX",
     description: "UX Review e interface",
-    tags: ["ux-review", "interface", "design"]
+    tags: ["ux-review", "interface", "design"],
+    keywords: ["ui ux", "pro max", "review", "avaliacao", "interface", "design", "usuario", "experiencia", "usabilidade", "skill"]
   },
   {
     id: "godot-2d",
@@ -164,7 +181,8 @@ export const references: Reference[] = [
     category: "UX",
     section: "UX",
     description: "Polish, refinamento e qualidade",
-    tags: ["polish", "refinamento", "qualidade", "games"]
+    tags: ["polish", "refinamento", "qualidade", "games"],
+    keywords: ["godot", "2d games", "games", "polish", "refinamento", "qualidade", "game dev", "jogos", "engine", "gdquest"]
   },
   // IA
   {
@@ -174,7 +192,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Skills reutilizaveis para agents",
-    tags: ["skills", "agents", "reutilizavel"]
+    tags: ["skills", "agents", "reutilizavel"],
+    keywords: ["openclaw", "skills", "agents", "reutilizavel", "capacidades", "ferramentas", "modular", "composicao", "master skills"]
   },
   {
     id: "application-skills",
@@ -183,7 +202,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Skills de aplicacao",
-    tags: ["skills", "aplicacao", "agents"]
+    tags: ["skills", "aplicacao", "agents"],
+    keywords: ["application skills", "skills", "aplicacao", "dominio", "negocio", "business logic", "capacidades", "agents"]
   },
   {
     id: "ai-agents-beginners",
@@ -192,7 +212,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Curso Microsoft de AI Agents",
-    tags: ["educacao", "agents", "fundamentos"]
+    tags: ["educacao", "agents", "fundamentos"],
+    keywords: ["ai agents", "beginners", "iniciantes", "curso", "microsoft", "educacao", "fundamentos", "aprendizado", "tutorial", "basico"]
   },
   {
     id: "superclaude",
@@ -201,7 +222,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Framework para orquestracao de agents",
-    tags: ["orquestracao", "agents", "framework"]
+    tags: ["orquestracao", "agents", "framework"],
+    keywords: ["superclaude", "orquestracao", "agents", "framework", "claude", "supervisor", "workflow", "multi-agent", "equipe"]
   },
   {
     id: "mini-swe-agent",
@@ -210,7 +232,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Agent de engenharia de software minimalista",
-    tags: ["engenharia", "automacao", "bug-fix"]
+    tags: ["engenharia", "automacao", "bug-fix"],
+    keywords: ["mini swe", "software engineering", "agent", "engenharia", "bug", "issue", "patch", "manutencao", "codigo", "minimalista", "swe bench"]
   },
   {
     id: "awesome-evolving",
@@ -219,7 +242,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Radar de agents auto-evolutivos",
-    tags: [ "auto-evolucao", "radar", "agents"]
+    tags: ["auto-evolucao", "radar", "agents"],
+    keywords: ["awesome", "self-evolving", "auto-evolucao", "agents", "lista", "curadoria", "tendencias", "radar", "pesquisa"]
   },
   {
     id: "genesis-agi",
@@ -228,7 +252,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "Framework experimental AGI",
-    tags: ["agi", "experimental", "autonomia"]
+    tags: ["agi", "experimental", "autonomia"],
+    keywords: ["genesis", "agi", "artificial general intelligence", "experimental", "autonomia", "auto-desenvolvimento", "evolucao"]
   },
   {
     id: "500-agents",
@@ -237,7 +262,8 @@ export const references: Reference[] = [
     category: "IA",
     section: "IA",
     description: "500 projetos de AI Agents",
-    tags: [ "projetos", "radar", "agents"]
+    tags: ["projetos", "radar", "agents"],
+    keywords: ["500", "ai agents", "projetos", "lista", "exemplos", "inspiracao", "radar", "coleta", "catalogo"]
   },
   // INFRA
   {
@@ -247,7 +273,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Homeserver orchestrator",
-    tags: [ "self-hosting", "orquestracao", "docker"]
+    tags: ["self-hosting", "orquestracao", "docker"],
+    keywords: ["runtipi", "homeserver", "self-hosting", "orquestracao", "docker", "apps", "deploy", "facil", "infraestrutura", "pessoal"]
   },
   {
     id: "cactus",
@@ -256,7 +283,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Escalabilidade e recursos",
-    tags: [ "escalabilidade", "infraestrutura"]
+    tags: ["escalabilidade", "infraestrutura"],
+    keywords: ["cactus", "escalabilidade", "recursos", "performance", "infraestrutura", "eficiencia", "computacao"]
   },
   {
     id: "traccar",
@@ -265,7 +293,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "GPS Tracking System",
-    tags: [ "gps", "tracking", "iot"]
+    tags: ["gps", "tracking", "iot"],
+    keywords: ["traccar", "gps", "rastreamento", "tracking", "frotas", "veiculos", "iot", "localizacao", "telemetria"]
   },
   {
     id: "qualcomm-hub",
@@ -274,7 +303,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Modelos de AI para dispositivos moveis",
-    tags: [ "edge-ai", "mobile", "models"]
+    tags: ["edge-ai", "mobile", "models"],
+    keywords: ["qualcomm", "ai hub", "edge ai", "mobile", "dispositivos moveis", "modelos", "on-device", "iot", "local"]
   },
   {
     id: "prism-desktop",
@@ -283,7 +313,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Framework desktop cross-platform",
-    tags: [ "desktop", "cross-platform"]
+    tags: ["desktop", "cross-platform"],
+    keywords: ["prism", "desktop", "cross platform", "aplicativo", "windows", "mac", "linux", "native", "framework"]
   },
   {
     id: "deadreckoning",
@@ -292,7 +323,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Offline First e resiliencia",
-    tags: [ "offline", "resiliencia", "mobile"]
+    tags: ["offline", "resiliencia", "mobile"],
+    keywords: ["dead reckoning", "offline", "offline first", "resiliencia", "mobile", "sem internet", "fallback", "reconexao"]
   },
   {
     id: "flightgear",
@@ -301,7 +333,8 @@ export const references: Reference[] = [
     category: "Infraestrutura",
     section: "INFRAESTRUTURA",
     description: "Open source flight simulator (25+ anos)",
-    tags: [ "simulacao", "longevidade", "open-source"]
+    tags: ["simulacao", "longevidade", "open-source"],
+    keywords: ["flightgear", "simulador", "voo", "flight", "simulator", "open source", "longevidade", "aviacao", "comunidade"]
   },
   // DADOS
   {
@@ -311,7 +344,8 @@ export const references: Reference[] = [
     category: "Dados",
     section: "DADOS",
     description: "Analise de dados tabulares",
-    tags: [ "dados", "tabular", "analise"]
+    tags: ["dados", "tabular", "analise"],
+    keywords: ["tablecruncher", "dados", "tabela", "tabular", "analise", "csv", "excel", "planilha", "processamento"]
   },
   {
     id: "ffn",
@@ -320,7 +354,8 @@ export const references: Reference[] = [
     category: "Dados",
     section: "DADOS",
     description: "KPIs, metricas e performance financeira",
-    tags: [ "kpi", "metricas", "performance", "financeiro"]
+    tags: ["kpi", "metricas", "performance", "financeiro"],
+    keywords: ["ffn", "kpi", "metricas", "performance", "financeiro", "indicadores", "analise", "dados", "dashboard"]
   },
   {
     id: "stirrup",
@@ -329,7 +364,8 @@ export const references: Reference[] = [
     category: "Dados",
     section: "DADOS",
     description: "Automacao de pipelines de dados",
-    tags: [ "automacao", "pipeline", "dados"]
+    tags: ["automacao", "pipeline", "dados"],
+    keywords: ["stirrup", "pipeline", "dados", "automacao", "etl", "processamento", "fluxo", "workflow", "devops"]
   },
   {
     id: "tensorflow",
@@ -338,7 +374,8 @@ export const references: Reference[] = [
     category: "Dados",
     section: "DADOS",
     description: "Framework de Machine Learning",
-    tags: [ "ml", "ai", "framework", "dados"]
+    tags: ["ml", "ai", "framework", "dados"],
+    keywords: ["tensorflow", "machine learning", "ml", "deep learning", "neural networks", "google", "modelos", "treinamento", "tensor"]
   },
   // SEGURANCA
   {
@@ -348,7 +385,8 @@ export const references: Reference[] = [
     category: "Seguranca",
     section: "SEGURANCA",
     description: "Surface review e recon",
-    tags: [ "seguranca", "recon", "pentest"]
+    tags: ["seguranca", "recon", "pentest"],
+    keywords: ["dirsearch", "diretorios", "recon", "reconnaissance", "pentest", "seguranca", "enumeracao", "web"]
   },
   {
     id: "proxybridge",
@@ -357,7 +395,8 @@ export const references: Reference[] = [
     category: "Seguranca",
     section: "SEGURANCA",
     description: "Gateways e proxies seguros",
-    tags: [ "proxy", "gateway", "seguranca"]
+    tags: ["proxy", "gateway", "seguranca"],
+    keywords: ["proxybridge", "proxy", "gateway", "intercept", "seguranca", "interceptacao", "trafego", "networking"]
   },
   {
     id: "malicious-pdf",
@@ -366,7 +405,8 @@ export const references: Reference[] = [
     category: "Seguranca",
     section: "SEGURANCA",
     description: "Threat modeling com PDFs",
-    tags: [ "threat-modeling", "pdf", "seguranca"]
+    tags: ["threat-modeling", "pdf", "seguranca"],
+    keywords: ["malicious", "pdf", "threat modeling", "ameacas", "seguranca", "analise", "documentos", "ataque"]
   },
   {
     id: "claude-legal",
@@ -375,7 +415,8 @@ export const references: Reference[] = [
     category: "Seguranca",
     section: "SEGURANCA",
     description: "Analise juridica e compliance",
-    tags: [ "legal", "compliance", "juridico"]
+    tags: ["legal", "compliance", "juridico"],
+    keywords: ["claude legal", "juridico", "compliance", "advogado", "lei", "regulatorio", "documentos juridicos", "anthropic"]
   },
   // SEO
   {
@@ -385,7 +426,8 @@ export const references: Reference[] = [
     category: "SEO",
     section: "SEO",
     description: "SEO local e geolocalizacao",
-    tags: [ "seo", "local", "geolocalizacao"]
+    tags: ["seo", "local", "geolocalizacao"],
+    keywords: ["geo seo", "seo", "local", "geolocalizacao", "maps", "google", "posicionamento", "busca", "marketing"]
   },
   {
     id: "show-me-money",
@@ -394,7 +436,8 @@ export const references: Reference[] = [
     category: "SEO",
     section: "SEO",
     description: "Monetizacao e modelos de receita",
-    tags: [ "monetizacao", "receita", "saas"]
+    tags: ["monetizacao", "receita", "saas"],
+    keywords: ["show me the money", "monetizacao", "receita", "dinheiro", "pagamento", "modelo de negocio", "saas", "preco"]
   },
   // MIDIA
   {
@@ -404,7 +447,8 @@ export const references: Reference[] = [
     category: "Midia",
     section: "MIDIA",
     description: "Notificacoes e comunicacao",
-    tags: [ "notificacoes", "comunicacao"]
+    tags: ["notificacoes", "comunicacao"],
+    keywords: ["usesend", "notificacoes", "comunicacao", "alertas", "mensagens", "email", "push", "envio"]
   },
   {
     id: "ai-humanizer",
@@ -413,7 +457,8 @@ export const references: Reference[] = [
     category: "Midia",
     section: "MIDIA",
     description: "Clareza textual e copywriting",
-    tags: [ "texto", "copywriting", "humanizer"]
+    tags: ["texto", "copywriting", "humanizer"],
+    keywords: ["ai humanizer", "texto", "copywriting", "humanizar", "natural", "escrita", "conteudo", "marketing"]
   },
   {
     id: "generative-manim",
@@ -422,7 +467,8 @@ export const references: Reference[] = [
     category: "Midia",
     section: "MIDIA",
     description: "Animacoes e conteudo educativo",
-    tags: [ "animacoes", "educacao", "manim"]
+    tags: ["animacoes", "educacao", "manim"],
+    keywords: ["generative manim", "animacoes", "educacao", "video", "matematica", "visualizacao", "conteudo", "youtube"]
   },
   // OPEN SOURCE
   {
@@ -432,7 +478,8 @@ export const references: Reference[] = [
     category: "Open Source",
     section: "OPEN-SOURCE",
     description: "Front-end alternativo ao YouTube",
-    tags: [ "youtube", "soberania", "privacidade"]
+    tags: ["youtube", "soberania", "privacidade"],
+    keywords: ["invidious", "youtube", "alternativo", "front-end", "privacidade", "soberania", "videos", "sem anuncios"]
   },
   {
     id: "ministack",
@@ -441,7 +488,8 @@ export const references: Reference[] = [
     category: "Open Source",
     section: "OPEN-SOURCE",
     description: "Arquitetura simples para MVPs",
-    tags: [ "mvp", "arquitetura", "stack"]
+    tags: ["mvp", "arquitetura", "stack"],
+    keywords: ["ministack", "mvp", "arquitetura", "stack", "simples", "inicio", "prototipo", "leve"]
   },
   // ESPECIALIZADOS
   {
@@ -451,7 +499,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Mapeamento e fotogrametria com drones",
-    tags: [ "drones", "mapas", "gis", "fotogrametria"]
+    tags: ["drones", "mapas", "gis", "fotogrametria"],
+    keywords: ["opendronemap", "drone", "mapas", "gis", "fotogrametria", "imagens aereas", "cartografia", "3d", "terreno"]
   },
   {
     id: "medical-research",
@@ -460,7 +509,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Pesquisa medica",
-    tags: [ "saude", "pesquisa", "medico"]
+    tags: ["saude", "pesquisa", "medico"],
+    keywords: ["medical research", "pesquisa", "saude", "medico", "clinica", "ciencia", "biomedicina", "dados"]
   },
   {
     id: "go-ios",
@@ -469,7 +519,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Ferramentas para iOS em Go",
-    tags: [ "ios", "mobile", "go"]
+    tags: ["ios", "mobile", "go"],
+    keywords: ["go ios", "ios", "iphone", "apple", "ferramentas", "mobile", "go", "golang"]
   },
   {
     id: "waza",
@@ -478,7 +529,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Automacao e workflows",
-    tags: [ "automacao", "workflow"]
+    tags: ["automacao", "workflow"],
+    keywords: ["waza", "automacao", "workflow", "tarefas", "rotinas", "produtividade", "scripts"]
   },
   {
     id: "kohaku",
@@ -487,7 +539,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Simulacao visual",
-    tags: [ "simulacao", "visual", "criativo"]
+    tags: ["simulacao", "visual", "criativo"],
+    keywords: ["kohaku", "terrarium", "simulacao", "visual", "art", "criativo", "arte", "ecossistema"]
   },
   {
     id: "clashmac",
@@ -496,7 +549,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Proxy e networking para Mac",
-    tags: [ "proxy", "networking", "mac"]
+    tags: ["proxy", "networking", "mac"],
+    keywords: ["clash", "mac", "proxy", "vpn", "networking", "macos", "apple", "conexao"]
   },
   {
     id: "espectre",
@@ -505,7 +559,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Performance e profiling",
-    tags: [ "performance", "profiling", "otimizacao"]
+    tags: ["performance", "profiling", "otimizacao"],
+    keywords: ["espectre", "performance", "profiling", "otimizacao", "velocidade", "analise", "benchmark", "lento", "melhorar"]
   },
   {
     id: "dia2",
@@ -514,7 +569,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Diagramas e documentacao visual",
-    tags: [ "diagramas", "documentacao"]
+    tags: ["diagramas", "documentacao"],
+    keywords: ["dia2", "diagramas", "documentacao", "visual", "desenho", "fluxo", "esquema", "mapa"]
   },
   {
     id: "ai-cloner",
@@ -523,7 +579,8 @@ export const references: Reference[] = [
     category: "Especializado",
     section: "ESPECIALIZADOS",
     description: "Template para clonagem de sites com IA",
-    tags: [ "clonagem", "template", "benchmark"]
+    tags: ["clonagem", "template", "benchmark"],
+    keywords: ["ai cloner", "clonagem", "website", "site", "copiar", "replicar", "template", "benchmark", "comparar"]
   }
 ];
 
