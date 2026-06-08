@@ -1,0 +1,81 @@
+import { useState, useMemo } from 'react';
+import { references, sections } from '../data/references';
+
+export default function Home() {
+  const [query, setQuery] = useState('');
+  const [activeSection, setActiveSection] = useState('TODOS');
+
+  const filtered = useMemo(() => {
+    const q = query.toLowerCase().trim();
+    return references.filter((ref) => {
+      const matchesSection = activeSection === 'TODOS' || ref.section === activeSection;
+      if (!q) return matchesSection;
+      const matchesQuery =
+        ref.name.toLowerCase().includes(q) ||
+        ref.description.toLowerCase().includes(q) ||
+        ref.tags.some((t) => t.toLowerCase().includes(q)) ||
+        ref.category.toLowerCase().includes(q);
+      return matchesSection && matchesQuery;
+    });
+  }, [query, activeSection]);
+
+  return (
+    <div className="container">
+      <header className="header">
+        <h1>JAMESYSTEM Reference Search</h1>
+        <p>Fonte oficial de ativacao de conhecimento</p>
+      </header>
+
+      <div className="search-bar">
+        <input
+          type="text"
+          placeholder="Buscar por nome, tag, categoria ou descricao..."
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className="search-input"
+        />
+        <span className="count">{filtered.length} resultado(s)</span>
+      </div>
+
+      <div className="sections">
+        <button
+          className={activeSection === 'TODOS' ? 'section-btn active' : 'section-btn'}
+          onClick={() => setActiveSection('TODOS')}
+        >
+          TODOS
+        </button>
+        {sections.map((sec) => (
+          <button
+            key={sec}
+            className={activeSection === sec ? 'section-btn active' : 'section-btn'}
+            onClick={() => setActiveSection(sec)}
+          >
+            {sec}
+          </button>
+        ))}
+      </div>
+
+      <div className="grid">
+        {filtered.map((ref) => (
+          <a key={ref.id} href={ref.url} target="_blank" rel="noopener noreferrer" className="card">
+            <div className="card-header">
+              <h3>{ref.name}</h3>
+              <span className="badge">{ref.section}</span>
+            </div>
+            <p className="desc">{ref.description}</p>
+            <div className="tags">
+              {ref.tags.map((tag) => (
+                <span key={tag} className="tag">{tag}</span>
+              ))}
+            </div>
+            <span className="category">{ref.category}</span>
+          </a>
+        ))}
+      </div>
+
+      {filtered.length === 0 && (
+        <div className="empty">Nenhum resultado encontrado.</div>
+      )}
+    </div>
+  );
+}
