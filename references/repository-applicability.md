@@ -579,6 +579,21 @@ Ativar:
 
 ---
 
+## ONZEVIDAS FC
+
+Ativar:
+- Harvard
+- Deschamps
+- Supabase
+- Mobile First
+- Next.js SEO
+- AdSense
+- Schema.org
+- Vercel Deployment
+- Seance
+
+---
+
 ## Projetos IA
 
 Ativar:
