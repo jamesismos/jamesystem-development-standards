@@ -723,6 +723,117 @@ export const references: Reference[] = [
     description: "Landing page para agencia de design e marketing",
     tags: ["landing page", "agencia", "design", "marketing"],
     keywords: ["agencia wase", "agencia", "design", "marketing", "site", "landing page", "portfolio"]
+  },
+  // NOVOS 2026
+  {
+    id: "trading-agents",
+    name: "TradingAgents",
+    url: "https://github.com/TauricResearch/TradingAgents",
+    category: "IA / Financas",
+    section: "IA",
+    description: "Framework multi-agent para trading financeiro com LLMs",
+    tags: ["trading", "financeiro", "multi-agent", "llm"],
+    keywords: ["trading", "agentes", "bolsa", "acoes", "financeiro", "multi-agent", "langgraph"]
+  },
+  {
+    id: "librechat",
+    name: "LibreChat",
+    url: "https://github.com/danny-avila/LibreChat",
+    category: "IA / Infra",
+    section: "IA",
+    description: "Interface unificada para ChatGPT, Claude, Gemini e mais",
+    tags: ["chat", "multi-modelo", "agents", "mcp", "skills"],
+    keywords: ["librechat", "chatgpt", "claude", "gemini", "multi-modelo", "agentes", "skills"]
+  },
+  {
+    id: "hyperframes",
+    name: "HyperFrames",
+    url: "https://github.com/heygen-com/hyperframes",
+    category: "Midia / IA",
+    section: "MIDIA",
+    description: "Escreva HTML. Renderize video. Feito para agents.",
+    tags: ["video", "html", "agentes", "render", "animacao"],
+    keywords: ["hyperframes", "video", "html", "render", "mp4", "agentes", "heygen"]
+  },
+  {
+    id: "fincept-terminal",
+    name: "FinceptTerminal",
+    url: "https://github.com/Fincept-Corporation/FinceptTerminal",
+    category: "Financas / Desktop",
+    section: "ESPECIALIZADOS",
+    description: "Terminal financeiro open source (Bloomberg-like)",
+    tags: ["financas", "desktop", "c++", "trading", "analytics"],
+    keywords: ["fincept", "bloomberg", "terminal", "financeiro", "c++", "qt", "desktop", "acoes"]
+  },
+  {
+    id: "money-printer",
+    name: "MoneyPrinterTurbo",
+    url: "https://github.com/harry0703/MoneyPrinterTurbo",
+    category: "Midia / IA",
+    section: "MIDIA",
+    description: "Geracao de videos curtos com IA em um clique",
+    tags: ["video", "automacao", "ia", "curtos", "tiktok"],
+    keywords: ["money printer", "video", "automatico", "ia", "curto", "tiktok", "reels", "youtube"]
+  },
+  {
+    id: "agentic-inbox",
+    name: "Agentic Inbox",
+    url: "https://github.com/cloudflare/agentic-inbox",
+    category: "IA / Infra",
+    section: "IA",
+    description: "Email client com AI agent rodando em Cloudflare Workers",
+    tags: ["email", "agentes", "cloudflare", "workers", "durable-objects"],
+    keywords: ["agentic inbox", "email", "cloudflare", "workers", "ai", "agentes", "durable objects"]
+  },
+  {
+    id: "voxcpm",
+    name: "VoxCPM",
+    url: "https://github.com/OpenBMB/VoxCPM",
+    category: "IA / Audio",
+    section: "IA",
+    description: "TTS multilíngue com voice cloning (30 línguas, inclui PT-BR)",
+    tags: ["tts", "voz", "clonagem", "audio", "multilingue"],
+    keywords: ["voxcpm", "voz", "tts", "texto para voz", "clonagem", "audio", "portugues", "pt-br"]
+  },
+  {
+    id: "flowsint",
+    name: "Flowsint",
+    url: "https://github.com/reconurge/flowsint",
+    category: "Seguranca / Dados",
+    section: "SEGURANCA",
+    description: "Plataforma OSINT com investigacao visual em grafos",
+    tags: ["osint", "seguranca", "grafo", "investigacao"],
+    keywords: ["flowsint", "osint", "investigacao", "grafo", "recon", "inteligencia", "neo4j"]
+  },
+  {
+    id: "agent-skills-addy",
+    name: "agent-skills (Addy Osmani)",
+    url: "https://github.com/addyosmani/agent-skills",
+    category: "IA / Skills",
+    section: "IA",
+    description: "23 skills production-grade para AI coding agents",
+    tags: ["skills", "agentes", "engenharia", "qualidade", "ciclo"],
+    keywords: ["agent skills", "addy osmani", "skills", "engenharia", "spec", "plan", "build", "test", "review", "ship"]
+  },
+  {
+    id: "nango",
+    name: "Nango",
+    url: "https://github.com/NangoHQ/nango",
+    category: "Infra / Integracoes",
+    section: "INFRAESTRUTURA",
+    description: "Plataforma de integracao com 800+ APIs, auth e proxy unificados",
+    tags: ["api", "integracao", "oauth", "proxy", "unificacao"],
+    keywords: ["nango", "api", "integracoes", "oauth", "proxy", "800 apis", "unificacao"]
+  },
+  {
+    id: "web-to-app",
+    name: "WebToApp",
+    url: "https://github.com/shiaho777/web-to-app",
+    category: "Mobile / Android",
+    section: "ESPECIALIZADOS",
+    description: "Converte qualquer site em APK Android nativo no dispositivo",
+    tags: ["android", "apk", "webview", "mobile", "pwa"],
+    keywords: ["web to app", "android", "apk", "webview", "converter", "site para app", "mobile", "kotlin"]
   }
 ];
 

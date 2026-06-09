@@ -198,6 +198,15 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 [Filipe Deschamps](https://medium.com/@filipedeschamps) · [Repository Driven Development (Tom Doerr)](https://medium.com) · [CAI Docs](https://aliasrobotics.com) · [Reddit r/brdev](https://reddit.com/r/brdev) · [TabNews](https://tabnews.com.br) · [DesignTools.fyi](https://designtools.fyi) · Substack Gio Mangoni · Substack Daniel Folloni · Substack Kamelo
 
+### NOVOS 2026
+
+| IA & Agents | Midia | Infra & Mobile |
+|---|---|---|
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | |
+
 ---
 
 As referencias nao sao adotadas automaticamente.
