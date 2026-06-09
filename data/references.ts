@@ -844,6 +844,16 @@ export const references: Reference[] = [
     description: "Skill que corta 75% de tokens mantendo 100% de precisao",
     tags: ["skills", "tokens", "eficiencia", "agentes", "compressao"],
     keywords: ["caveman", "tokens", "economia", "eficiencia", "compressao", "skill", "conciso", "direto"]
+  },
+  {
+    id: "github-store",
+    name: "GitHub Store",
+    url: "https://github.com/OpenHub-Store/GitHub-Store",
+    category: "Mobile / Desktop",
+    section: "ESPECIALIZADOS",
+    description: "App store open source para GitHub releases (Android + Desktop)",
+    tags: ["app-store", "github", "android", "desktop", "kotlin"],
+    keywords: ["github store", "app store", "instalador", "apk", "exe", "dmg", "distribuicao", "releases"]
   }
 ];
 
