@@ -955,6 +955,36 @@ export const references: Reference[] = [
     description: "Jogos, classificacoes, estatisticas de futebol europeu",
     tags: ["api", "futebol", "esportes", "estatisticas", "dados", "gratuito"],
     keywords: ["football data", "futebol", "esportes", "jogos", "classificacao", "estatisticas", "campeonato", "gratuito"]
+  },
+  {
+    id: "open-finance-brasil",
+    name: "Open Finance Brasil (BCB)",
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/openfinance",
+    category: "API / Financeira",
+    section: "ESPECIALIZADOS",
+    description: "APIs financeiras reguladas: contas, cartoes, credito, investimentos, seguros. Requer consentimento. OAuth 2.0 + FAPI",
+    tags: ["api", "financeira", "brasil", "bcb", "open finance", "fintech", "regulado"],
+    keywords: ["open finance", "bcb", "banco central", "brasil", "financeiro", "fintech", "banco", "extrato", "conta", "cartao", "investimento", "regulado", "consentimento"]
+  },
+  {
+    id: "public-apis",
+    name: "public-apis",
+    url: "https://github.com/public-apis/public-apis",
+    category: "Catalogo / APIs",
+    section: "ESPECIALIZADOS",
+    description: "Lista curada de 300k+ stars com APIs publicas gratuitas. Categorizado por dominio",
+    tags: ["catalogo", "api", "lista", "github", "open source", "gratuito"],
+    keywords: ["public apis", "catalogo", "lista de apis", "apis gratuitas", "descoberta", "github", "open source", "curado"]
+  },
+  {
+    id: "free-apis",
+    name: "Free APIs",
+    url: "https://free-apis.github.io/",
+    category: "Catalogo / APIs",
+    section: "ESPECIALIZADOS",
+    description: "Interface web para buscar APIs gratuitas com tags, docs e exemplos",
+    tags: ["catalogo", "api", "web", "busca", "gratuito"],
+    keywords: ["free apis", "catalogo", "busca", "api gratuita", "descoberta", "web", "interface", "prototipacao"]
   }
 ];
 

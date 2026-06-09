@@ -16,6 +16,35 @@ Este documento cataloga APIs gratuitas e publicas uteis para produtos JAMESYSTEM
 
 ---
 
+## Financeiras (Brasil)
+
+### Open Finance Brasil (BCB)
+**URL**: https://www.bcb.gov.br/estabilidadefinanceira/openfinance
+**Uso**: Dados financeiros regulados: contas, cartao de credito, operacoes de credito, cambio, investimentos, seguros, previdencia
+**Regulador**: Banco Central do Brasil
+**Acesso**: APIs expostas por instituicoes financeiras (bancos, fintechs). Requer consentimento do cliente.
+**Padrao**: APIs REST com OpenAPI, OAuth 2.0 + FAPI, JWT
+
+**Licao**: Regulacao pode criar infraestrutura de dados aberta por design. Open Finance Brasil e o maior ecossistema de dados financeiros abertos do mundo.
+
+**Quando usar**: Produtos financeiros, contabilidade, ERP, fintechs, gestao de patrimonio.
+
+**Exemplo JAMESYSTEM**: ERPCONTROLL pode integrar extratos bancarios, conciliacao automatica, analise de fluxo de caixa via Open Finance.
+
+**APIs disponiveis (fase 4)**:
+- Dados do cliente (PF/PJ)
+- Contas (saldo, transacoes, limites)
+- Cartao de credito (fatura, limites, transacoes)
+- Operacoes de credito (emprestimos, financiamentos)
+- Cambio (operacoes, posicoes)
+- Investimentos (renda fixa, variavel, fundos)
+- Seguros (apolices, sinistros, premios)
+- Previdencia (planos, contribuicoes, resgates)
+
+**Documentacao**: https://openfinancebrasil.org.br/
+
+---
+
 ## Dados Abertos
 
 ### OpenStreetMap (Nominatim)
@@ -208,8 +237,38 @@ Erro: A migracao nunca acontece. Arquitete desde o inicio com:
 
 ---
 
+## Catalogos de APIs
+
+### public-apis (GitHub)
+**URL**: https://github.com/public-apis/public-apis
+**Stars**: 300k+ no GitHub
+**Uso**: Lista curada de APIs publicas gratuitas para desenvolvimento. Categorizado por dominio (Animais, Livros, Blockchain, Clima, etc.).
+**Licenca**: MIT
+
+**Licao**: Catalogos curados pela comunidade sao mais confiaveis que listas geradas por marketing. O public-apis e o padrao de facto para descoberta de APIs.
+
+**Quando usar**: Descoberta de APIs para novos projetos, benchmarking de alternativas.
+
+**Nota**: Nem toda API listada e realmente gratuita ou tem uso comercial. Sempre verificar os termos.
+
+---
+
+### Free APIs
+**URL**: https://free-apis.github.io/
+**Uso**: Interface web para buscar APIs gratuitas. Categorizado, com tags, documentacao e exemplos.
+**Licenca**: Open source
+
+**Licao**: Interfaces de descoberta reduzem o tempo de pesquisa. Uma API inutilizada e uma API desconhecida.
+
+**Quando usar**: Descoberta rapida, prototipacao, validacao de ideias.
+
+---
+
 ## Referencias
 
 - Fonte original: https://blog.dsacademy.com.br/5-apis-gratuitas-para-extracao-de-dados-em-tempo-real/
 - Lista extensa: https://rapidapi.com/collection/list-of-free-apis
 - Reddit r/vibecoding: https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/
+- Open Finance Brasil: https://www.bcb.gov.br/estabilidadefinanceira/openfinance
+- public-apis: https://github.com/public-apis/public-apis
+- Free APIs: https://free-apis.github.io/

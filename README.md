@@ -211,14 +211,16 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 ### APIs Gratuitas
 
-| Dados | Clima | Noticias | Utilitarias |
-|---|---|---|---|
-| [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) |
-| [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) |
-| [Open Library](https://openlibrary.org/developers/api) | | | [Dictionary API](https://dictionaryapi.dev) |
-| | | | [Hugging Face](https://huggingface.co/docs/api-inference) |
+| Dados | Clima | Noticias | Utilitarias | Financeiras |
+|---|---|---|---|---|
+| [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) | [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/openfinance) |
+| [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | |
+| [Open Library](https://openlibrary.org/developers/api) | | | [Dictionary API](https://dictionaryapi.dev) | |
+| | | | [Hugging Face](https://huggingface.co/docs/api-inference) | |
 
-Ver: [references/free-apis.md](references/free-apis.md) — catalogo completo com termos, limites, licencas e licoes.
+**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) | [Free APIs](https://free-apis.github.io/)
+
+Ver: [references/free-apis.md](references/free-apis.md) — catalogo completo com termos, limites, licencas, matriz de decisao e licoes.
 
 As referencias nao sao adotadas automaticamente.
 
