@@ -854,6 +854,107 @@ export const references: Reference[] = [
     description: "App store open source para GitHub releases (Android + Desktop)",
     tags: ["app-store", "github", "android", "desktop", "kotlin"],
     keywords: ["github store", "app store", "instalador", "apk", "exe", "dmg", "distribuicao", "releases"]
+  },
+  // APIs GRATUITAS
+  {
+    id: "openstreetmap",
+    name: "OpenStreetMap (Nominatim)",
+    url: "https://nominatim.openstreetmap.org",
+    category: "API / Dados",
+    section: "ESPECIALIZADOS",
+    description: "Geocodificacao e dados geoespaciais abertos (ODbL)",
+    tags: ["api", "mapas", "geocodificacao", "dados abertos", "gratuito"],
+    keywords: ["openstreetmap", "nominatim", "mapas", "geocodificacao", "endereco", "gps", "lat long", "dados abertos"]
+  },
+  {
+    id: "nasa-api",
+    name: "NASA API",
+    url: "https://api.nasa.gov",
+    category: "API / Dados",
+    section: "ESPECIALIZADOS",
+    description: "Dados espaciais, imagens astronomicas (APOD), clima Marte",
+    tags: ["api", "espaco", "imagens", "dados abertos", "educacao"],
+    keywords: ["nasa", "api", "espaco", "astronomia", "apod", "imagens", "marte", "educacional"]
+  },
+  {
+    id: "openweather",
+    name: "OpenWeather API",
+    url: "https://openweathermap.org/api",
+    category: "API / Clima",
+    section: "ESPECIALIZADOS",
+    description: "Clima atual, previsao 5 dias, poluicao, UV. Free tier: 1000 calls/dia",
+    tags: ["api", "clima", "previsao", "tempo", "meteorologia", "gratuito"],
+    keywords: ["openweather", "clima", "tempo", "previsao", "meteorologia", "temperatura", "chuva", "gratuito"]
+  },
+  {
+    id: "news-api",
+    name: "News API",
+    url: "https://newsapi.org",
+    category: "API / Noticias",
+    section: "ESPECIALIZADOS",
+    description: "Noticias de 80+ fontes. Free tier: 100 requests/dia",
+    tags: ["api", "noticias", "news", "agregador", "gratuito"],
+    keywords: ["news api", "noticias", "jornal", "headlines", "fontes", "agregador", "gratuito"]
+  },
+  {
+    id: "unsplash-api",
+    name: "Unsplash API",
+    url: "https://unsplash.com/developers",
+    category: "API / Imagens",
+    section: "ESPECIALIZADOS",
+    description: "Imagens de alta qualidade. Free tier: 50 req/h. Uso comercial OK",
+    tags: ["api", "imagens", "fotos", "stock", "gratuito", "comercial"],
+    keywords: ["unsplash", "imagens", "fotos", "stock", "background", "thumbnail", "gratuito", "comercial"]
+  },
+  {
+    id: "timezone-db",
+    name: "TimeZoneDB",
+    url: "https://timezonedb.com/api",
+    category: "API / Utilitario",
+    section: "ESPECIALIZADOS",
+    description: "Conversao de fusos horarios e horario de verao",
+    tags: ["api", "fuso horario", "time zone", "horario", "utilitario", "gratuito"],
+    keywords: ["timezone", "fuso horario", "horario de verao", "dst", "conversao", "hora", "regiao", "gratuito"]
+  },
+  {
+    id: "open-library",
+    name: "Open Library API",
+    url: "https://openlibrary.org/developers/api",
+    category: "API / Dados",
+    section: "ESPECIALIZADOS",
+    description: "Dados de livros, ISBN, autores, capas. Dados abertos",
+    tags: ["api", "livros", "biblioteca", "isbn", "educacao", "dados abertos"],
+    keywords: ["open library", "livros", "biblioteca", "isbn", "autores", "educacao", "dados abertos", "leitura"]
+  },
+  {
+    id: "dictionary-api",
+    name: "Dictionary API",
+    url: "https://dictionaryapi.dev",
+    category: "API / NLP",
+    section: "ESPECIALIZADOS",
+    description: "Definicoes, pronuncias, etimologia, sinonimos. Gratuito, sem limites",
+    tags: ["api", "dicionario", "nlp", "definicao", "educacao", "gratuito"],
+    keywords: ["dictionary", "dicionario", "definicao", "significado", "sinonimo", "etimologia", "nlp", "educacao"]
+  },
+  {
+    id: "hugging-face-inference",
+    name: "Hugging Face Inference API",
+    url: "https://huggingface.co/docs/api-inference",
+    category: "API / IA",
+    section: "IA",
+    description: "Modelos de NLP/visao/audio via API. Free tier: 30k tokens/mes",
+    tags: ["api", "ia", "nlp", "machine learning", "modelos", "open source", "gratuito"],
+    keywords: ["hugging face", "inference", "nlp", "machine learning", "modelo", "classificacao", "sentimento", "gratuito"]
+  },
+  {
+    id: "football-data",
+    name: "Football-Data.org",
+    url: "https://www.football-data.org",
+    category: "API / Esportes",
+    section: "ESPECIALIZADOS",
+    description: "Jogos, classificacoes, estatisticas de futebol europeu",
+    tags: ["api", "futebol", "esportes", "estatisticas", "dados", "gratuito"],
+    keywords: ["football data", "futebol", "esportes", "jogos", "classificacao", "estatisticas", "campeonato", "gratuito"]
   }
 ];
 
