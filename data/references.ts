@@ -834,6 +834,16 @@ export const references: Reference[] = [
     description: "Converte qualquer site em APK Android nativo no dispositivo",
     tags: ["android", "apk", "webview", "mobile", "pwa"],
     keywords: ["web to app", "android", "apk", "webview", "converter", "site para app", "mobile", "kotlin"]
+  },
+  {
+    id: "caveman",
+    name: "caveman",
+    url: "https://github.com/JuliusBrussee/caveman",
+    category: "IA / Skills",
+    section: "IA",
+    description: "Skill que corta 75% de tokens mantendo 100% de precisao",
+    tags: ["skills", "tokens", "eficiencia", "agentes", "compressao"],
+    keywords: ["caveman", "tokens", "economia", "eficiencia", "compressao", "skill", "conciso", "direto"]
   }
 ];
 
