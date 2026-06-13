@@ -200,6 +200,16 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Agnosticismo de Infraestrutura e Stack Plugável**: Interfaces e rotinas de backend voltadas para mensageria e gateways de integração devem adotar uma arquitetura plugável via injeção de dependência/variáveis de ambiente, permitindo a substituição transparente de adaptadores de banco de dados (ex: SQLite para PostgreSQL), armazenamento (ex: Local filesystem para S3) e cache (ex: Memory para Redis).
 - **Priorização de Ferramentas Open Source e Self-Hosted**: Para evitar custos recorrentes por mensagem e taxas de lock-in de fornecedores (como APIs de WhatsApp empresariais pagas por envio), priorize a implementação e hospedagem de gateways 100% de código aberto e auto-hospedados (como o OpenWA), mantendo auditoria direta e segurança de dados do tráfego.
 
+## Engenharia de Dados e Bancos de Dados
+
+### 1. Representação de Valores Monetários (Financeiro)
+- **Proibição de Ponto Flutuante**: Nunca utilize tipos de ponto flutuante nativos do processador ou do banco (como `float`, `double` ou `real`) para armazenar, transferir ou realizar operações aritméticas com valores monetários. Computadores operam em aritmética binária fracionária discreta, o que gera erros acumulados de arredondamento inevitáveis.
+- **Tratamento Preciso de Dinheiro**:
+  * **Uso de Tipos Decimais Exatos**: Em linguagens de programação, utilize bibliotecas ou tipos de dados nativos com precisão decimal exata e controle explícito sobre o modo de arredondamento (ex: `BigDecimal` no Java, `decimal` no C#, bibliotecas como `decimal.js` no JavaScript/TypeScript e `BCMath` no PHP).
+  * **Modelagem em Centavos (Inteiros)**: Alternativamente, manipule e armazene todos os valores financeiros em centavos (inteiros/`int`/`bigint` no banco de dados) e converta para decimal apenas no momento da formatação visual na interface do usuário (ex: 100,32 R$ é tratado como `10032` inteiros).
+  * **Tipos de Banco**: No banco de dados relacional, utilize exclusivamente tipos decimais de precisão fixa (como `NUMERIC(precision, scale)` ou `DECIMAL(precision, scale)`) ou guarde em inteiros de alta capacidade (`bigint`). Nunca use tipos que representem dinheiro como strings (`varchar`) ou tipos com comportamento de arredondamento implícito não documentado.
+
+
 
 
 
