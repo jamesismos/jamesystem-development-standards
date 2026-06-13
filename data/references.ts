@@ -861,9 +861,9 @@ export const references: Reference[] = [
     url: "https://github.com/bookorbit/bookorbit",
     category: "Biblioteca / Midia",
     section: "MIDIA",
-    description: "Plataforma de biblioteca pessoal auto-hospedada para e-books, PDFs, audiolivros e mangás (🟢 Verde)",
+    description: "Plataforma de biblioteca pessoal auto-hospedada para e-books, PDFs, audiolivros e mangás (🟢 Free)",
     tags: ["biblioteca", "self-hosted", "leitura", "kobo", "kindle", "metadata"],
-    keywords: ["bookorbit", "biblioteca", "e-books", "pdf", "audiolivros", "mangas", "self-hosted", "koreader", "kobo", "kindle", "oidc", "metadados", "verde"]
+    keywords: ["bookorbit", "biblioteca", "e-books", "pdf", "audiolivros", "mangas", "self-hosted", "koreader", "kobo", "kindle", "oidc", "metadados", "free"]
   },
   {
     id: "whatsapp-web-reveng",
@@ -871,9 +871,9 @@ export const references: Reference[] = [
     url: "https://github.com/sigalor/whatsapp-web-reveng",
     category: "Seguranca / Protocolo",
     section: "SEGURANCA",
-    description: "Engenharia reversa do protocolo cliente-servidor do WhatsApp Web via WebSockets (🟢 Verde)",
+    description: "Engenharia reversa do protocolo cliente-servidor do WhatsApp Web via WebSockets (🟢 Free)",
     tags: ["whatsapp", "reveng", "websocket", "protocolo", "seguranca"],
-    keywords: ["whatsapp", "whatsapp web", "reverse engineering", "engenharia reversa", "reveng", "websocket", "protocolo", "criptografia", "aes", "curve25519", "verde"]
+    keywords: ["whatsapp", "whatsapp web", "reverse engineering", "engenharia reversa", "reveng", "websocket", "protocolo", "criptografia", "aes", "curve25519", "free"]
   },
   {
     id: "awesome-opencode",
@@ -881,9 +881,9 @@ export const references: Reference[] = [
     url: "https://github.com/awesome-opencode/awesome-opencode",
     category: "IA / Codificacao",
     section: "IA",
-    description: "Coleção de plugins, ferramentas e recursos open-source para desenvolvimento auxiliado por IA (🟢 Verde)",
+    description: "Coleção de plugins, ferramentas e recursos open-source para desenvolvimento auxiliado por IA (🟢 Free)",
     tags: ["ia", "plugins", "desenvolvimento", "coding-agents", "ferramentas"],
-    keywords: ["awesome opencode", "opencode", "ia", "plugins", "copilot", "coding agents", "desenvolvimento", "open source", "verde"]
+    keywords: ["awesome opencode", "opencode", "ia", "plugins", "copilot", "coding agents", "desenvolvimento", "open source", "free"]
   },
   {
     id: "clone-wars",
@@ -891,9 +891,9 @@ export const references: Reference[] = [
     url: "https://github.com/GorvGoyl/Clone-Wars",
     category: "Aprendizado / Arquitetura",
     section: "ESPECIALIZADOS",
-    description: "Coleção com mais de 100 clones open source de apps e sites populares para fins educacionais (🟢 Verde)",
+    description: "Coleção com mais de 100 clones open source de apps e sites populares para fins educacionais (🟢 Free)",
     tags: ["clones", "aprendizado", "arquitetura", "full-stack", "curado"],
-    keywords: ["clone wars", "clones", "apps populares", "netflix", "spotify", "instagram", "airbnb", "whatsapp", "educacao", "learning", "arquitetura", "verde"]
+    keywords: ["clone wars", "clones", "apps populares", "netflix", "spotify", "instagram", "airbnb", "whatsapp", "educacao", "learning", "arquitetura", "free"]
   },
   {
     id: "llms-local",
@@ -901,9 +901,9 @@ export const references: Reference[] = [
     url: "https://github.com/0xSojalSec/LLMs-local",
     category: "IA / Local",
     section: "IA",
-    description: "Guia completo e lista curada de ferramentas e plataformas para rodar LLMs localmente (🟢 Verde)",
+    description: "Guia completo e lista curada de ferramentas e plataformas para rodar LLMs localmente (🟢 Free)",
     tags: ["ia", "llm", "local", "offline", "inference"],
-    keywords: ["llms local", "local llm", "ollama", "llama.cpp", "inference", "offline", "setup local", "privacidade", "ia", "verde"]
+    keywords: ["llms local", "local llm", "ollama", "llama.cpp", "inference", "offline", "setup local", "privacidade", "ia", "free"]
   },
   {
     id: "jiruhub",
@@ -911,9 +911,9 @@ export const references: Reference[] = [
     url: "https://github.com/jephersonRD/JiruHub",
     category: "Midia / Desktop",
     section: "MIDIA",
-    description: "Aplicativo desktop open-source para anime, mangá e filmes com sistema extensível de scrapers JS (🟢 Verde)",
+    description: "Aplicativo desktop open-source para anime, mangá e filmes com sistema extensível de scrapers JS (🟢 Free)",
     tags: ["anime", "manga", "desktop", "electron", "react", "plugins"],
-    keywords: ["jiruhub", "miru", "anime", "manga", "desktop", "electron", "react", "scrapers", "extensions", "js plugins", "verde"]
+    keywords: ["jiruhub", "miru", "anime", "manga", "desktop", "electron", "react", "scrapers", "extensions", "js plugins", "free"]
   },
   // APIs GRATUITAS
   {
@@ -1032,7 +1032,7 @@ export const references: Reference[] = [
     url: "https://github.com/public-apis/public-apis",
     category: "Catalogo / APIs",
     section: "ESPECIALIZADOS",
-    description: "Lista curada de 300k+ stars com APIs publicas gratuitas. Categorizado por dominio (🟢 Verde)",
+    description: "Lista curada de 300k+ stars com APIs publicas gratuitas. Categorizado por dominio (🟢 Free)",
     tags: ["catalogo", "api", "lista", "github", "open source", "gratuito"],
     keywords: ["public apis", "catalogo", "lista de apis", "apis gratuitas", "descoberta", "github", "open source", "curado"]
   },
@@ -1054,9 +1054,9 @@ export const references: Reference[] = [
     url: "https://github.com/ItzCrazyKns/Perplexica",
     category: "IA / Busca",
     section: "IA",
-    description: "Alternativa open-source ao Perplexity — busca web com IA, RAG e LLM local (🟢 Verde)",
+    description: "Alternativa open-source ao Perplexity — busca web com IA, RAG e LLM local (🟢 Free)",
     tags: ["busca", "rag", "perplexity", "ia", "self-hosted"],
-    keywords: ["perplexica", "perplexity", "busca ia", "rag", "search ai", "self-hosted", "alternativa", "verde"]
+    keywords: ["perplexica", "perplexity", "busca ia", "rag", "search ai", "self-hosted", "alternativa", "free"]
   },
   {
     id: "open-webui",
@@ -1064,9 +1064,9 @@ export const references: Reference[] = [
     url: "https://github.com/open-webui/open-webui",
     category: "IA / Interface",
     section: "IA",
-    description: "Interface de chat self-hosted para Ollama, OpenAI e modelos locais (🟠 Laranja: free self-hosted, cloud pago)",
+    description: "Interface de chat self-hosted para Ollama, OpenAI e modelos locais (🟠 Paid: free self-hosted, cloud pago)",
     tags: ["chat", "ui", "ollama", "self-hosted", "ia"],
-    keywords: ["open webui", "chat ui", "ollama", "interface", "self-hosted", "local", "modelo", "laranja"]
+    keywords: ["open webui", "chat ui", "ollama", "interface", "self-hosted", "local", "modelo", "paid"]
   },
   {
     id: "jan",
@@ -1074,9 +1074,9 @@ export const references: Reference[] = [
     url: "https://github.com/janhq/jan",
     category: "IA / Desktop",
     section: "IA",
-    description: "ChatGPT offline e local — app desktop open-source para rodar LLMs sem internet (🟢 Verde)",
+    description: "ChatGPT offline e local — app desktop open-source para rodar LLMs sem internet (🟢 Free)",
     tags: ["ia", "local", "offline", "desktop", "llm"],
-    keywords: ["jan", "chatgpt offline", "local llm", "desktop", "sem internet", "privacidade", "verde"]
+    keywords: ["jan", "chatgpt offline", "local llm", "desktop", "sem internet", "privacidade", "free"]
   },
   {
     id: "continue-dev",
@@ -1084,9 +1084,9 @@ export const references: Reference[] = [
     url: "https://github.com/continuedev/continue",
     category: "IA / Codificacao",
     section: "IA",
-    description: "Alternativa open-source ao GitHub Copilot — autocomplete e chat integrado em VS Code e JetBrains (🟢 Verde)",
+    description: "Alternativa open-source ao GitHub Copilot — autocomplete e chat integrado em VS Code e JetBrains (🟢 Free)",
     tags: ["copilot", "autocomplete", "ia", "vscode", "coding"],
-    keywords: ["continue", "copilot", "autocomplete", "vscode", "jetbrains", "ia", "coding", "assistente", "verde"]
+    keywords: ["continue", "copilot", "autocomplete", "vscode", "jetbrains", "ia", "coding", "assistente", "free"]
   },
   {
     id: "khoj",
@@ -1094,9 +1094,9 @@ export const references: Reference[] = [
     url: "https://github.com/khoj-ai/khoj",
     category: "IA / Conhecimento",
     section: "IA",
-    description: "Segundo cérebro com IA — busca em arquivos, notas e web. Self-hosted ou cloud (🟠 Laranja)",
+    description: "Segundo cérebro com IA — busca em arquivos, notas e web. Self-hosted ou cloud (🟠 Paid)",
     tags: ["pkm", "busca", "ia", "segundo-cerebro", "rag"],
-    keywords: ["khoj", "segundo cerebro", "pkm", "busca", "notas", "rag", "ia", "knowledge", "laranja"]
+    keywords: ["khoj", "segundo cerebro", "pkm", "busca", "notas", "rag", "ia", "knowledge", "paid"]
   },
   {
     id: "anythingllm",
@@ -1104,9 +1104,9 @@ export const references: Reference[] = [
     url: "https://github.com/Mintplex-Labs/anything-llm",
     category: "IA / RAG",
     section: "IA",
-    description: "Workspace RAG privado — chat com documentos usando qualquer LLM local ou cloud (🟢 Verde)",
+    description: "Workspace RAG privado — chat com documentos usando qualquer LLM local ou cloud (🟢 Free)",
     tags: ["rag", "documentos", "ia", "privado", "workspace"],
-    keywords: ["anything llm", "rag", "documentos", "chat", "privado", "local", "workspace", "llm", "verde"]
+    keywords: ["anything llm", "rag", "documentos", "chat", "privado", "local", "workspace", "llm", "free"]
   },
   {
     id: "whisper",
@@ -1114,9 +1114,9 @@ export const references: Reference[] = [
     url: "https://github.com/openai/whisper",
     category: "IA / Audio",
     section: "IA",
-    description: "STT (Speech-to-Text) multilíngue open-source da OpenAI — alternativa ao Otter AI (🟢 Verde)",
+    description: "STT (Speech-to-Text) multilíngue open-source da OpenAI — alternativa ao Otter AI (🟢 Free)",
     tags: ["stt", "audio", "transcricao", "ia", "openai"],
-    keywords: ["whisper", "speech to text", "stt", "transcricao", "audio", "openai", "multilingual", "verde"]
+    keywords: ["whisper", "speech to text", "stt", "transcricao", "audio", "openai", "multilingual", "free"]
   },
   {
     id: "podcastfy",
@@ -1124,9 +1124,9 @@ export const references: Reference[] = [
     url: "https://github.com/souzatharsis/podcastfy",
     category: "IA / Audio",
     section: "IA",
-    description: "Converte artigos e documentos em podcasts com IA — alternativa ao NotebookLM Audio (🟢 Verde)",
+    description: "Converte artigos e documentos em podcasts com IA — alternativa ao NotebookLM Audio (🟢 Free)",
     tags: ["podcast", "audio", "ia", "conteudo", "tts"],
-    keywords: ["podcastfy", "podcast", "audio", "notebooklm", "ia", "tts", "conteudo", "documentos", "verde"]
+    keywords: ["podcastfy", "podcast", "audio", "notebooklm", "ia", "tts", "conteudo", "documentos", "free"]
   },
   {
     id: "comfyui",
@@ -1134,9 +1134,9 @@ export const references: Reference[] = [
     url: "https://github.com/comfyanonymous/ComfyUI",
     category: "IA / Imagens",
     section: "IA",
-    description: "Interface de nodes para geração de imagens com Stable Diffusion — alternativa ao Midjourney (🟢 Verde)",
+    description: "Interface de nodes para geração de imagens com Stable Diffusion — alternativa ao Midjourney (🟢 Free)",
     tags: ["imagens", "stable-diffusion", "ia", "nodes", "geracao"],
-    keywords: ["comfyui", "stable diffusion", "imagens", "midjourney", "alternativa", "geracao", "ia", "nodes", "verde"]
+    keywords: ["comfyui", "stable diffusion", "imagens", "midjourney", "alternativa", "geracao", "ia", "nodes", "free"]
   },
   {
     id: "onyx-app",
@@ -1144,9 +1144,9 @@ export const references: Reference[] = [
     url: "https://github.com/onyx-dot-app/onyx",
     category: "IA / Busca Empresarial",
     section: "IA",
-    description: "Alternativa open-source ao Perplexity/ChatGPT Enterprise — RAG, busca web e conectores (🟠 Laranja: MIT core, SSO/RBAC pago)",
+    description: "Alternativa open-source ao Perplexity/ChatGPT Enterprise — RAG, busca web e conectores (🟠 Paid: MIT core, SSO/RBAC pago)",
     tags: ["rag", "busca", "enterprise", "ia", "self-hosted"],
-    keywords: ["onyx", "perplexity", "chatgpt enterprise", "rag", "busca", "conectores", "self-hosted", "laranja"]
+    keywords: ["onyx", "perplexity", "chatgpt enterprise", "rag", "busca", "conectores", "self-hosted", "paid"]
   },
   {
     id: "guppylm",
@@ -1154,9 +1154,9 @@ export const references: Reference[] = [
     url: "https://github.com/arman-bd/guppylm",
     category: "IA / Local",
     section: "IA",
-    description: "Wrapper minimalista para rodar LLMs localmente com interface web leve (🟢 Verde)",
+    description: "Wrapper minimalista para rodar LLMs localmente com interface web leve (🟢 Free)",
     tags: ["llm", "local", "wrapper", "ia", "leve"],
-    keywords: ["guppylm", "llm", "local", "wrapper", "interface", "leve", "verde"]
+    keywords: ["guppylm", "llm", "local", "wrapper", "interface", "leve", "free"]
   },
   {
     id: "codebase-memory-mcp",
@@ -1164,9 +1164,9 @@ export const references: Reference[] = [
     url: "https://github.com/DeusData/codebase-memory-mcp",
     category: "IA / MCP",
     section: "IA",
-    description: "MCP server para memória persistente de codebases — contexto de código entre sessões de agentes (🟢 Verde)",
+    description: "MCP server para memória persistente de codebases — contexto de código entre sessões de agentes (🟢 Free)",
     tags: ["mcp", "memoria", "codebase", "agentes", "contexto"],
-    keywords: ["codebase memory", "mcp", "memoria", "codebase", "agentes", "contexto", "code", "verde"]
+    keywords: ["codebase memory", "mcp", "memoria", "codebase", "agentes", "contexto", "code", "free"]
   },
   {
     id: "chubbyskills",
@@ -1174,9 +1174,9 @@ export const references: Reference[] = [
     url: "https://github.com/chubbyguan/chubbyskills",
     category: "IA / Skills",
     section: "IA",
-    description: "Coleção de skills reutilizáveis para agentes de IA (🟢 Verde)",
+    description: "Coleção de skills reutilizáveis para agentes de IA (🟢 Free)",
     tags: ["skills", "agentes", "ia", "reutilizavel"],
-    keywords: ["chubbyskills", "skills", "agentes", "ia", "reutilizavel", "verde"]
+    keywords: ["chubbyskills", "skills", "agentes", "ia", "reutilizavel", "free"]
   },
   {
     id: "openalice",
@@ -1184,9 +1184,9 @@ export const references: Reference[] = [
     url: "https://github.com/TraderAlice/OpenAlice",
     category: "IA / Trading",
     section: "IA",
-    description: "Framework open-source de trading algorítmico com agentes de IA (🟢 Verde)",
+    description: "Framework open-source de trading algorítmico com agentes de IA (🟢 Free)",
     tags: ["trading", "ia", "agentes", "algoritmo", "financas"],
-    keywords: ["openalice", "trading", "agentes", "algoritmo", "financas", "bolsa", "verde"]
+    keywords: ["openalice", "trading", "agentes", "algoritmo", "financas", "bolsa", "free"]
   },
   {
     id: "lux-tts",
@@ -1194,9 +1194,9 @@ export const references: Reference[] = [
     url: "https://github.com/ysharma3501/LuxTTS",
     category: "IA / Audio",
     section: "IA",
-    description: "TTS open-source com clonagem de voz em 3s de audio, 48khz, roda em CPU e GPU (🟢 Verde)",
+    description: "TTS open-source com clonagem de voz em 3s de audio, 48khz, roda em CPU e GPU (🟢 Free)",
     tags: ["tts", "voz", "clonagem", "audio", "local"],
-    keywords: ["luxtts", "tts", "voz", "clonagem", "audio", "48khz", "local", "verde"]
+    keywords: ["luxtts", "tts", "voz", "clonagem", "audio", "48khz", "local", "free"]
   },
   {
     id: "awesome-llm4cybersecurity",
@@ -1204,9 +1204,9 @@ export const references: Reference[] = [
     url: "https://github.com/tmylla/Awesome-LLM4Cybersecurity",
     category: "IA / Seguranca",
     section: "IA",
-    description: "Lista curada de pesquisas e ferramentas de LLMs aplicados a cibersegurança (🟢 Verde)",
+    description: "Lista curada de pesquisas e ferramentas de LLMs aplicados a cibersegurança (🟢 Free)",
     tags: ["ia", "seguranca", "llm", "ciberseguranca", "curado"],
-    keywords: ["llm4cybersecurity", "ia", "ciberseguranca", "seguranca", "llm", "curado", "verde"]
+    keywords: ["llm4cybersecurity", "ia", "ciberseguranca", "seguranca", "llm", "curado", "free"]
   },
   {
     id: "chatgpt-imagegen",
@@ -1214,9 +1214,9 @@ export const references: Reference[] = [
     url: "https://github.com/leeguooooo/chatgpt-imagegen",
     category: "IA / Imagens",
     section: "IA",
-    description: "Tool para geração de imagens via ChatGPT com integração simplificada (🟢 Verde)",
+    description: "Tool para geração de imagens via ChatGPT com integração simplificada (🟢 Free)",
     tags: ["imagens", "chatgpt", "ia", "geracao"],
-    keywords: ["chatgpt imagegen", "imagens", "chatgpt", "ia", "geracao", "verde"]
+    keywords: ["chatgpt imagegen", "imagens", "chatgpt", "ia", "geracao", "free"]
   },
   {
     id: "codex-orange-book",
@@ -1224,9 +1224,9 @@ export const references: Reference[] = [
     url: "https://github.com/alchaincyf/codex-orange-book",
     category: "IA / Educacao",
     section: "IA",
-    description: "Guia e curadoria de recursos para desenvolvimento com Codex e LLMs (🟢 Verde)",
+    description: "Guia e curadoria de recursos para desenvolvimento com Codex e LLMs (🟢 Free)",
     tags: ["guia", "codex", "llm", "educacao", "curado"],
-    keywords: ["codex orange book", "codex", "llm", "guia", "educacao", "curado", "verde"]
+    keywords: ["codex orange book", "codex", "llm", "guia", "educacao", "curado", "free"]
   },
   // SEGURANCA
   {
@@ -1235,9 +1235,9 @@ export const references: Reference[] = [
     url: "https://web-check.xyz/",
     category: "Seguranca / OSINT",
     section: "SEGURANCA",
-    description: "Plataforma OSINT web — analise completa de qualquer dominio (DNS, headers, TLS, tecnologias, exposicao) (🟢 Verde)",
+    description: "Plataforma OSINT web — analise completa de qualquer dominio (DNS, headers, TLS, tecnologias, exposicao) (🟢 Free)",
     tags: ["osint", "seguranca", "dominio", "recon", "web"],
-    keywords: ["web check", "osint", "dominio", "dns", "tls", "headers", "recon", "seguranca", "verde"]
+    keywords: ["web check", "osint", "dominio", "dns", "tls", "headers", "recon", "seguranca", "free"]
   },
   {
     id: "open-source-web-scanners",
@@ -1245,9 +1245,9 @@ export const references: Reference[] = [
     url: "https://github.com/psiinon/open-source-web-scanners",
     category: "Seguranca / Catalogo",
     section: "SEGURANCA",
-    description: "Lista curada de scanners de segurança web open-source (🟢 Verde)",
+    description: "Lista curada de scanners de segurança web open-source (🟢 Free)",
     tags: ["seguranca", "scanner", "web", "catalogo", "pentest"],
-    keywords: ["web scanners", "scanner", "seguranca", "web", "pentest", "catalogo", "open source", "verde"]
+    keywords: ["web scanners", "scanner", "seguranca", "web", "pentest", "catalogo", "open source", "free"]
   },
   {
     id: "hacker-scoper",
@@ -1255,9 +1255,9 @@ export const references: Reference[] = [
     url: "https://github.com/ItsIgnacioPortal/hacker-scoper",
     category: "Seguranca / Pentest",
     section: "SEGURANCA",
-    description: "CLI para filtrar IPs e domínios dentro do escopo de bug bounty programs (🟢 Verde)",
+    description: "CLI para filtrar IPs e domínios dentro do escopo de bug bounty programs (🟢 Free)",
     tags: ["bug-bounty", "pentest", "escopo", "cli", "seguranca"],
-    keywords: ["hacker scoper", "bug bounty", "pentest", "escopo", "scope", "cli", "seguranca", "verde"]
+    keywords: ["hacker scoper", "bug bounty", "pentest", "escopo", "scope", "cli", "seguranca", "free"]
   },
   {
     id: "pentest-ai",
@@ -1265,9 +1265,9 @@ export const references: Reference[] = [
     url: "https://github.com/0xSteph/pentest-ai",
     category: "Seguranca / IA",
     section: "SEGURANCA",
-    description: "Agente de IA para auxilio em pentests — automatiza reconhecimento e exploração (🟢 Verde)",
+    description: "Agente de IA para auxilio em pentests — automatiza reconhecimento e exploração (🟢 Free)",
     tags: ["pentest", "ia", "agente", "seguranca", "automacao"],
-    keywords: ["pentest ai", "pentest", "ia", "agente", "seguranca", "automacao", "verde"]
+    keywords: ["pentest ai", "pentest", "ia", "agente", "seguranca", "automacao", "free"]
   },
   {
     id: "caido",
@@ -1275,9 +1275,9 @@ export const references: Reference[] = [
     url: "https://github.com/caido/caido",
     category: "Seguranca / Web",
     section: "SEGURANCA",
-    description: "Proxy de auditoria web moderno (alternativa ao Burp Suite) — intercept, replay, fuzzing (🟠 Laranja: community gratis, pro pago)",
+    description: "Proxy de auditoria web moderno (alternativa ao Burp Suite) — intercept, replay, fuzzing (🟠 Paid: community gratis, pro pago)",
     tags: ["proxy", "burp", "pentest", "web", "seguranca"],
-    keywords: ["caido", "burp suite", "proxy", "intercept", "pentest", "web", "seguranca", "laranja"]
+    keywords: ["caido", "burp suite", "proxy", "intercept", "pentest", "web", "seguranca", "paid"]
   },
   {
     id: "obscura-sec",
@@ -1285,9 +1285,9 @@ export const references: Reference[] = [
     url: "https://github.com/h4ckf0r0day/obscura",
     category: "Seguranca / Privacidade",
     section: "SEGURANCA",
-    description: "Ferramenta de obfuscação e privacidade digital (🟢 Verde)",
+    description: "Ferramenta de obfuscação e privacidade digital (🟢 Free)",
     tags: ["seguranca", "privacidade", "obfuscacao", "anonimato"],
-    keywords: ["obscura", "obfuscacao", "privacidade", "seguranca", "anonimato", "verde"]
+    keywords: ["obscura", "obfuscacao", "privacidade", "seguranca", "anonimato", "free"]
   },
   // INFRA & FERRAMENTAS
   {
@@ -1296,9 +1296,9 @@ export const references: Reference[] = [
     url: "https://github.com/beclab/Olares",
     category: "Infraestrutura / Personal Cloud",
     section: "INFRAESTRUTURA",
-    description: "Sistema operacional de nuvem pessoal self-hosted — apps, IA, armazenamento num único OS (🟢 Verde)",
+    description: "Sistema operacional de nuvem pessoal self-hosted — apps, IA, armazenamento num único OS (🟢 Free)",
     tags: ["personal-cloud", "self-hosted", "os", "infraestrutura", "ia"],
-    keywords: ["olares", "personal cloud", "self-hosted", "os", "infraestrutura", "ia", "armazenamento", "verde"]
+    keywords: ["olares", "personal cloud", "self-hosted", "os", "infraestrutura", "ia", "armazenamento", "free"]
   },
   {
     id: "pulse-proxmox",
@@ -1306,9 +1306,9 @@ export const references: Reference[] = [
     url: "https://github.com/rcourtman/Pulse",
     category: "Infraestrutura / Monitoramento",
     section: "INFRAESTRUTURA",
-    description: "Dashboard de monitoramento em tempo real para clusters Proxmox VE (🟢 Verde)",
+    description: "Dashboard de monitoramento em tempo real para clusters Proxmox VE (🟢 Free)",
     tags: ["proxmox", "monitoramento", "dashboard", "infraestrutura", "homelab"],
-    keywords: ["pulse", "proxmox", "monitoramento", "dashboard", "cluster", "homelab", "infraestrutura", "verde"]
+    keywords: ["pulse", "proxmox", "monitoramento", "dashboard", "cluster", "homelab", "infraestrutura", "free"]
   },
   {
     id: "trafexia",
@@ -1316,9 +1316,9 @@ export const references: Reference[] = [
     url: "https://github.com/danieldev23/trafexia",
     category: "Infraestrutura / Analytics",
     section: "INFRAESTRUTURA",
-    description: "Analytics de tráfego web leve e self-hosted (🟢 Verde)",
+    description: "Analytics de tráfego web leve e self-hosted (🟢 Free)",
     tags: ["analytics", "trafego", "web", "self-hosted", "privacidade"],
-    keywords: ["trafexia", "analytics", "trafego", "web", "self-hosted", "privacidade", "verde"]
+    keywords: ["trafexia", "analytics", "trafego", "web", "self-hosted", "privacidade", "free"]
   },
   {
     id: "prefab",
@@ -1326,9 +1326,9 @@ export const references: Reference[] = [
     url: "https://github.com/PrefectHQ/prefab",
     category: "Infraestrutura / Workflows",
     section: "INFRAESTRUTURA",
-    description: "Orquestrador de workflows e pipelines de dados da equipe Prefect (🟢 Verde)",
+    description: "Orquestrador de workflows e pipelines de dados da equipe Prefect (🟢 Free)",
     tags: ["workflow", "pipeline", "orquestrador", "dados", "automacao"],
-    keywords: ["prefab", "prefect", "workflow", "pipeline", "orquestrador", "dados", "automacao", "verde"]
+    keywords: ["prefab", "prefect", "workflow", "pipeline", "orquestrador", "dados", "automacao", "free"]
   },
   // UX & DESIGN
   {
@@ -1337,9 +1337,9 @@ export const references: Reference[] = [
     url: "https://github.com/xandemon/developer-icons",
     category: "UX / Assets",
     section: "UX",
-    description: "Coleção de ícones SVG para tecnologias e ferramentas de desenvolvimento (🟢 Verde)",
+    description: "Coleção de ícones SVG para tecnologias e ferramentas de desenvolvimento (🟢 Free)",
     tags: ["icones", "svg", "design", "assets", "tecnologia"],
-    keywords: ["developer icons", "icones", "svg", "design", "assets", "tecnologia", "verde"]
+    keywords: ["developer icons", "icones", "svg", "design", "assets", "tecnologia", "free"]
   },
   {
     id: "awesome-design-md",
@@ -1347,9 +1347,9 @@ export const references: Reference[] = [
     url: "https://github.com/VoltAgent/awesome-design-md",
     category: "UX / Catalogo",
     section: "UX",
-    description: "Coleção curada de recursos, ferramentas e referências de design para desenvolvedores (🟢 Verde)",
+    description: "Coleção curada de recursos, ferramentas e referências de design para desenvolvedores (🟢 Free)",
     tags: ["design", "catalogo", "ux", "recursos", "curado"],
-    keywords: ["awesome design", "design", "catalogo", "ux", "recursos", "curado", "verde"]
+    keywords: ["awesome design", "design", "catalogo", "ux", "recursos", "curado", "free"]
   },
   {
     id: "humanizer",
@@ -1357,9 +1357,9 @@ export const references: Reference[] = [
     url: "https://github.com/blader/humanizer",
     category: "UX / Texto",
     section: "UX",
-    description: "Biblioteca para humanizar dados — datas, tamanhos, durações em texto legível (🟢 Verde)",
+    description: "Biblioteca para humanizar dados — datas, tamanhos, durações em texto legível (🟢 Free)",
     tags: ["humanizar", "texto", "datas", "ux", "biblioteca"],
-    keywords: ["humanizer", "humanizar", "texto", "datas", "tamanho", "duracao", "legivel", "biblioteca", "verde"]
+    keywords: ["humanizer", "humanizar", "texto", "datas", "tamanho", "duracao", "legivel", "biblioteca", "free"]
   },
   // MIDIA & CRIATIVO
   {
@@ -1368,9 +1368,9 @@ export const references: Reference[] = [
     url: "https://github.com/breferrari/obsidian-mind",
     category: "Conhecimento / PKM",
     section: "MEMORIA",
-    description: "Plugin para Obsidian que adiciona mapeamento mental visual de notas (🟢 Verde)",
+    description: "Plugin para Obsidian que adiciona mapeamento mental visual de notas (🟢 Free)",
     tags: ["obsidian", "pkm", "mapa-mental", "notas", "plugin"],
-    keywords: ["obsidian mind", "obsidian", "pkm", "mapa mental", "notas", "plugin", "verde"]
+    keywords: ["obsidian mind", "obsidian", "pkm", "mapa mental", "notas", "plugin", "free"]
   },
   {
     id: "yutu",
@@ -1378,9 +1378,9 @@ export const references: Reference[] = [
     url: "https://github.com/eat-pray-ai/yutu",
     category: "Midia / CLI",
     section: "MIDIA",
-    description: "CLI completo para gerenciar e operar o YouTube via linha de comando (🟢 Verde)",
+    description: "CLI completo para gerenciar e operar o YouTube via linha de comando (🟢 Free)",
     tags: ["youtube", "cli", "automacao", "midia", "videos"],
-    keywords: ["yutu", "youtube", "cli", "automacao", "videos", "gerenciar", "verde"]
+    keywords: ["yutu", "youtube", "cli", "automacao", "videos", "gerenciar", "free"]
   },
   {
     id: "pocketpaw",
@@ -1388,9 +1388,9 @@ export const references: Reference[] = [
     url: "https://github.com/pocketpaw/pocketpaw",
     category: "Especializado / Pets",
     section: "ESPECIALIZADOS",
-    description: "App open-source de rastreamento e saúde para pets (🟢 Verde)",
+    description: "App open-source de rastreamento e saúde para pets (🟢 Free)",
     tags: ["pets", "saude", "rastreamento", "app"],
-    keywords: ["pocketpaw", "pets", "animais", "saude", "rastreamento", "app", "verde"]
+    keywords: ["pocketpaw", "pets", "animais", "saude", "rastreamento", "app", "free"]
   },
   {
     id: "papra",
@@ -1398,9 +1398,9 @@ export const references: Reference[] = [
     url: "https://github.com/papra-hq/papra",
     category: "Especializado / Documentos",
     section: "ESPECIALIZADOS",
-    description: "Gerenciador de documentos self-hosted com OCR e organização inteligente (🟢 Verde)",
+    description: "Gerenciador de documentos self-hosted com OCR e organização inteligente (🟢 Free)",
     tags: ["documentos", "ocr", "self-hosted", "organizacao", "arquivo"],
-    keywords: ["papra", "documentos", "ocr", "self-hosted", "organizacao", "arquivo", "verde"]
+    keywords: ["papra", "documentos", "ocr", "self-hosted", "organizacao", "arquivo", "free"]
   },
   {
     id: "ebook-treasure-chest",
@@ -1408,9 +1408,9 @@ export const references: Reference[] = [
     url: "https://github.com/jbiaojerry/ebook-treasure-chest",
     category: "Catalogo / Livros",
     section: "ESPECIALIZADOS",
-    description: "Coleção curada de e-books e livros técnicos gratuitos (🟢 Verde)",
+    description: "Coleção curada de e-books e livros técnicos gratuitos (🟢 Free)",
     tags: ["ebooks", "livros", "catalogo", "educacao", "gratuito"],
-    keywords: ["ebook treasure chest", "ebooks", "livros", "catalogo", "educacao", "gratuito", "verde"]
+    keywords: ["ebook treasure chest", "ebooks", "livros", "catalogo", "educacao", "gratuito", "free"]
   },
   {
     id: "openclaw-medical",
@@ -1418,9 +1418,9 @@ export const references: Reference[] = [
     url: "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills",
     category: "IA / Saude",
     section: "IA",
-    description: "Skills medicas especializadas para agentes de IA — diagnostico, triagem e protocolos clinicos (🟢 Verde)",
+    description: "Skills medicas especializadas para agentes de IA — diagnostico, triagem e protocolos clinicos (🟢 Free)",
     tags: ["medico", "ia", "skills", "saude", "clinica"],
-    keywords: ["openclaw medical", "medico", "ia", "skills", "saude", "clinica", "diagnostico", "verde"]
+    keywords: ["openclaw medical", "medico", "ia", "skills", "saude", "clinica", "diagnostico", "free"]
   },
   // FERRAMENTAS WEB (OSINT & DEV)
   {
@@ -1429,9 +1429,9 @@ export const references: Reference[] = [
     url: "https://reveddit.com",
     category: "Seguranca / Web Tools",
     section: "SEGURANCA",
-    description: "Colecao de ferramentas web gratuitas essenciais: reveddit, 12ft.io, archive.is, shodan.io, grep.app, urlscan.io, builtwith.com e mais (🟢 Verde)",
+    description: "Colecao de ferramentas web gratuitas essenciais: reveddit, 12ft.io, archive.is, shodan.io, grep.app, urlscan.io, builtwith.com e mais (🟢 Free)",
     tags: ["osint", "web-tools", "seguranca", "investigacao", "recon"],
-    keywords: ["reveddit", "12ft", "archive.is", "shodan", "builtwith", "grep.app", "urlscan", "viewdns", "spyonweb", "blacklight", "publicwww", "web tools", "osint", "verde"]
+    keywords: ["reveddit", "12ft", "archive.is", "shodan", "builtwith", "grep.app", "urlscan", "viewdns", "spyonweb", "blacklight", "publicwww", "web tools", "osint", "free"]
   },
   // APRENDIZADO - CS FUNDAMENTALS
   {
@@ -1440,9 +1440,9 @@ export const references: Reference[] = [
     url: "https://github.com/ossu/computer-science",
     category: "Educacao / CS",
     section: "CORE",
-    description: "Curriculo completo de Ciência da Computação online e gratuito — equivalente a um bacharelado (🟢 Verde)",
+    description: "Curriculo completo de Ciência da Computação online e gratuito — equivalente a um bacharelado (🟢 Free)",
     tags: ["cs", "educacao", "curriculo", "fundamentos", "gratuito"],
-    keywords: ["ossu", "computer science", "ciencia da computacao", "curriculo", "fundamentos", "educacao", "gratuito", "verde"]
+    keywords: ["ossu", "computer science", "ciencia da computacao", "curriculo", "fundamentos", "educacao", "gratuito", "free"]
   },
   {
     id: "coding-interview-university",
@@ -1450,9 +1450,9 @@ export const references: Reference[] = [
     url: "https://github.com/jwasham/coding-interview-university",
     category: "Educacao / Algoritmos",
     section: "CORE",
-    description: "Plano de estudos completo para entrevistas de engenharia em grandes empresas de tech (🟢 Verde)",
+    description: "Plano de estudos completo para entrevistas de engenharia em grandes empresas de tech (🟢 Free)",
     tags: ["algoritmos", "estruturas-dados", "entrevista", "cs", "educacao"],
-    keywords: ["coding interview university", "algoritmos", "estruturas de dados", "entrevista", "cs", "educacao", "verde"]
+    keywords: ["coding interview university", "algoritmos", "estruturas de dados", "entrevista", "cs", "educacao", "free"]
   },
   {
     id: "system-design-primer",
@@ -1460,9 +1460,9 @@ export const references: Reference[] = [
     url: "https://github.com/donnemartin/system-design-primer",
     category: "Educacao / Arquitetura",
     section: "CORE",
-    description: "Guia de referência para design de sistemas, escalabilidade e arquitetura de software (🟢 Verde)",
+    description: "Guia de referência para design de sistemas, escalabilidade e arquitetura de software (🟢 Free)",
     tags: ["arquitetura", "system-design", "escalabilidade", "fundamentos"],
-    keywords: ["system design primer", "arquitetura", "escalabilidade", "system design", "trade-offs", "fundamentos", "verde"]
+    keywords: ["system design primer", "arquitetura", "escalabilidade", "system design", "trade-offs", "fundamentos", "free"]
   },
   {
     id: "odin-project",
@@ -1470,9 +1470,9 @@ export const references: Reference[] = [
     url: "https://github.com/TheOdinProject/curriculum",
     category: "Educacao / Web",
     section: "CORE",
-    description: "Currículo completo e gratuito de desenvolvimento web full-stack (HTML, CSS, JS, Node, Ruby) (🟢 Verde)",
+    description: "Currículo completo e gratuito de desenvolvimento web full-stack (HTML, CSS, JS, Node, Ruby) (🟢 Free)",
     tags: ["web", "fullstack", "educacao", "curriculo", "gratuito"],
-    keywords: ["odin project", "web development", "fullstack", "html", "css", "javascript", "node", "educacao", "verde"]
+    keywords: ["odin project", "web development", "fullstack", "html", "css", "javascript", "node", "educacao", "free"]
   },
   {
     id: "developer-roadmap",
@@ -1480,9 +1480,9 @@ export const references: Reference[] = [
     url: "https://github.com/kamranahmedse/developer-roadmap",
     category: "Educacao / Carreira",
     section: "CORE",
-    description: "Roadmaps interativos para frontend, backend, DevOps, cloud e outras carreiras em tech (🟢 Verde)",
+    description: "Roadmaps interativos para frontend, backend, DevOps, cloud e outras carreiras em tech (🟢 Free)",
     tags: ["roadmap", "carreira", "frontend", "backend", "devops", "cloud"],
-    keywords: ["developer roadmap", "roadmap", "carreira", "frontend", "backend", "devops", "cloud", "guia", "verde"]
+    keywords: ["developer roadmap", "roadmap", "carreira", "frontend", "backend", "devops", "cloud", "guia", "free"]
   },
   {
     id: "data-engineering-zoomcamp",
@@ -1490,9 +1490,9 @@ export const references: Reference[] = [
     url: "https://github.com/DataTalksClub/data-engineering-zoomcamp",
     category: "Educacao / Dados",
     section: "DADOS",
-    description: "Curso gratuito e prático de engenharia de dados com pipelines, dbt, Spark e cloud (🟢 Verde)",
+    description: "Curso gratuito e prático de engenharia de dados com pipelines, dbt, Spark e cloud (🟢 Free)",
     tags: ["dados", "engenharia", "pipeline", "educacao", "gratuito"],
-    keywords: ["data engineering zoomcamp", "engenharia de dados", "pipeline", "dbt", "spark", "cloud", "educacao", "verde"]
+    keywords: ["data engineering zoomcamp", "engenharia de dados", "pipeline", "dbt", "spark", "cloud", "educacao", "free"]
   },
   {
     id: "ml-for-beginners",
@@ -1500,9 +1500,9 @@ export const references: Reference[] = [
     url: "https://github.com/microsoft/ML-For-Beginners",
     category: "Educacao / IA",
     section: "IA",
-    description: "Curso gratuito de Machine Learning da Microsoft — 12 semanas, 26 lições, projetos práticos (🟢 Verde)",
+    description: "Curso gratuito de Machine Learning da Microsoft — 12 semanas, 26 lições, projetos práticos (🟢 Free)",
     tags: ["ml", "machine-learning", "educacao", "microsoft", "iniciante"],
-    keywords: ["ml for beginners", "machine learning", "microsoft", "educacao", "iniciante", "curso", "verde"]
+    keywords: ["ml for beginners", "machine learning", "microsoft", "educacao", "iniciante", "curso", "free"]
   },
   {
     id: "mlops-zoomcamp",
@@ -1510,9 +1510,9 @@ export const references: Reference[] = [
     url: "https://github.com/DataTalksClub/mlops-zoomcamp",
     category: "Educacao / MLOps",
     section: "DADOS",
-    description: "Curso gratuito de MLOps — deploy, monitoramento e ciclo de vida de modelos de ML em producao (🟢 Verde)",
+    description: "Curso gratuito de MLOps — deploy, monitoramento e ciclo de vida de modelos de ML em producao (🟢 Free)",
     tags: ["mlops", "ml", "deploy", "educacao", "producao"],
-    keywords: ["mlops zoomcamp", "mlops", "machine learning", "deploy", "monitoramento", "producao", "educacao", "verde"]
+    keywords: ["mlops zoomcamp", "mlops", "machine learning", "deploy", "monitoramento", "producao", "educacao", "free"]
   },
   {
     id: "owasp-cheatsheet",
@@ -1520,9 +1520,9 @@ export const references: Reference[] = [
     url: "https://github.com/OWASP/CheatSheetSeries",
     category: "Seguranca / Referencia",
     section: "SEGURANCA",
-    description: "Referência definitiva de segurança web da OWASP — checklists de vulnerabilidades, defesas e boas práticas (🟢 Verde)",
+    description: "Referência definitiva de segurança web da OWASP — checklists de vulnerabilidades, defesas e boas práticas (🟢 Free)",
     tags: ["owasp", "seguranca", "web", "vulnerabilidade", "referencia"],
-    keywords: ["owasp", "cheatsheet", "seguranca", "web", "vulnerabilidade", "sql injection", "xss", "csrf", "referencia", "verde"]
+    keywords: ["owasp", "cheatsheet", "seguranca", "web", "vulnerabilidade", "sql injection", "xss", "csrf", "referencia", "free"]
   },
   {
     id: "book-of-secret-knowledge",
@@ -1530,9 +1530,9 @@ export const references: Reference[] = [
     url: "https://github.com/trimstray/the-book-of-secret-knowledge",
     category: "Educacao / Linux",
     section: "CORE",
-    description: "Compendio de conhecimentos sobre Linux, redes, ferramentas CLI e sysadmin (🟢 Verde)",
+    description: "Compendio de conhecimentos sobre Linux, redes, ferramentas CLI e sysadmin (🟢 Free)",
     tags: ["linux", "cli", "redes", "sysadmin", "referencia"],
-    keywords: ["book of secret knowledge", "linux", "cli", "redes", "sysadmin", "ferramentas", "referencia", "verde"]
+    keywords: ["book of secret knowledge", "linux", "cli", "redes", "sysadmin", "ferramentas", "referencia", "free"]
   },
   {
     id: "free-programming-books",
@@ -1540,9 +1540,9 @@ export const references: Reference[] = [
     url: "https://github.com/EbookFoundation/free-programming-books",
     category: "Educacao / Livros",
     section: "CORE",
-    description: "Lista curada de livros gratuitos de programação em mais de 40 idiomas — a maior do GitHub (🟢 Verde)",
+    description: "Lista curada de livros gratuitos de programação em mais de 40 idiomas — a maior do GitHub (🟢 Free)",
     tags: ["livros", "programacao", "gratuito", "educacao", "catalogo"],
-    keywords: ["free programming books", "livros", "programacao", "gratuito", "educacao", "catalogo", "verde"]
+    keywords: ["free programming books", "livros", "programacao", "gratuito", "educacao", "catalogo", "free"]
   }
 ];
 

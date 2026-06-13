@@ -202,46 +202,46 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 | IA & Agents | Midia & Visual | Infra & Mobile | Integracao & Workflows | Geodata & Tracking | Mensageria & Gateways |
 |---|---|---|---|---|---|
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) | [n8n-workflows](https://github.com/Zie619/n8n-workflows) (🟠 Laranja) | [Dawarich](https://github.com/Freika/dawarich) (🟢 Verde) | [OpenWA](https://github.com/rmyndharis/OpenWA) (🟢 Verde) |
-| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | [n8n](https://github.com/n8n-io/n8n) (🟢 Verde) | | [whatsapp-web-reveng](https://github.com/sigalor/whatsapp-web-reveng) (🟢 Verde) |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | [Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) (🟢 Verde) | | |
-| [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | [Termix](https://github.com/Termix-SSH/Termix) (🟢 Verde) | | | |
-| [gnhf](https://github.com/kunchenguid/gnhf) (🟢 Verde) | [effective-html](https://github.com/plannotator/effective-html) (🟢 Verde) | [donutbrowser](https://github.com/zhom/donutbrowser) (🟢 Verde) | | | |
-| [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (🟢 Verde) | [petiglyph](https://github.com/petipoua/petiglyph) (🟢 Verde) | [cal.diy](https://github.com/calcom/cal.diy) (🟢 Verde) | | | |
-| [freebuff](https://freebuff.com/) (🟢 Verde) | [sniffnet](https://github.com/GyulyVGC/sniffnet) (🟢 Verde) | [meteroid](https://github.com/meteroid-oss/meteroid) (🟢 Verde) | | | |
-| [deep-project](https://github.com/piercelamb/deep-project) (🟢 Verde) | [bookorbit](https://github.com/bookorbit/bookorbit) (🟢 Verde) | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (🟢 Verde) | | | |
-| [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) (🟢 Verde) | [JiruHub](https://github.com/jephersonRD/JiruHub) (🟢 Verde) | | | | |
-| [improve](https://github.com/shadcn/improve) (🟢 Verde) | | | | | |
-| [TOKENICODE](https://github.com/yiliqi78/TOKENICODE) (🟢 Verde) | | | | | |
-| [OpenHands](https://github.com/All-Hands-AI/OpenHands) (🟢 Verde) | | | | | |
-| [hermes-agent](https://github.com/NousResearch/hermes-agent) (🟢 Verde) | | | | | |
-| [crewAI](https://github.com/crewAIInc/crewAI) (🟢 Verde) | | | | | |
-| [aider](https://github.com/paul-gauthier/aider) (🟢 Verde) | | | | | |
-| [langgraph](https://github.com/langchain-ai/langgraph) (🟢 Verde) | | | | | |
-| [browser-use](https://github.com/browser-use/browser-use) (🟢 Verde) | | | | | |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (🟢 Verde) | | | | | |
-| [claude-task-master](https://github.com/eyaltoledano/claude-task-master) (🟢 Verde) | | | | | |
-| [Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (🟢 Verde) | | | | | |
-| [awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) (🟢 Verde) | | | | | |
-| [LLMs-local](https://github.com/0xSojalSec/LLMs-local) (🟢 Verde) | | | | | |
-| [Perplexica](https://github.com/ItzCrazyKns/Perplexica) (🟢 Verde) | [yutu](https://github.com/eat-pray-ai/yutu) (🟢 Verde) | [Olares](https://github.com/beclab/Olares) (🟢 Verde) | | | |
-| [Open WebUI](https://github.com/open-webui/open-webui) (🟠 Laranja) | [Obsidian Mind](https://github.com/breferrari/obsidian-mind) (🟢 Verde) | [Pulse](https://github.com/rcourtman/Pulse) (🟢 Verde) | | | |
-| [Jan](https://github.com/janhq/jan) (🟢 Verde) | [developer-icons](https://github.com/xandemon/developer-icons) (🟢 Verde) | [Trafexia](https://github.com/danieldev23/trafexia) (🟢 Verde) | | | |
-| [Continue](https://github.com/continuedev/continue) (🟢 Verde) | [Humanizer](https://github.com/blader/humanizer) (🟢 Verde) | [Prefab](https://github.com/PrefectHQ/prefab) (🟢 Verde) | | | |
-| [Khoj](https://github.com/khoj-ai/khoj) (🟠 Laranja) | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (🟢 Verde) | [Papra](https://github.com/papra-hq/papra) (🟢 Verde) | | | |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (🟢 Verde) | [chatgpt-imagegen](https://github.com/leeguooooo/chatgpt-imagegen) (🟢 Verde) | [PocketPaw](https://github.com/pocketpaw/pocketpaw) (🟢 Verde) | | | |
-| [Whisper](https://github.com/openai/whisper) (🟢 Verde) | [Codex Orange Book](https://github.com/alchaincyf/codex-orange-book) (🟢 Verde) | | | | |
-| [Podcastfy](https://github.com/souzatharsis/podcastfy) (🟢 Verde) | | | | | |
-| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (🟢 Verde) | | | | | |
-| [Onyx](https://github.com/onyx-dot-app/onyx) (🟠 Laranja) | | | | | |
-| [GuppyLM](https://github.com/arman-bd/guppylm) (🟢 Verde) | | | | | |
-| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) (🟢 Verde) | | | | | |
-| [ChubbySkills](https://github.com/chubbyguan/chubbyskills) (🟢 Verde) | | | | | |
-| [OpenAlice](https://github.com/TraderAlice/OpenAlice) (🟢 Verde) | | | | | |
-| [LuxTTS](https://github.com/ysharma3501/LuxTTS) (🟢 Verde) | | | | | |
-| [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢 Verde) | | | | | |
-| [OpenClaw Medical Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) (🟢 Verde) | | | | | |
-| [ML For Beginners](https://github.com/microsoft/ML-For-Beginners) (🟢 Verde) | | | | | |
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) | [n8n-workflows](https://github.com/Zie619/n8n-workflows) (🟠 Paid) | [Dawarich](https://github.com/Freika/dawarich) (🟢 Free) | [OpenWA](https://github.com/rmyndharis/OpenWA) (🟢 Free) |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | [n8n](https://github.com/n8n-io/n8n) (🟢 Free) | | [whatsapp-web-reveng](https://github.com/sigalor/whatsapp-web-reveng) (🟢 Free) |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | [Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) (🟢 Free) | | |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | [Termix](https://github.com/Termix-SSH/Termix) (🟢 Free) | | | |
+| [gnhf](https://github.com/kunchenguid/gnhf) (🟢 Free) | [effective-html](https://github.com/plannotator/effective-html) (🟢 Free) | [donutbrowser](https://github.com/zhom/donutbrowser) (🟢 Free) | | | |
+| [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (🟢 Free) | [petiglyph](https://github.com/petipoua/petiglyph) (🟢 Free) | [cal.diy](https://github.com/calcom/cal.diy) (🟢 Free) | | | |
+| [freebuff](https://freebuff.com/) (🟢 Free) | [sniffnet](https://github.com/GyulyVGC/sniffnet) (🟢 Free) | [meteroid](https://github.com/meteroid-oss/meteroid) (🟢 Free) | | | |
+| [deep-project](https://github.com/piercelamb/deep-project) (🟢 Free) | [bookorbit](https://github.com/bookorbit/bookorbit) (🟢 Free) | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (🟢 Free) | | | |
+| [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) (🟢 Free) | [JiruHub](https://github.com/jephersonRD/JiruHub) (🟢 Free) | | | | |
+| [improve](https://github.com/shadcn/improve) (🟢 Free) | | | | | |
+| [TOKENICODE](https://github.com/yiliqi78/TOKENICODE) (🟢 Free) | | | | | |
+| [OpenHands](https://github.com/All-Hands-AI/OpenHands) (🟢 Free) | | | | | |
+| [hermes-agent](https://github.com/NousResearch/hermes-agent) (🟢 Free) | | | | | |
+| [crewAI](https://github.com/crewAIInc/crewAI) (🟢 Free) | | | | | |
+| [aider](https://github.com/paul-gauthier/aider) (🟢 Free) | | | | | |
+| [langgraph](https://github.com/langchain-ai/langgraph) (🟢 Free) | | | | | |
+| [browser-use](https://github.com/browser-use/browser-use) (🟢 Free) | | | | | |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (🟢 Free) | | | | | |
+| [claude-task-master](https://github.com/eyaltoledano/claude-task-master) (🟢 Free) | | | | | |
+| [Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (🟢 Free) | | | | | |
+| [awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) (🟢 Free) | | | | | |
+| [LLMs-local](https://github.com/0xSojalSec/LLMs-local) (🟢 Free) | | | | | |
+| [Perplexica](https://github.com/ItzCrazyKns/Perplexica) (🟢 Free) | [yutu](https://github.com/eat-pray-ai/yutu) (🟢 Free) | [Olares](https://github.com/beclab/Olares) (🟢 Free) | | | |
+| [Open WebUI](https://github.com/open-webui/open-webui) (🟠 Paid) | [Obsidian Mind](https://github.com/breferrari/obsidian-mind) (🟢 Free) | [Pulse](https://github.com/rcourtman/Pulse) (🟢 Free) | | | |
+| [Jan](https://github.com/janhq/jan) (🟢 Free) | [developer-icons](https://github.com/xandemon/developer-icons) (🟢 Free) | [Trafexia](https://github.com/danieldev23/trafexia) (🟢 Free) | | | |
+| [Continue](https://github.com/continuedev/continue) (🟢 Free) | [Humanizer](https://github.com/blader/humanizer) (🟢 Free) | [Prefab](https://github.com/PrefectHQ/prefab) (🟢 Free) | | | |
+| [Khoj](https://github.com/khoj-ai/khoj) (🟠 Paid) | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (🟢 Free) | [Papra](https://github.com/papra-hq/papra) (🟢 Free) | | | |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (🟢 Free) | [chatgpt-imagegen](https://github.com/leeguooooo/chatgpt-imagegen) (🟢 Free) | [PocketPaw](https://github.com/pocketpaw/pocketpaw) (🟢 Free) | | | |
+| [Whisper](https://github.com/openai/whisper) (🟢 Free) | [Codex Orange Book](https://github.com/alchaincyf/codex-orange-book) (🟢 Free) | | | | |
+| [Podcastfy](https://github.com/souzatharsis/podcastfy) (🟢 Free) | | | | | |
+| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (🟢 Free) | | | | | |
+| [Onyx](https://github.com/onyx-dot-app/onyx) (🟠 Paid) | | | | | |
+| [GuppyLM](https://github.com/arman-bd/guppylm) (🟢 Free) | | | | | |
+| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) (🟢 Free) | | | | | |
+| [ChubbySkills](https://github.com/chubbyguan/chubbyskills) (🟢 Free) | | | | | |
+| [OpenAlice](https://github.com/TraderAlice/OpenAlice) (🟢 Free) | | | | | |
+| [LuxTTS](https://github.com/ysharma3501/LuxTTS) (🟢 Free) | | | | | |
+| [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢 Free) | | | | | |
+| [OpenClaw Medical Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) (🟢 Free) | | | | | |
+| [ML For Beginners](https://github.com/microsoft/ML-For-Beginners) (🟢 Free) | | | | | |
 
 Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢)
 
@@ -253,7 +253,7 @@ Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treas
 
 ### Aprendizado e Teoria de Sistemas Distribuídos
 
-Recursos consolidados de arquitetura, escalabilidade e teoria de sistemas em produção (todos sob licença livre / 🟢 Verde):
+Recursos consolidados de arquitetura, escalabilidade e teoria de sistemas em produção (todos sob licença livre / 🟢 Free):
 
 - **Fundamentos e Design de Sistemas**:
   * [System Design Primer](https://github.com/donnemartin/system-design-primer): Guia de referência para escalabilidade, padrões de sistema e trade-offs.
@@ -270,7 +270,7 @@ Recursos consolidados de arquitetura, escalabilidade e teoria de sistemas em pro
 
 ---
 
-### Roadmaps de Aprendizado em CS (todos 🟢 Verde)
+### Roadmaps de Aprendizado em CS (todos 🟢 Free)
 
 Recursos completos e gratuitos para construção de base técnica sólida:
 
@@ -285,15 +285,15 @@ Recursos completos e gratuitos para construção de base técnica sólida:
 
 | Dados | Clima | Noticias | Utilitarias | Financeiras | IA & LLM |
 |---|---|---|---|---|---|
-| [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) | [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/openfinance) | [Hugging Face](https://huggingface.co/docs/api-inference) (🟢 Verde) |
-| [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Verde*) |
+| [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) | [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/openfinance) | [Hugging Face](https://huggingface.co/docs/api-inference) (🟢 Free) |
+| [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Free*) |
 | [Open Library](https://openlibrary.org/developers/api) | | | [Dictionary API](https://dictionaryapi.dev) | | |
 
-**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) (🟢 Verde) | [Free APIs](https://free-apis.github.io/)
+**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) (🟢 Free) | [Free APIs](https://free-apis.github.io/)
 
 Ver: [references/free-apis.md](references/free-apis.md) — catalogo completo com termos, limites, licencas, matriz de decisao e licoes.
 
-\* **OpenAI Free Data-Sharing (🟢 Verde)**: Limite diário grátis condicionado à autorização de uso dos inputs/outputs para treinamento de IA. Proibido para dados de clientes finais e ERPCONTROLL.
+\* **OpenAI Free Data-Sharing (🟢 Free)**: Limite diário grátis condicionado à autorização de uso dos inputs/outputs para treinamento de IA. Proibido para dados de clientes finais e ERPCONTROLL.
 
 As referencias nao sao adotadas automaticamente.
 
