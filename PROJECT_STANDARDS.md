@@ -190,5 +190,12 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 ### 2. Segurança operacional e Backup
 - **Segurança de Auto-Update para Dados Críticos**: Sistemas operacionais ou self-hosted que persistam séries temporais densas ou dados históricos sensíveis (ex: logs de localização de anos) devem desencorajar pipelines de atualização automática (auto-updates) sem antes forçar triggers de backup e leitura manual de release notes, minimizando riscos de corrupção ou incompatibilidade de schemas estruturais.
 
+## Comunicação e Mensageria
+
+### 1. Integração de Gateways e Mensageria (OpenWA)
+- **Agnosticismo de Infraestrutura e Stack Plugável**: Interfaces e rotinas de backend voltadas para mensageria e gateways de integração devem adotar uma arquitetura plugável via injeção de dependência/variáveis de ambiente, permitindo a substituição transparente de adaptadores de banco de dados (ex: SQLite para PostgreSQL), armazenamento (ex: Local filesystem para S3) e cache (ex: Memory para Redis).
+- **Priorização de Ferramentas Open Source e Self-Hosted**: Para evitar custos recorrentes por mensagem e taxas de lock-in de fornecedores (como APIs de WhatsApp empresariais pagas por envio), priorize a implementação e hospedagem de gateways 100% de código aberto e auto-hospedados (como o OpenWA), mantendo auditoria direta e segurança de dados do tráfego.
+
+
 
 
