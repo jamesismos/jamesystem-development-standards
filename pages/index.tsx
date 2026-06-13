@@ -8,7 +8,19 @@ export default function Home() {
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();
     return references.filter((ref) => {
-      const matchesSection = activeSection === 'TODOS' || ref.section === activeSection;
+      let matchesSection = true;
+      if (activeSection !== 'TODOS') {
+        if (activeSection === 'FREE') {
+          const isPaid = ref.description.includes('🟠') || ref.keywords.includes('paid');
+          matchesSection = !isPaid;
+        } else if (activeSection === 'PAGO') {
+          const isPaid = ref.description.includes('🟠') || ref.keywords.includes('paid');
+          matchesSection = isPaid;
+        } else {
+          matchesSection = ref.section === activeSection;
+        }
+      }
+
       if (!q) return matchesSection;
       const matchesQuery =
         ref.name.toLowerCase().includes(q) ||
@@ -57,6 +69,19 @@ export default function Home() {
         >
           TODOS
         </button>
+        <button
+          className={`section-btn cost-btn-free ${activeSection === 'FREE' ? 'active' : ''}`}
+          onClick={() => setActiveSection('FREE')}
+        >
+          FREE 🟢
+        </button>
+        <button
+          className={`section-btn cost-btn-paid ${activeSection === 'PAGO' ? 'active' : ''}`}
+          onClick={() => setActiveSection('PAGO')}
+        >
+          PAGO 🟠
+        </button>
+        <span className="divider">|</span>
         {sections.map((sec) => {
           const brandClass = sec === 'JAMESYSTEM' ? 'brand-jamesystem' : sec === 'JAMESTECH' ? 'brand-jamestech' : '';
           return (
