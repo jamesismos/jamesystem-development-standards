@@ -315,6 +315,7 @@ Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll*
 - **Desacoplamento e Filas Assíncronas**: A comunicação com os webservices da SEFAZ é inerentemente instável, lenta e sujeita a timeouts. Nunca efetue chamadas síncronas de transmissão de nota fiscal diretamente na thread de requisição do usuário. Utilize filas de processamento assíncrono (ex: RabbitMQ, Redis queues) para enfileirar e processar o lote de XMLs em segundo plano.
 - **Segurança de Certificados Digitais**: Certificados digitais (A1/PFX) de clientes e emissores contêm dados altamente sensíveis de assinatura e procuração jurídica. Armazene-os de forma criptografada (ex: criptografia simétrica AES-256) no banco de dados e utilize variáveis de ambiente seguras (Key Vaults) para guarda das chaves de criptografia.
 - **Armazenamento de XMLs Autorizados**: A guarda do XML autorizado pela SEFAZ por no mínimo 5 anos é uma obrigação legal fiscal (SPED). Salve o XML assinado e autorizado em serviços de Object Storage redundantes (S3, Cloudflare R2) e registre apenas o caminho/URI no banco de dados.
+- **Monitoramento de Webservices e Validação Sandbox (Padrão TecnoSpeed)**: Em rotinas de depuração de rejeições ou erros de schemas na SEFAZ, utilize validadores de XML externos e painéis de status de terceiros (ex: TecnoSpeed Ferramentas) para verificar se o erro provém de incompatibilidade de layout (schemas XML desatualizados) ou instabilidades generalizadas no servidor autorizador da UF de destino, evitando alterações desnecessárias no parser interno de XML.
 
 
 

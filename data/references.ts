@@ -1935,6 +1935,18 @@ export const references: Reference[] = [
     keywords: ["sped-nfe", "nfephp", "nota fiscal", "sefaz", "assinatura digital", "certificado a1", "certificado a3", "nfe", "nfce", "free"],
     manual: "### SPED-NFe (NFePHP) - Manual de Integração e Uso\n\nA biblioteca sped-nfe é a principal referência open-source em PHP para comunicação direta com a SEFAZ de todos os estados brasileiros, cobrindo geração de XML, assinatura com certificado digital e consulta de protocolos.\n\n#### 1. Instalação via Composer\n```bash\ncomposer require nfephp-org/sped-nfe\n```\n\n#### 2. Assinatura de XML com Certificado Digital (Exemplo Básico)\n```php\nuse NFePHP\\NFe\\Tools;\nuse NFePHP\\Common\\Certificate;\n\n// Carrega o certificado digital PFX (A1)\n$pfxContent = file_get_contents('caminho/para/certificado.pfx');\n$password = 'senha-do-certificado';\n$certificate = Certificate::readPfx($pfxContent, $password);\n\n// Carrega as configurações do emitente (ambiente, tipo de emissão, etc.)\n$configJson = json_encode([\n    \"atualizacao\" => \"2026-01-01 00:00:00\",\n    \"tpAmb\" => 2, // 1 - Produção, 2 - Homologação\n    \"razaosocial\" => \"Minha Empresa LTDA\",\n    \"cnpj\" => \"00000000000000\",\n    \"siglaUF\" => \"SP\",\n    \"schemes\" => \"PL_009_V4\",\n    \"versao\" => \"4.00\"\n]);\n\n$tools = new Tools($configJson, $certificate);\n```\n\n#### 3. Emissão de Notas Fiscais no CONTROLL\nAo projetar a infraestrutura de faturamento do **ERP Controll**, isole a biblioteca fiscal em um microsserviço ou worker desacoplado. A comunicação com a SEFAZ é síncrona e lenta; utilize filas assíncronas (ex: RabbitMQ, Redis queues) para processar o lote de notas sem bloquear o fluxo principal da aplicação."
   },
+  {
+    id: "tecnospeed-ferramentas",
+    name: "TecnoSpeed Ferramentas Gratuitas",
+    url: "https://www.tecnospeed.com.br/ferramentas-gratuitas",
+    category: "Fiscal / Utilitarios",
+    section: "ESPECIALIZADOS",
+    description: "Coleção de ferramentas gratuitas para desenvolvedores fiscais — Monitor SEFAZ, Validador XML, Visualizador DANFE/DACTE e Conversor de Certificados (🟢 Free)",
+    tags: ["fiscal", "danfe", "xml", "certificado-digital", "sefaz", "utilitarios"],
+    keywords: ["tecnospeed", "ferramentas gratuitas", "status sefaz", "validador xml", "visualizador danfe", "conversor certificado", "free"],
+    manual: "### TecnoSpeed Ferramentas Gratuitas - Manual de Uso\n\nA suíte de ferramentas gratuitas da TecnoSpeed auxilia desenvolvedores de ERPs e sistemas fiscais no Brasil a validar arquivos XML, monitorar a SEFAZ e converter certificados.\n\n#### 1. Monitor SEFAZ\n* Acompanha o status e a disponibilidade de comunicação das SEFAZ autorizadoras de todas as UFs brasileiras.\n* Útil para validar se falhas de emissão são causadas por indisponibilidade do webservice do governo.\n\n#### 2. Validador de XML e Visualizador DANFE\n* Valida a estrutura de arquivos XML da NF-e ou NFC-e contra os schemas da Nota Técnica correspondente.\n* Renderiza representações visuais em PDF do DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) a partir do XML.\n\n#### 3. Conversor de Certificado Digital\n* Conversão rápida e segura de certificados digitais para formatos específicos necessários no ecossistema de infraestrutura de faturamento (ex: converter `.pfx` para pares de chaves `.key` e `.crt`)."
+  },
+
 
 
   // PESQUISA E ACADEMICO (SCI-HUB & SCI-BOT)
