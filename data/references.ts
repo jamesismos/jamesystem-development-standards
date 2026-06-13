@@ -1946,6 +1946,18 @@ export const references: Reference[] = [
     keywords: ["tecnospeed", "ferramentas gratuitas", "status sefaz", "validador xml", "visualizador danfe", "conversor certificado", "free"],
     manual: "### TecnoSpeed Ferramentas Gratuitas - Manual de Uso\n\nA suíte de ferramentas gratuitas da TecnoSpeed auxilia desenvolvedores de ERPs e sistemas fiscais no Brasil a validar arquivos XML, monitorar a SEFAZ e converter certificados.\n\n#### 1. Monitor SEFAZ\n* Acompanha o status e a disponibilidade de comunicação das SEFAZ autorizadoras de todas as UFs brasileiras.\n* Útil para validar se falhas de emissão são causadas por indisponibilidade do webservice do governo.\n\n#### 2. Validador de XML e Visualizador DANFE\n* Valida a estrutura de arquivos XML da NF-e ou NFC-e contra os schemas da Nota Técnica correspondente.\n* Renderiza representações visuais em PDF do DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) a partir do XML.\n\n#### 3. Conversor de Certificado Digital\n* Conversão rápida e segura de certificados digitais para formatos específicos necessários no ecossistema de infraestrutura de faturamento (ex: converter `.pfx` para pares de chaves `.key` e `.crt`)."
   },
+  {
+    id: "free-for-dev",
+    name: "Free-For.Dev",
+    url: "https://free-for.dev",
+    category: "Infraestrutura / Catalogo",
+    section: "ESPECIALIZADOS",
+    description: "Índice massivo e colaborativo de serviços de nuvem, bancos de dados, APIs e infraestruturas com tiers gratuitos para desenvolvedores (🟢 Free)",
+    tags: ["infraestrutura", "saas", "paas", "iaas", "banco-de-dados", "catalogo"],
+    keywords: ["free-for-dev", "free for dev", "servicos gratis", "cloud gratis", "banco de dados gratis", "hosting gratis", "apis gratis", "free"],
+    manual: "### Free-For.Dev - Manual de Referência e Redução de Custos\n\nO free-for.dev é a principal coletânea open-source da internet mapeando serviços de nuvem gratuitos para desenvolvedores e startups. Ele atua como base para desenhar arquiteturas de baixo ou custo zero.\n\n#### 1. Principais Categorias e Serviços Recomendados\n* **Hospedagem & PaaS**:\n  * **Vercel**: Hospedagem gratuita para frontends estáticos e Serverless.\n  * **Netlify**: Alternativa robusta para deploys Jamstack.\n  * **Render / Railway**: Hospedagem leve para pequenas APIs e containers com tiers free limitados.\n* **Bancos de Dados**:\n  * **Supabase**: PostgreSQL gratuito (2 projetos com 500MB de espaço).\n  * **MongoDB Atlas**: Cluster compartilhado gratuito com 512MB de armazenamento.\n  * **Neon**: Serverless PostgreSQL gratuito.\n* **APIs / CDNs / Email**:\n  * **Resend**: Envio de até 3.000 emails gratuitos por mês com DX moderna.\n  * **Cloudflare**: DNS, CDN global, DDoS protection e Workers gratuitos.\n\n#### 2. Regra de Arquitetura JAMESYSTEM para Custo Zero\nAo conceber novos aplicativos, priorize a combinação de serviços com tiers gratuitos generosos para manter o custo operacional de novos MVPs estritamente em R$ 0. Exemplo: Frontend na Vercel + Banco de dados no Supabase + Envio de e-mail com Resend + Cache/CDN na Cloudflare."
+  },
+
 
 
 
