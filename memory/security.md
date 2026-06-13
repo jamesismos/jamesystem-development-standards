@@ -26,9 +26,14 @@
   * Triggers ou Webhooks expostos publicamente sem autenticação ativa.
   * Agentes com acesso combinado a ferramentas de execução de código e conexões HTTP de saída (risco crítico de Execução de Código Remoto - RCE).
 
+## Vazamento de Dados via Model Training (Privacidade de APIs)
+
+- **Proibição de APIs com Data-Sharing Ativo**: É estritamente proibido o uso de tiers ou chaves de API gratuitas baseadas em compartilhamento de dados de treinamento (ex: *OpenAI Free Data-Sharing Tier*) para processar código-fonte proprietário de repositórios privados da JAMESYSTEM ou dados reais/sensíveis de clientes (LGPD/Multiempresa). Tais limites gratuitos devem ser usados apenas em ambientes sandbox/desenvolvimento local com mocks.
+
 ## Sinais Para Acionar Seguranca
 
 Login, cadastro, banco, upload, pagamento, webhooks, dados pessoais ou APIs publicas.
+
 
 
 

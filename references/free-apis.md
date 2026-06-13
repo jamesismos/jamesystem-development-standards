@@ -204,6 +204,30 @@ Este documento cataloga APIs gratuitas e publicas uteis para produtos JAMESYSTEM
 
 ---
 
+### OpenAI Free Data-Sharing Tier (Hidden Tier)
+**URL**: https://platform.openai.com
+**Uso**: Acesso gratuito diário à API oficial da OpenAI mediante ativação de compartilhamento de dados.
+- **gpt-5.5 / Modelos avançados**: ~250.000 tokens grátis/dia (contas selecionadas/avançadas até 10M/dia).
+- **Modelos Mini (ex: gpt-4o-mini)**: ~2.500.000 tokens grátis/dia.
+**Ativação**: `platform.openai.com` -> Perfil (canto inferior esquerdo) -> Profile Settings -> Data Controls -> Tab "Sharing" -> Ativar "share inputs and outputs with OpenAI" -> Selecionar "enabled for all projects". A ativação é confirmada pelo banner verde *"You are eligible for free daily usage"*.
+**Licenca/Termos**: Proprietária. Os dados fornecidos e gerados nos fluxos de API **serão usados para treinar os modelos da OpenAI**.
+
+**Licao**: Limites gratuitos robustos podem viabilizar MVPs e ferramentas auxiliares internas a custo zero, mas o preço é pago com a perda de privacidade dos dados.
+
+**Quando usar**: 
+- Testes rápidos e sandbox de agentes.
+- Ferramentas utilitárias que lidam estritamente com dados públicos ou fictícios de teste.
+- Geração de assets de design e mockups que não contêm dados proprietários ou propriedade intelectual.
+
+**Quando NÃO usar**:
+- Produção de aplicações ERP (como ERPCONTROLL) que tratam dados financeiros ou dados pessoais (LGPD).
+- Processamento de código privado ou especificações de governança proprietárias.
+
+---
+
+
+---
+
 ## Matriz de Decisao
 
 | Criterio | OpenWeather | News API | Unsplash | Hugging Face |
