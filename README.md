@@ -203,14 +203,14 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | IA & Agents | Midia & Visual | Infra & Mobile | Integracao & Workflows | Geodata & Tracking | Mensageria & Gateways |
 |---|---|---|---|---|---|
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) | [n8n-workflows](https://github.com/Zie619/n8n-workflows) (🟠 Laranja) | [Dawarich](https://github.com/Freika/dawarich) (🟢 Verde) | [OpenWA](https://github.com/rmyndharis/OpenWA) (🟢 Verde) |
-| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | [n8n](https://github.com/n8n-io/n8n) (🟢 Verde) | | |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | | | |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | [n8n](https://github.com/n8n-io/n8n) (🟢 Verde) | | [whatsapp-web-reveng](https://github.com/sigalor/whatsapp-web-reveng) (🟢 Verde) |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | [Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) (🟢 Verde) | | |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | [Termix](https://github.com/Termix-SSH/Termix) (🟢 Verde) | | | |
 | [gnhf](https://github.com/kunchenguid/gnhf) (🟢 Verde) | [effective-html](https://github.com/plannotator/effective-html) (🟢 Verde) | [donutbrowser](https://github.com/zhom/donutbrowser) (🟢 Verde) | | | |
 | [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (🟢 Verde) | [petiglyph](https://github.com/petipoua/petiglyph) (🟢 Verde) | [cal.diy](https://github.com/calcom/cal.diy) (🟢 Verde) | | | |
 | [freebuff](https://freebuff.com/) (🟢 Verde) | [sniffnet](https://github.com/GyulyVGC/sniffnet) (🟢 Verde) | [meteroid](https://github.com/meteroid-oss/meteroid) (🟢 Verde) | | | |
-| [deep-project](https://github.com/piercelamb/deep-project) (🟢 Verde) | | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (🟢 Verde) | | | |
-| [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) (🟢 Verde) | | | | | |
+| [deep-project](https://github.com/piercelamb/deep-project) (🟢 Verde) | [bookorbit](https://github.com/bookorbit/bookorbit) (🟢 Verde) | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (🟢 Verde) | | | |
+| [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) (🟢 Verde) | [JiruHub](https://github.com/jephersonRD/JiruHub) (🟢 Verde) | | | | |
 | [improve](https://github.com/shadcn/improve) (🟢 Verde) | | | | | |
 | [TOKENICODE](https://github.com/yiliqi78/TOKENICODE) (🟢 Verde) | | | | | |
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) (🟢 Verde) | | | | | |
@@ -222,6 +222,8 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (🟢 Verde) | | | | | |
 | [claude-task-master](https://github.com/eyaltoledano/claude-task-master) (🟢 Verde) | | | | | |
 | [Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (🟢 Verde) | | | | | |
+| [awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) (🟢 Verde) | | | | | |
+| [LLMs-local](https://github.com/0xSojalSec/LLMs-local) (🟢 Verde) | | | | | |
 
 ---
 
@@ -252,7 +254,7 @@ Recursos consolidados de arquitetura, escalabilidade e teoria de sistemas em pro
 | [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Verde*) |
 | [Open Library](https://openlibrary.org/developers/api) | | | [Dictionary API](https://dictionaryapi.dev) | | |
 
-**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) | [Free APIs](https://free-apis.github.io/)
+**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) (🟢 Verde) | [Free APIs](https://free-apis.github.io/)
 
 Ver: [references/free-apis.md](references/free-apis.md) — catalogo completo com termos, limites, licencas, matriz de decisao e licoes.
 

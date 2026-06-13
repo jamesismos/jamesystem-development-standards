@@ -30,6 +30,20 @@
 
 - **Proibição de APIs com Data-Sharing Ativo**: É estritamente proibido o uso de tiers ou chaves de API gratuitas baseadas em compartilhamento de dados de treinamento (ex: *OpenAI Free Data-Sharing Tier*) para processar código-fonte proprietário de repositórios privados da JAMESYSTEM ou dados reais/sensíveis de clientes (LGPD/Multiempresa). Tais limites gratuitos devem ser usados apenas em ambientes sandbox/desenvolvimento local com mocks.
 
+## Handshakes WebSocket e Criptografia (Padrão whatsapp-web-reveng)
+
+- **Proteção contra CSWSH**: Gateways de comunicação ou microsserviços que exponham servidores de WebSocket devem validar rigorosamente a origem do handshake (`Origin` header) contra uma lista branca de domínios confiáveis para prevenir ataques de Cross-Site WebSocket Hijacking.
+- **Custódia de Chaves de Sessão**: Chaves temporárias e segredos criptográficos (AES, Curve25519, HKDF) trocados no handshake de comunicação devem ser armazenados em memória volátil de curta duração, sendo explicitamente limpos após o encerramento da conexão. Nunca grave chaves criptográficas em arquivos de log ou banco de dados persistente não-criptografado.
+
+## Isolamento e Sandboxing de Extensões (Padrão JiruHub/BookOrbit)
+
+- **Isolamento de Runtime para Scrapers**: Motores que carreguem scrapers ou plugins dinâmicos escritos em JavaScript por terceiros devem executar esse código obrigatoriamente dentro de um ambiente de runtime restrito (sandbox completo como `isolated-vm` ou subprocessos com recursos limitados de CPU e memória).
+- **Bloqueio de I/O**: Impeça o acesso desses plugins dinâmicos ao sistema de arquivos do host, variáveis de ambiente ou sockets de rede arbitrários que não tenham sido explicitamente aprovados no arquivo de permissões da extensão.
+
+## Segurança e Privacidade com IA Local (Padrão LLMs-local)
+
+- **Processamento Confiável offline**: Para análises estáticas de código em repositórios fechados da JAMESYSTEM, auditoria de dados financeiros de clientes ou triagem de e-mails corporativos confidenciais, a inferência de LLM deve ser executada obrigatoriamente em redes locais ou clusters de inferência locais offline (como Ollama/llama.cpp instalados localmente), proibindo o tráfego dessas informações sensíveis para APIs de provedores em nuvem públicos.
+
 ## Sinais Para Acionar Seguranca
 
 Login, cadastro, banco, upload, pagamento, webhooks, dados pessoais ou APIs publicas.

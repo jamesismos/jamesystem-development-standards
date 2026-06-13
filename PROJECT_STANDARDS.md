@@ -177,10 +177,15 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Isolamento Concorrente com Git Worktrees (Padrão GNHF)**: Para executar múltiplos agentes de IA de forma paralela e simultânea no mesmo projeto de software, utilize o isolamento físico oferecido por `git worktree` em vez de múltiplos clones clonados separadamente, evitando conflitos na árvore de trabalho ativa e economizando recursos de disco.
 - **Gerenciamento de Memória Piramidal (Padrão TencentDB)**: Estruture a memória e o contexto de agentes de IA de forma hierárquica e piramidal (Progressive Disclosure) em vez de acumular dados planos. Divida em: Conversa bruta L0 (logs pesados guardados em banco externo) → Fatos atômicos L1 (Atoms) → Contextos e cenários de média duração L2 (Scenarios) → Instruções, preferências e perfis de alto nível L3 (Personas). Armazene o topo da pirâmide em Markdown simples para legibilidade humana, e a base em bancos de dados estruturados.
 - **Memória Simbólica e Context Offloading (Padrão TencentDB)**: Reduza o consumo de tokens de contexto em sessões longas substituindo históricos brutos de ferramentas por representações simbólicas resumidas (ex: grafos em sintaxe Mermaid mapeando transições com chaves `node_id`). Forneça mecanismos para o agente resgatar logs brutos offloaded sob demanda fazendo consultas com base no `node_id` associado.
+- **Infraestruturas de IA Local e Privacidade (Padrão LLMs-local)**: Priorize a infraestrutura de IA local (utilizando motores de inferência eficientes como Ollama, llama.cpp ou Apple MLX) para processamento offline de dados confidenciais ou fluxos internos proprietários, minimizando a dependência de APIs em nuvem.
+- **Segurança na Integração Open-Source de IA (Padrão awesome-opencode)**: Ao adotar plugins ou SDKs de desenvolvimento com IA de terceiros, implemente ganchos de sanitização e filtros de contexto locais para evitar o envio inadvertido de chaves de API, segredos ou código proprietário para servidores externos não confiáveis.
+
 
 ### 2. Processamento Assíncrono e Multimídia
 - **Pipelines de Renderização e Mídia (HyperFrames/MoneyPrinterTurbo)**: Processamento pesado de mídia (vídeo, áudio TTS, renderizações complexas) deve ocorrer em segundo plano. Crie pipelines de execução linear desacoplados, validando a integridade dos dados em cada etapa para evitar falhas silenciosas.
 - **Processamento Local Pesado (VoxCPM)**: Tarefas locais de machine learning e processamento de áudio/voz de baixa latência devem rodar em workers ou microsserviços dedicados para não bloquear a thread principal do servidor HTTP.
+- **Arquiteturas de Extensão Plugáveis e Sandboxed (Padrão JiruHub/BookOrbit)**: Sistemas de coleta de metadados, raspagem ou reprodução de mídias que utilizem plugins externos em JavaScript devem rodar essas extensões em contextos de execução restritos (sandbox como isolated-vm ou iframes sem privilégios), isolando o runtime principal de acessos arbitrários ao sistema de arquivos ou rede. Sincronizações bidirecionais de progresso de leitura (ex: KOReader/Kindle) devem seguir contratos de sincronização idempotentes baseados em timestamps.
+
 
 ### 3. Sistemas Baseados em Eventos e Tempo Real
 - **Ingestão Reativa baseada em Workers (Agentic Inbox)**: A ingestão e triagem inicial de eventos externos rápidos (como webhooks de e-mails ou mensagens) deve ocorrer em servidores serverless rápidos ou edge workers leves (ex: Cloudflare Workers), delegando o processamento pesado de IA para filas de execução assíncrona.
@@ -199,6 +204,8 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 ### 1. Integração de Gateways e Mensageria (OpenWA)
 - **Agnosticismo de Infraestrutura e Stack Plugável**: Interfaces e rotinas de backend voltadas para mensageria e gateways de integração devem adotar uma arquitetura plugável via injeção de dependência/variáveis de ambiente, permitindo a substituição transparente de adaptadores de banco de dados (ex: SQLite para PostgreSQL), armazenamento (ex: Local filesystem para S3) e cache (ex: Memory para Redis).
 - **Priorização de Ferramentas Open Source e Self-Hosted**: Para evitar custos recorrentes por mensagem e taxas de lock-in de fornecedores (como APIs de WhatsApp empresariais pagas por envio), priorize a implementação e hospedagem de gateways 100% de código aberto e auto-hospedados (como o OpenWA), mantendo auditoria direta e segurança de dados do tráfego.
+- **Engenharia Reversa de Protocolos e Conexões WebSocket (Padrão whatsapp-web-reveng)**: Projetos que dependam de conexões reversas ou emulação de protocolos proprietários baseados em WebSockets devem validar rigorosamente os cabeçalhos de handshake (`Origin`, `User-Agent`) e estruturar fluxos estáveis para tratamento de chaves criptográficas simétricas/assimétricas (AES/Curve25519) e reconexão resiliente de sessões.
+
 
 ## Engenharia de Dados e Bancos de Dados
 
@@ -208,6 +215,12 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
   * **Uso de Tipos Decimais Exatos**: Em linguagens de programação, utilize bibliotecas ou tipos de dados nativos com precisão decimal exata e controle explícito sobre o modo de arredondamento (ex: `BigDecimal` no Java, `decimal` no C#, bibliotecas como `decimal.js` no JavaScript/TypeScript e `BCMath` no PHP).
   * **Modelagem em Centavos (Inteiros)**: Alternativamente, manipule e armazene todos os valores financeiros em centavos (inteiros/`int`/`bigint` no banco de dados) e converta para decimal apenas no momento da formatação visual na interface do usuário (ex: 100,32 R$ é tratado como `10032` inteiros).
   * **Tipos de Banco**: No banco de dados relacional, utilize exclusivamente tipos decimais de precisão fixa (como `NUMERIC(precision, scale)` ou `DECIMAL(precision, scale)`) ou guarde em inteiros de alta capacidade (`bigint`). Nunca use tipos que representem dinheiro como strings (`varchar`) ou tipos com comportamento de arredondamento implícito não documentado.
+
+## Aceleração de MVPs via Clones Educacionais (Padrão Clone-Wars)
+
+### 1. Prototipação Arquitetural e Estudos de Caso
+- **Aceleração via Estudos de Caso**: Para acelerar o design de novas interfaces ou validar fluxos de UX complexos, utilize a base técnica e padrões arquiteturais de clones open-source estáveis e validados de grandes plataformas de mercado (ex: Spotify, Airbnb, Netflix). Estude suas soluções de gerenciamento de estado e estruturação de rotas para evitar reinventar padrões já maduros.
+
 
 
 

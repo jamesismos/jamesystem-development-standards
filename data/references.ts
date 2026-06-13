@@ -855,6 +855,66 @@ export const references: Reference[] = [
     tags: ["app-store", "github", "android", "desktop", "kotlin"],
     keywords: ["github store", "app store", "instalador", "apk", "exe", "dmg", "distribuicao", "releases"]
   },
+  {
+    id: "bookorbit",
+    name: "BookOrbit",
+    url: "https://github.com/bookorbit/bookorbit",
+    category: "Biblioteca / Midia",
+    section: "MIDIA",
+    description: "Plataforma de biblioteca pessoal auto-hospedada para e-books, PDFs, audiolivros e mangás (🟢 Verde)",
+    tags: ["biblioteca", "self-hosted", "leitura", "kobo", "kindle", "metadata"],
+    keywords: ["bookorbit", "biblioteca", "e-books", "pdf", "audiolivros", "mangas", "self-hosted", "koreader", "kobo", "kindle", "oidc", "metadados", "verde"]
+  },
+  {
+    id: "whatsapp-web-reveng",
+    name: "whatsapp-web-reveng",
+    url: "https://github.com/sigalor/whatsapp-web-reveng",
+    category: "Seguranca / Protocolo",
+    section: "SEGURANCA",
+    description: "Engenharia reversa do protocolo cliente-servidor do WhatsApp Web via WebSockets (🟢 Verde)",
+    tags: ["whatsapp", "reveng", "websocket", "protocolo", "seguranca"],
+    keywords: ["whatsapp", "whatsapp web", "reverse engineering", "engenharia reversa", "reveng", "websocket", "protocolo", "criptografia", "aes", "curve25519", "verde"]
+  },
+  {
+    id: "awesome-opencode",
+    name: "awesome-opencode",
+    url: "https://github.com/awesome-opencode/awesome-opencode",
+    category: "IA / Codificacao",
+    section: "IA",
+    description: "Coleção de plugins, ferramentas e recursos open-source para desenvolvimento auxiliado por IA (🟢 Verde)",
+    tags: ["ia", "plugins", "desenvolvimento", "coding-agents", "ferramentas"],
+    keywords: ["awesome opencode", "opencode", "ia", "plugins", "copilot", "coding agents", "desenvolvimento", "open source", "verde"]
+  },
+  {
+    id: "clone-wars",
+    name: "Clone-Wars",
+    url: "https://github.com/GorvGoyl/Clone-Wars",
+    category: "Aprendizado / Arquitetura",
+    section: "ESPECIALIZADOS",
+    description: "Coleção com mais de 100 clones open source de apps e sites populares para fins educacionais (🟢 Verde)",
+    tags: ["clones", "aprendizado", "arquitetura", "full-stack", "curado"],
+    keywords: ["clone wars", "clones", "apps populares", "netflix", "spotify", "instagram", "airbnb", "whatsapp", "educacao", "learning", "arquitetura", "verde"]
+  },
+  {
+    id: "llms-local",
+    name: "LLMs-local",
+    url: "https://github.com/0xSojalSec/LLMs-local",
+    category: "IA / Local",
+    section: "IA",
+    description: "Guia completo e lista curada de ferramentas e plataformas para rodar LLMs localmente (🟢 Verde)",
+    tags: ["ia", "llm", "local", "offline", "inference"],
+    keywords: ["llms local", "local llm", "ollama", "llama.cpp", "inference", "offline", "setup local", "privacidade", "ia", "verde"]
+  },
+  {
+    id: "jiruhub",
+    name: "JiruHub",
+    url: "https://github.com/jephersonRD/JiruHub",
+    category: "Midia / Desktop",
+    section: "MIDIA",
+    description: "Aplicativo desktop open-source para anime, mangá e filmes com sistema extensível de scrapers JS (🟢 Verde)",
+    tags: ["anime", "manga", "desktop", "electron", "react", "plugins"],
+    keywords: ["jiruhub", "miru", "anime", "manga", "desktop", "electron", "react", "scrapers", "extensions", "js plugins", "verde"]
+  },
   // APIs GRATUITAS
   {
     id: "openstreetmap",
@@ -972,7 +1032,7 @@ export const references: Reference[] = [
     url: "https://github.com/public-apis/public-apis",
     category: "Catalogo / APIs",
     section: "ESPECIALIZADOS",
-    description: "Lista curada de 300k+ stars com APIs publicas gratuitas. Categorizado por dominio",
+    description: "Lista curada de 300k+ stars com APIs publicas gratuitas. Categorizado por dominio (🟢 Verde)",
     tags: ["catalogo", "api", "lista", "github", "open source", "gratuito"],
     keywords: ["public apis", "catalogo", "lista de apis", "apis gratuitas", "descoberta", "github", "open source", "curado"]
   },
