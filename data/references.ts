@@ -1282,6 +1282,17 @@ export const references: Reference[] = [
     keywords: ["hive", "multi-agent", "orquestrador", "claude code", "local-first", "colaborar", "equipe", "free"],
     manual: "### Hive (tt-a1i/hive) - Manual de Uso e Conceitos\n\nHive é uma ferramenta local-first que permite orquestrar múltiplos agentes CLI locais (como Claude Code, Cursor, Codex) para agirem de forma colaborativa e simultânea na máquina do desenvolvedor.\n\n#### 1. Como Instalar e Rodar\n1. **Requisitos**: Node.js v22+ e agentes CLI instalados e autenticados no `PATH`.\n2. **Instalação Global**:\n   ```bash\n   npm install -g @tt-a1i/hive\n   ```\n3. **Execução**:\n   ```bash\n   hive\n   ```\n   Isso inicia o painel do Hive e a interface do workbench.\n\n#### 2. Fluxo de Colaboração (Orquestrador e Workers)\n* **Orquestrador**: Um agente CLI centralizado assume a liderança do workbench. Ele faz a triagem das demandas do projeto, divide o escopo em subtarefas atômicas e escreve um arquivo compartilhado `tasks.md`.\n* **Workers**: Os outros agentes CLI iniciam processos pseudo-terminais (PTY) locais e assinam as subtarefas do `tasks.md` distribuídas pelo orquestrador.\n* **Coordenação Local**: A troca de mensagens e status é feita localmente ouvindo a porta `127.0.0.1`, mantendo a privacidade total sem depender de servidores em nuvem terceirizados para coordenação dos agentes."
   },
+  {
+    id: "brooks-lint",
+    name: "Brooks-Lint",
+    url: "https://github.com/hyhmrright/brooks-lint",
+    category: "IA / Linter",
+    section: "IA",
+    description: "Revisor e linter de código por IA baseado em clássicos da literatura (Clean Code, Refactoring) que utiliza o formato da Lei de Ferro (Sintoma, Origem, Consequência, Solução) (🟢 Free)",
+    tags: ["ia", "linter", "revisao", "standards", "claude-code"],
+    keywords: ["brooks-lint", "linter ia", "revisor", "claude code", "clean code", "refactoring", "mythical man month", "free"],
+    manual: "### Brooks-Lint - Manual de Uso e Lei de Ferro\n\nBrooks-Lint é um plugin de revisão de código baseado em inteligência artificial que avalia seu código fundamentando as críticas em livros clássicos da computação.\n\n#### 1. Instalação e Comandos (Claude Code / Gemini CLI)\nAdicione o plugin via marketplace:\n```bash\n/plugin marketplace add hyhmrright/brooks-lint\n```\nCommands disponíveis:\n* `/brooks-lint:brooks-review`: Executa revisão no arquivo atual ou diff git.\n* `/brooks-lint:brooks-health`: Avalia o estado de saúde técnica (0 a 100).\n\n#### 2. Estrutura de Feedback (A Lei de Ferro)\nToda issue identificada segue rigorosamente quatro partes para garantir objetividade técnica:\n1. **Symptom (Sintoma)**: O que o código atual faz ou demonstra.\n2. **Source (Origem)**: A referência literária precisa (Ex: *Clean Code, Capítulo 3*).\n3. **Consequence (Consequência)**: O risco técnico ou falha se o código for mantido assim.\n4. **Remedy (Solução)**: Um refactoring ou correção sugerida explícita."
+  },
   // SEGURANCA
   {
     id: "web-check",

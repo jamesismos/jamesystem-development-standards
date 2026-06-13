@@ -121,6 +121,10 @@ O `README_DEV.md` deve ensinar:
 - Como rodar, testar e publicar
 - Onde ficam decisões relevantes e links de referência do central de padrões.
 
+### Verificação Ativa de Novidades (Regra de Atualização)
+> [!IMPORTANT]
+> **Sempre Consultar o Cérebro Central**: Ao iniciar o desenvolvimento de um **novo aplicativo**, site, ou realizar refatorações em projetos existentes, é **obrigatório** verificar o repositório central (`jamesystem-development-standards` ou o site `https://jamesystem-development-standards.vercel.app/`) em busca de novos padrões, manuais de API grátis catalogados, ferramentas de segurança ofensiva ou templates de arquitetura adicionados recentemente. O repositório central é vivo e deve guiar a concepção do novo projeto desde o primeiro dia.
+
 ## Documentacao Interna
 
 Arquivos como `PROJECT_VISION.md`, `PRODUCT_MEMORY.md`, `DATABASE_SCHEMA.md`, `MODULES_CATALOG.md` e `DEVELOPMENT_PLAYBOOK.md` sao documentacao interna da JAMESYSTEM.
@@ -291,6 +295,16 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
   * **Packs de Segmento**: Cada pack mapeia os termos de acordo com o segmento configurado (ex: no segmento `clinica`, cliente é `Paciente` e produto é `Procedimento`; no segmento `oficina`, cliente é `Cliente` e o processo chave é `Ordem de Serviço`).
   * **Variantes de Segmento**: Use a função `normalizeSegment()` para resolver variantes sinônimas (ex: `advogado` resolve para `advocacia`, `psicologo` para `psicologia`).
   * **Linguagem Correta**: Todos os rótulos de interface gerados dinamicamente devem respeitar a ortografia culta da língua portuguesa, contendo acentos, cedilhas e plurais corretos.
+
+## Revisão de Código e Crítica Fundamentada (Padrão Brooks-Lint / Lei de Ferro)
+
+### 1. Formato de Feedback para Mudanças e Codificação
+Críticas arquiteturais ou de codificação realizadas durante o processo de pair programming de IA ou revisões de código devem seguir o formato estruturado da **Lei de Ferro (Iron Law)** para garantir justificativa clara e ação corretiva baseada em boas práticas estabelecidas na literatura clássica de engenharia de software (Clean Code, Clean Architecture, Refactoring, The Pragmatic Programmer, Mythical Man-Month):
+
+- **Sintoma (Symptom)**: Descrição objetiva do que o código atual faz e qual padrão incorreto ele apresenta.
+- **Origem (Source)**: A fonte conceitual ou o clássico da literatura que condena ou aborda esse padrão de código (ex: *Refactoring, Capítulo 3 - Bad Smells*).
+- **Consequência (Consequence)**: O risco técnico, vazamento de memória, acoplamento ou problema de manutenção futura decorrente de manter o sintoma.
+- **Solução (Remedy)**: Proposta de refatoração passo a passo ou código revisado que resolve o problema.
 
 
 
