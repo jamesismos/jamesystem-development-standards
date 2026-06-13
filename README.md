@@ -242,10 +242,17 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢 Free) | | | | | |
 | [OpenClaw Medical Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) (🟢 Free) | | | | | |
 | [ML For Beginners](https://github.com/microsoft/ML-For-Beginners) (🟢 Free) | | | | | |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (🟢 Free) | [OpenCut](https://github.com/OpenCut-app/OpenCut) (🟢 Free) | [MiniStack](https://github.com/ministackorg/ministack) (🟢 Free) | | | |
+| | [folio](https://github.com/carlos7ags/folio) (🟢 Free) | [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) (🟢 Free) | | | |
+| | [godot-make-pro-2d-games](https://github.com/gdquest-demos/godot-make-pro-2d-games) (🟢 Free) | [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (🟢 Free) | | | |
+| | [reclip](https://github.com/averygan/reclip) (🟢 Free) | [skills](https://github.com/markdown-viewer/skills) (🟢 Free) | | | |
+| | [waza](https://github.com/tw93/Waza) (🟢 Free) | | | | |
+| | [generative-manim](https://github.com/marcelo-earth/generative-manim) (🟢 Free) | | | | |
+| | [swingmx](https://swingmx.com/guide/introduction.html) (🟢 Free) | | | | |
 
 Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢)
 
-Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢)
+Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢) · [Sci-Hub](https://sci-hub.su/) (🟢 Free) · [Sci-Bot](https://sci-bot.ru/) (🟢 Free) · [VibeCoding Waitlist](https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/?tl=pt-br) (🟢 Free)
 
 
 
@@ -286,10 +293,13 @@ Recursos completos e gratuitos para construção de base técnica sólida:
 | Dados | Clima | Noticias | Utilitarias | Financeiras | IA & LLM |
 |---|---|---|---|---|---|
 | [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) | [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/openfinance) | [Hugging Face](https://huggingface.co/docs/api-inference) (🟢 Free) |
-| [NASA API](https://api.nasa.gov) | | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Free*) |
-| [Open Library](https://openlibrary.org/developers/api) | | | [Dictionary API](https://dictionaryapi.dev) | | |
+| [NASA API](https://api.nasa.gov) | [Weather API](https://www.weatherapi.com/) (🟢 Free) | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | [NFSe API Federal](https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao) (🟢 Free) | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Free*) |
+| [Open Library](https://openlibrary.org/developers/api) | [WeatherBit](https://www.weatherbit.io/) (🟢 Free) | [GNews API](https://gnews.io/) (🟢 Free) | [Dictionary API](https://dictionaryapi.dev) | | [Google Gemini](https://ai.google.dev/) (🟢 Free) |
+| [Football-Data](https://www.football-data.org/) (🟢 Free) | | [Currents API](https://currentsapi.services/) (🟢 Free) | | | [Anthropic Claude](https://www.anthropic.com/api) (🟢 Free) |
+| [NBA API](https://github.com/swar/nba_api) (🟢 Free) | | [NYT API](https://developer.nytimes.com/) (🟢 Free) | | | [xAI Grok](https://x.ai/api) (🟢 Free) |
+| [ESPN API](https://developer.espn.com/) (🟢 Free) | | | | | |
 
-**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) (🟢 Free) | [Free APIs](https://free-apis.github.io/)
+**Catalogos**: [public-apis](https://github.com/public-apis/public-apis) (300k★) (🟢 Free) | [Free APIs](https://free-apis.github.io/) | [RapidAPI Free Collection](https://rapidapi.com/collection/list-of-free-apis) (🟢 Free) | [DSAcademy Realtime APIs](https://blog.dsacademy.com.br/5-apis-gratuitas-para-extracao-de-dados-em-tempo-real/) (🟢 Free)
 
 Ver: [references/free-apis.md](references/free-apis.md) — catalogo completo com termos, limites, licencas, matriz de decisao e licoes.
 

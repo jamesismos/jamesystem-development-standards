@@ -1543,6 +1543,301 @@ export const references: Reference[] = [
     description: "Lista curada de livros gratuitos de programação em mais de 40 idiomas — a maior do GitHub (🟢 Free)",
     tags: ["livros", "programacao", "gratuito", "educacao", "catalogo"],
     keywords: ["free programming books", "livros", "programacao", "gratuito", "educacao", "catalogo", "free"]
+  },
+  // UX / DESIGN & DESENVOLVIMENTO VISUAL
+  {
+    id: "ui-ux-pro-max-skill",
+    name: "UI/UX Pro Max Skill",
+    url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    category: "Design / Portfolio",
+    section: "UX",
+    description: "Recursos avançados e templates de UI/UX focados em alta performance e interfaces profissionais (🟢 Free)",
+    tags: ["ui", "ux", "design", "templates", "portfolio"],
+    keywords: ["ui-ux-pro-max-skill", "ui", "ux", "design", "skills", "templates", "portfolio", "free"]
+  },
+  {
+    id: "opencut",
+    name: "OpenCut",
+    url: "https://github.com/OpenCut-app/OpenCut",
+    category: "Midia / Video",
+    section: "MIDIA",
+    description: "Editor de vídeo open-source leve voltado para criação rápida de conteúdo (🟢 Free)",
+    tags: ["video", "editor", "midia", "corte", "open-source"],
+    keywords: ["opencut", "video editor", "corte de video", "edicao", "open source", "free"]
+  },
+  {
+    id: "folio",
+    name: "Folio",
+    url: "https://github.com/carlos7ags/folio",
+    category: "Design / Portfolio",
+    section: "UX",
+    description: "Template de portfolio minimalista e limpo para desenvolvedores e designers (🟢 Free)",
+    tags: ["portfolio", "template", "design", "minimalista"],
+    keywords: ["folio", "portfolio", "template", "carlos7ags", "design", "html", "css", "free"]
+  },
+  {
+    id: "ai-website-cloner-template",
+    name: "AI Website Cloner Template",
+    url: "https://github.com/JCodesMore/ai-website-cloner-template",
+    category: "Utilidade / Web",
+    section: "OPEN-SOURCE",
+    description: "Template para clonagem de websites estruturado para rodar localmente com suporte a IA (🟢 Free)",
+    tags: ["cloner", "website", "crawler", "ia", "scraping"],
+    keywords: ["ai website cloner", "cloner", "website cloner", "crawler", "clone wars", "free"]
+  },
+  {
+    id: "godot-make-pro-2d-games",
+    name: "Godot Make Pro 2D Games",
+    url: "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+    category: "Jogos / Educacao",
+    section: "ESPECIALIZADOS",
+    description: "Demos e tutoriais avançados para desenvolvimento de jogos 2D profissionais no motor Godot (🟢 Free)",
+    tags: ["godot", "games", "2d", "tutoriais", "demos"],
+    keywords: ["godot", "make pro 2d games", "games 2d", "gdquest", "desenvolvimento de jogos", "free"]
+  },
+  {
+    id: "reclip",
+    name: "Reclip",
+    url: "https://github.com/averygan/reclip",
+    category: "Midia / Utilidade",
+    section: "MIDIA",
+    description: "Ferramenta leve de gravação e compartilhamento rápido de clipes de tela (🟢 Free)",
+    tags: ["screen-record", "gravação", "tela", "utilidade"],
+    keywords: ["reclip", "screen record", "gravador de tela", "clipes", "free"]
+  },
+  {
+    id: "kohaku-terrarium",
+    name: "KohakuTerrarium",
+    url: "https://github.com/Kohaku-Lab/KohakuTerrarium",
+    category: "Utilidade / Desktop",
+    section: "ESPECIALIZADOS",
+    description: "Interface desktop para gerenciamento e monitoramento de ambientes de desenvolvimento locais (🟢 Free)",
+    tags: ["desktop", "monitoramento", "ambientes", "dashboard"],
+    keywords: ["kohakuterrarium", "terrarium", "desktop app", "monitoramento", "free"]
+  },
+  {
+    id: "waza",
+    name: "Waza",
+    url: "https://github.com/tw93/Waza",
+    category: "Design / CSS",
+    section: "UX",
+    description: "Biblioteca CSS utilitária focada em animações fluidas e micro-interações de interface (🟢 Free)",
+    tags: ["css", "design", "animações", "micro-interações", "ui"],
+    keywords: ["waza", "css utility", "animacoes", "micro-interacoes", "tw93", "free"]
+  },
+  {
+    id: "markdown-viewer-skills",
+    name: "Markdown Viewer Skills",
+    url: "https://github.com/markdown-viewer/skills",
+    category: "Utilidade / Docs",
+    section: "UX",
+    description: "Plugins e customizações de renderização rica para documentos Markdown em tempo real (🟢 Free)",
+    tags: ["markdown", "viewer", "docs", "render"],
+    keywords: ["markdown viewer skills", "skills", "markdown", "render", "viewer", "docs", "free"]
+  },
+  {
+    id: "generative-manim",
+    name: "Generative Manim",
+    url: "https://github.com/marcelo-earth/generative-manim",
+    category: "Midia / IA",
+    section: "MIDIA",
+    description: "Integração de LLMs com Manim para geração automática de animações matemáticas (🟢 Free)",
+    tags: ["manim", "ia", "matemática", "animações", "render"],
+    keywords: ["generative manim", "manim", "ia", "animacoes", "matematica", "free"]
+  },
+  {
+    id: "ministack",
+    name: "MiniStack",
+    url: "https://github.com/ministackorg/ministack",
+    category: "Infraestrutura / Cloud",
+    section: "INFRAESTRUTURA",
+    description: "Orquestrador local de containers extremamente leve (alternativa minimalista ao Kubernetes/Docker Compose) (🟢 Free)",
+    tags: ["containers", "docker", "infra", "deploy", "orchestration"],
+    keywords: ["ministack", "containers", "orchestration", "kubernetes", "docker", "self-hosted", "free"]
+  },
+  {
+    id: "swingmx",
+    name: "SwingMX",
+    url: "https://swingmx.com/guide/introduction.html",
+    category: "UX / Desktop",
+    section: "UX",
+    description: "Framework moderno de UI declarativa para Java Desktop (🟢 Free)",
+    tags: ["ui", "java", "desktop", "swing", "declarativo"],
+    keywords: ["swingmx", "swing", "java desktop", "ui framework", "declarative", "free"]
+  },
+
+  // DIRETORIOS E APIS GRATUITAS
+  {
+    id: "rapidapi-free-list",
+    name: "RapidAPI Free Collection",
+    url: "https://rapidapi.com/collection/list-of-free-apis",
+    category: "Catalogo / APIs",
+    section: "ESPECIALIZADOS",
+    description: "Diretório unificado de APIs públicas e gratuitas hospedadas no hub RapidAPI (🟢 Free)",
+    tags: ["apis", "catalogo", "rapidapi", "public-api"],
+    keywords: ["rapidapi free collection", "rapidapi", "apis", "catalogo", "lista de apis", "free"]
+  },
+  {
+    id: "vibecoding-waitlist",
+    name: "VibeCoding Waitlist API",
+    url: "https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/?tl=pt-br",
+    category: "Servico / Marketing",
+    section: "ESPECIALIZADOS",
+    description: "Discussão e serviços gratuitos recomendados para coleta e armazenamento de e-mails de signups/waitlists (🟢 Free)",
+    tags: ["waitlist", "signup", "emails", "lead-capture"],
+    keywords: ["vibecoding waitlist", "waitlist", "signups", "lead capture", "marketing", "api", "free"]
+  },
+  {
+    id: "dsacademy-realtime-apis",
+    name: "DSAcademy Realtime APIs List",
+    url: "https://blog.dsacademy.com.br/5-apis-gratuitas-para-extracao-de-dados-em-tempo-real/",
+    category: "Catalogo / Dados",
+    section: "DADOS",
+    description: "Compilado de 5 APIs gratuitas voltadas para extração e consumo de dados em tempo real (🟢 Free)",
+    tags: ["dados", "tempo-real", "extracao", "scraping", "api"],
+    keywords: ["dsacademy realtime apis", "tempo real", "apis gratuitas", "extracao", "dados", "scraping", "free"]
+  },
+  {
+    id: "weather-api",
+    name: "Weather API",
+    url: "https://www.weatherapi.com/",
+    category: "Clima / API",
+    section: "DADOS",
+    description: "API global para clima em tempo real, previsões de até 14 dias, geolocalização e histórico de clima (🟢 Free)",
+    tags: ["clima", "weather", "forecast", "previsao", "dados"],
+    keywords: ["weather api", "clima", "previsao do tempo", "temperatura", "forecast", "api", "free"]
+  },
+  {
+    id: "weatherbit-api",
+    name: "Weatherbit API",
+    url: "https://www.weatherbit.io/",
+    category: "Clima / API",
+    section: "DADOS",
+    description: "API de clima de alta performance com dados históricos, tempo real e previsão via Machine Learning (🟢 Free)",
+    tags: ["clima", "weather", "dados", "forecast"],
+    keywords: ["weatherbit api", "weatherbit", "clima", "dados meteorologicos", "previsao", "machine learning", "free"]
+  },
+  {
+    id: "gnews-api",
+    name: "GNews API",
+    url: "https://gnews.io/",
+    category: "Noticias / API",
+    section: "DADOS",
+    description: "API simplificada para busca e extração de notícias globais do Google News in JSON (🟢 Free)",
+    tags: ["noticias", "news", "rss", "feed"],
+    keywords: ["gnews api", "gnews", "noticias", "google news", "news api", "free"]
+  },
+  {
+    id: "current-news-api",
+    name: "Currents API",
+    url: "https://currentsapi.services/",
+    category: "Noticias / API",
+    section: "DADOS",
+    description: "API de notícias mundiais atualizadas a cada minuto, com busca por região, idioma e tags (🟢 Free)",
+    tags: ["noticias", "news", "feed", "global"],
+    keywords: ["currents api", "current news", "noticias", "global news", "json news", "free"]
+  },
+  {
+    id: "nyt-api",
+    name: "New York Times API",
+    url: "https://developer.nytimes.com/",
+    category: "Noticias / API",
+    section: "DADOS",
+    description: "API oficial para acessar artigos, resenhas de livros, fotos e arquivos históricos do The New York Times (🟢 Free)",
+    tags: ["noticias", "nyt", "arquivo", "livros"],
+    keywords: ["new york times api", "nyt api", "artigos", "livros", "nytimes", "free"]
+  },
+  {
+    id: "gemini-api",
+    name: "Google Gemini API",
+    url: "https://ai.google.dev/",
+    category: "IA / API",
+    section: "IA",
+    description: "API oficial para desenvolvimento com os modelos multimodais de IA generativa Gemini do Google (🟢 Free)",
+    tags: ["ia", "gemini", "multimodal", "google", "llm"],
+    keywords: ["gemini api", "google gemini", "ia generativa", "llm", "multimodal", "free"]
+  },
+  {
+    id: "claude-api",
+    name: "Anthropic Claude API",
+    url: "https://www.anthropic.com/api",
+    category: "IA / API",
+    section: "IA",
+    description: "API para integração de modelos de IA generativa com raciocínio lógico avançado e foco ético Claude (🟢 Free)",
+    tags: ["ia", "claude", "anthropic", "llm", "raciocinio"],
+    keywords: ["claude api", "anthropic claude", "ia", "llm", "raciocinio", "free"]
+  },
+  {
+    id: "grok-api",
+    name: "xAI Grok API",
+    url: "https://x.ai/api",
+    category: "IA / API",
+    section: "IA",
+    description: "API de inferência para o Grok, o modelo de inteligência artificial de tempo real da xAI (🟢 Free)",
+    tags: ["ia", "grok", "xai", "llm", "tempo-real"],
+    keywords: ["grok api", "xai grok", "ia", "llm", "twitter", "tempo real", "free"]
+  },
+  {
+    id: "football-data-org",
+    name: "Football Data Org",
+    url: "https://www.football-data.org/",
+    category: "Esportes / API",
+    section: "DADOS",
+    description: "API pública de dados de futebol contendo partidas, tabelas de ligas mundiais, elencos e estatísticas (🟢 Free)",
+    tags: ["futebol", "football", "esportes", "estatisticas"],
+    keywords: ["football data org", "football-data", "futebol", "ligas", "esportes", "tabela", "free"]
+  },
+  {
+    id: "nba-api",
+    name: "NBA API",
+    url: "https://github.com/swar/nba_api",
+    category: "Esportes / API",
+    section: "DADOS",
+    description: "API cliente em Python para consumir estatísticas de jogadores, jogos e times diretamente do NBA.com (🟢 Free)",
+    tags: ["nba", "basquete", "esportes", "estatisticas", "python"],
+    keywords: ["nba api", "nba", "basquete", "esportes", "estatisticas", "swar", "free"]
+  },
+  {
+    id: "espn-api",
+    name: "ESPN API",
+    url: "https://developer.espn.com/",
+    category: "Esportes / API",
+    section: "DADOS",
+    description: "API oficial da ESPN para dados esportivos agregados, resultados ao vivo e grades de transmissão (🟢 Free)",
+    tags: ["espn", "esportes", "resultados", "transmissao"],
+    keywords: ["espn api", "espn", "esportes", "resultados ao vivo", "score", "free"]
+  },
+  {
+    id: "nfse-api-federal",
+    name: "NFSe API Federal",
+    url: "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao",
+    category: "Fiscal / APIs",
+    section: "ESPECIALIZADOS",
+    description: "Documentação técnica oficial do governo brasileiro para integração e emissão de NFS-e (Nota Fiscal de Serviço Eletrônica) (🟢 Free)",
+    tags: ["fiscal", "nfse", "faturamento", "governo", "api"],
+    keywords: ["nfse api federal", "nfse", "emissao de nota", "nota fiscal", "governo", "producao restrita", "api", "free"]
+  },
+
+  // PESQUISA E ACADEMICO (SCI-HUB & SCI-BOT)
+  {
+    id: "sci-bot",
+    name: "Sci-Bot",
+    url: "https://sci-bot.ru/",
+    category: "Pesquisa / Academico",
+    section: "ESPECIALIZADOS",
+    description: "Interface e bot reverso para busca automatizada de artigos científicos e teses de acesso restrito (🟢 Free)",
+    tags: ["pesquisa", "academico", "artigos", "papers", "bot"],
+    keywords: ["sci-bot", "sci bot", "pesquisa academica", "artigos cientificos", "papers", "free"]
+  },
+  {
+    id: "sci-hub",
+    name: "Sci-Hub",
+    url: "https://sci-hub.su/",
+    category: "Pesquisa / Academico",
+    section: "ESPECIALIZADOS",
+    description: "Repositório mundial e mirror ativo de acesso livre a milhões de artigos e pesquisas científicas (🟢 Free)",
+    tags: ["pesquisa", "academico", "papers", "ciência"],
+    keywords: ["sci-hub", "sci hub", "papers", "artigos cientificos", "ciencia", "free"]
   }
 ];
 

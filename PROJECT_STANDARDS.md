@@ -261,6 +261,29 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Currículo Contínuo**: Todo desenvolvedor da equipe deve manter um plano de aprendizado ativo documentado, incluindo progresso em fundamentos de CS (algoritmos, estruturas de dados, sistemas distribuídos) mesmo após a formação inicial. Recursos gratuitos curados (OSSU, Coding Interview University) eliminam a justificativa de custo para lacunas técnicas.
 
 
+## Padrões de Design e Layout de Interfaces (Padrão CONTROLL / Navegador de Operações)
+
+### 1. Arquitetura de Layout para Sistemas de Alta Produtividade
+- **Visão Visual (Navegador de Operações)**: Evite a estrutura tradicional de ERPs baseada em menu lateral estático vertical, painel/dashboard com cards genéricos e atalhos redundantes. O CONTROLL adota um paradigma de **Navegador de Operações** (mistura de Chrome, VSCode, Edge, Cursor e Raycast):
+  * **TopBar (32-40px)**: Uma barra horizontal minimalista contendo a marca CONTROLL, seletor de empresa/tenant, busca global integrada e menu de conta do usuário.
+  * **Menu Principal do Módulo**: Links horizontais diretos no TopBar com fontes compactas (11px-13px SemiBold) para troca rápida de módulos (Financeiro, Estoque, RH, Oficina, etc.).
+  * **Abas de Trabalho (Work Tabs)**: Barra de abas posicionada logo abaixo do TopBar, funcionando exatamente como abas de um navegador (ex: "Clientes ✕ | OS #152 ✕ | Caixa ✕"). Permite ao operador abrir múltiplos cadastros ou operações concorrentes sem perder o progresso ou o contexto visual.
+  * **Área Útil Maximizada**: Sem sidebars permanentes largas. Sidebars devem ser puramente contextuais (ex: menu de sub-ações específico de um cadastro aberto) e ocultáveis, otimizando o espaço horizontal útil.
+- **Tipografia e Densidade de Informação**: Por ser uma ferramenta intensiva de trabalho, utilize fontes pequenas e alta densidade de dados (tamanhos 11px, 12px, 13px e 14px em SemiBold/Regular) com excelente espaçamento horizontal e pouco desperdício vertical. Evite botões, inputs ou cards excessivamente grandes.
+- **Busca Universal Inteligente (Ctrl + K)**: Centralize todas as buscas operacionais em um modal global estilo Command Palette (inspirado em Raycast e VSCode). O usuário deve ser capaz de buscar clientes, produtos, ordens de serviço, relatórios ou configurações com poucos atalhos do teclado.
+- **Separação Estrutural de Configurações**:
+  * **Conta**: Perfil do usuário, segurança (senha, 2FA), notificações e sessões ativas.
+  * **Empresa**: Dados corporativos, filiais, usuários, regras de permissão, planos/assinatura e parâmetros fiscais/certificados.
+  * **Avançado**: Banco de dados, controle de logs, backup, auditoria, APIs, webhooks e importações/exportações.
+
+### 2. Dicionário de Segmentos (Business Language)
+- **Normalização de Vocabulário**: ERPs multi-segmento devem manter o desacoplamento de termos comerciais por meio de um arquivo único central de idiomas (`lib/business-language.ts`).
+  * **Packs de Segmento**: Cada pack mapeia os termos de acordo com o segmento configurado (ex: no segmento `clinica`, cliente é `Paciente` e produto é `Procedimento`; no segmento `oficina`, cliente é `Cliente` e o processo chave é `Ordem de Serviço`).
+  * **Variantes de Segmento**: Use a função `normalizeSegment()` para resolver variantes sinônimas (ex: `advogado` resolve para `advocacia`, `psicologo` para `psicologia`).
+  * **Linguagem Correta**: Todos os rótulos de interface gerados dinamicamente devem respeitar a ortografia culta da língua portuguesa, contendo acentos, cedilhas e plurais corretos.
+
+
+
 
 
 
