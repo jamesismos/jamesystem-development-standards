@@ -295,3 +295,48 @@ body {
   margin: 0 0.25rem;
 }
 
+/* Tags Filter Bar */
+.tags-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 2rem;
+  padding: 0.6rem 0.8rem;
+  background: #111116;
+  border-radius: 0.5rem;
+  border: 1px solid #1e1e28;
+}
+
+.tags-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  margin-right: 0.5rem;
+}
+
+.tag-btn {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid #2a2a35;
+  border-radius: 0.5rem;
+  background: #14141a;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tag-btn:hover {
+  border-color: #6366f1;
+  color: #fff;
+}
+
+.tag-btn.active {
+  background: rgba(99, 102, 241, 0.15);
+  border-color: #6366f1;
+  color: #818cf8;
+}
+
+

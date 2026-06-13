@@ -1,9 +1,25 @@
 import { useState, useMemo } from 'react';
 import { references, sections } from '../data/references';
 
+const POPULAR_TAGS = [
+  { label: 'API', value: 'api' },
+  { label: 'NFSe', value: 'nfse' },
+  { label: 'DRE', value: 'dre' },
+  { label: 'IA & Agentes', value: 'agentes' },
+  { label: 'Segurança', value: 'seguranca' },
+  { label: 'ERP', value: 'erp' },
+  { label: 'Financeiro', value: 'financeiro' },
+  { label: 'Self-Hosted', value: 'self-hosted' },
+  { label: 'Automação', value: 'automacao' },
+  { label: 'Vídeo & Mídia', value: 'video' },
+  { label: 'Clones', value: 'clones' },
+  { label: 'MCP', value: 'mcp' }
+];
+
 export default function Home() {
   const [query, setQuery] = useState('');
   const [activeSection, setActiveSection] = useState('TODOS');
+  const [activeTag, setActiveTag] = useState('');
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();
@@ -21,16 +37,25 @@ export default function Home() {
         }
       }
 
-      if (!q) return matchesSection;
+      let matchesTag = true;
+      if (activeTag) {
+        matchesTag =
+          ref.tags.some((t) => t.toLowerCase() === activeTag.toLowerCase()) ||
+          ref.keywords.some((k) => k.toLowerCase() === activeTag.toLowerCase()) ||
+          ref.category.toLowerCase().includes(activeTag.toLowerCase()) ||
+          ref.description.toLowerCase().includes(activeTag.toLowerCase());
+      }
+
+      if (!q) return matchesSection && matchesTag;
       const matchesQuery =
         ref.name.toLowerCase().includes(q) ||
         ref.description.toLowerCase().includes(q) ||
         ref.tags.some((t) => t.toLowerCase().includes(q)) ||
         ref.keywords.some((k) => k.toLowerCase().includes(q)) ||
         ref.category.toLowerCase().includes(q);
-      return matchesSection && matchesQuery;
+      return matchesSection && matchesTag && matchesQuery;
     });
-  }, [query, activeSection]);
+  }, [query, activeSection, activeTag]);
 
   return (
     <div className="container">
@@ -94,6 +119,25 @@ export default function Home() {
             </button>
           );
         })}
+      </div>
+
+      <div className="tags-filter">
+        <span className="tags-label">Tags:</span>
+        <button
+          className={`tag-btn ${activeTag === '' ? 'active' : ''}`}
+          onClick={() => setActiveTag('')}
+        >
+          TODAS
+        </button>
+        {POPULAR_TAGS.map((tag) => (
+          <button
+            key={tag.value}
+            className={`tag-btn ${activeTag === tag.value ? 'active' : ''}`}
+            onClick={() => setActiveTag(activeTag === tag.value ? '' : tag.value)}
+          >
+            {tag.label}
+          </button>
+        ))}
       </div>
 
       <div className="grid">

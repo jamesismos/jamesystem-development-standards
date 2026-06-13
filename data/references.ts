@@ -88,9 +88,9 @@ export const references: Reference[] = [
     url: "https://github.com/firefly-iii/firefly-iii",
     category: "ERP",
     section: "ERP",
-    description: "Sistema de financas pessoais self-hosted",
-    tags: ["financeiro", "contabilidade", "fluxo-de-caixa", "auditoria"],
-    keywords: ["firefly", "financas", "contabilidade", "dinheiro", "orcamento", "budget", "double entry", "auditoria", "pessoal", "self-hosted", "fluxo de caixa", "banco"]
+    description: "Sistema de financas pessoais self-hosted — controle de contas, despesas e relatorios financeiros / DRE (🟢 Free)",
+    tags: ["financeiro", "contabilidade", "fluxo-de-caixa", "auditoria", "dre"],
+    keywords: ["firefly", "financas", "contabilidade", "dinheiro", "orcamento", "budget", "double entry", "auditoria", "pessoal", "self-hosted", "fluxo de caixa", "banco", "dre"]
   },
   {
     id: "mcp-toolbox",
@@ -599,9 +599,9 @@ export const references: Reference[] = [
     url: "https://jamesystem.vercel.app/",
     category: "ERP",
     section: "JAMESYSTEM",
-    description: "Sistema ERP empresarial completo - gestao de estoque, financeiro e operacoes",
-    tags: ["erp", "empresarial", "gestao", "financeiro", "estoque"],
-    keywords: ["erp controll", "controll", "erp", "sistema empresarial", "gestao", "empresa", "controle", "administracao"]
+    description: "Sistema ERP empresarial completo - gestao de estoque, financeiro, relatorios, DRE e emissao de NFSe (em desenvolvimento)",
+    tags: ["erp", "empresarial", "gestao", "financeiro", "estoque", "nfse", "dre", "api"],
+    keywords: ["erp controll", "controll", "erp", "sistema empresarial", "gestao", "empresa", "controle", "administracao", "nfse", "dre", "nota fiscal", "faturamento", "contabilidade", "api"]
   },
   {
     id: "ponto-facil",
