@@ -306,6 +306,15 @@ Críticas arquiteturais ou de codificação realizadas durante o processo de pai
 - **Consequência (Consequence)**: O risco técnico, vazamento de memória, acoplamento ou problema de manutenção futura decorrente de manter o sintoma.
 - **Solução (Remedy)**: Proposta de refatoração passo a passo ou código revisado que resolve o problema.
 
+## Integrações Fiscais e Emissão de Notas (Padrão SPED-NFe / SEFAZ)
+
+### 1. Diretrizes de Arquitetura e Comunicação Fiscal
+Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll** utilizando a biblioteca **SPED-NFe (NFePHP)** ou serviços equivalentes:
+
+- **Desacoplamento e Filas Assíncronas**: A comunicação com os webservices da SEFAZ é inerentemente instável, lenta e sujeita a timeouts. Nunca efetue chamadas síncronas de transmissão de nota fiscal diretamente na thread de requisição do usuário. Utilize filas de processamento assíncrono (ex: RabbitMQ, Redis queues) para enfileirar e processar o lote de XMLs em segundo plano.
+- **Segurança de Certificados Digitais**: Certificados digitais (A1/PFX) de clientes e emissores contêm dados altamente sensíveis de assinatura e procuração jurídica. Armazene-os de forma criptografada (ex: criptografia simétrica AES-256) no banco de dados e utilize variáveis de ambiente seguras (Key Vaults) para guarda das chaves de criptografia.
+- **Armazenamento de XMLs Autorizados**: A guarda do XML autorizado pela SEFAZ por no mínimo 5 anos é uma obrigação legal fiscal (SPED). Salve o XML assinado e autorizado em serviços de Object Storage redundantes (S3, Cloudflare R2) e registre apenas o caminho/URI no banco de dados.
+
 
 
 

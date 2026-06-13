@@ -1913,6 +1913,18 @@ export const references: Reference[] = [
     tags: ["fiscal", "nfse", "faturamento", "governo", "api"],
     keywords: ["nfse api federal", "nfse", "emissao de nota", "nota fiscal", "governo", "producao restrita", "api", "free"]
   },
+  {
+    id: "sped-nfe",
+    name: "SPED-NFe (NFePHP)",
+    url: "https://github.com/nfephp-org/sped-nfe",
+    category: "Fiscal / PHP",
+    section: "ESPECIALIZADOS",
+    description: "Biblioteca PHP robusta para geração, assinatura digital (A1/A3) e envio de Notas Fiscais Eletrônicas (NF-e/NFC-e) para as SEFAZ autorizadoras do Brasil (🟢 Free)",
+    tags: ["fiscal", "nfe", "nfce", "sefaz", "assinatura-digital", "php"],
+    keywords: ["sped-nfe", "nfephp", "nota fiscal", "sefaz", "assinatura digital", "certificado a1", "certificado a3", "nfe", "nfce", "free"],
+    manual: "### SPED-NFe (NFePHP) - Manual de Integração e Uso\n\nA biblioteca sped-nfe é a principal referência open-source em PHP para comunicação direta com a SEFAZ de todos os estados brasileiros, cobrindo geração de XML, assinatura com certificado digital e consulta de protocolos.\n\n#### 1. Instalação via Composer\n```bash\ncomposer require nfephp-org/sped-nfe\n```\n\n#### 2. Assinatura de XML com Certificado Digital (Exemplo Básico)\n```php\nuse NFePHP\\NFe\\Tools;\nuse NFePHP\\Common\\Certificate;\n\n// Carrega o certificado digital PFX (A1)\n$pfxContent = file_get_contents('caminho/para/certificado.pfx');\n$password = 'senha-do-certificado';\n$certificate = Certificate::readPfx($pfxContent, $password);\n\n// Carrega as configurações do emitente (ambiente, tipo de emissão, etc.)\n$configJson = json_encode([\n    \"atualizacao\" => \"2026-01-01 00:00:00\",\n    \"tpAmb\" => 2, // 1 - Produção, 2 - Homologação\n    \"razaosocial\" => \"Minha Empresa LTDA\",\n    \"cnpj\" => \"00000000000000\",\n    \"siglaUF\" => \"SP\",\n    \"schemes\" => \"PL_009_V4\",\n    \"versao\" => \"4.00\"\n]);\n\n$tools = new Tools($configJson, $certificate);\n```\n\n#### 3. Emissão de Notas Fiscais no CONTROLL\nAo projetar a infraestrutura de faturamento do **ERP Controll**, isole a biblioteca fiscal em um microsserviço ou worker desacoplado. A comunicação com a SEFAZ é síncrona e lenta; utilize filas assíncronas (ex: RabbitMQ, Redis queues) para processar o lote de notas sem bloquear o fluxo principal da aplicação."
+  },
+
 
   // PESQUISA E ACADEMICO (SCI-HUB & SCI-BOT)
   {

@@ -255,7 +255,7 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢) · [WireTapper](https://github.com/h9zdev/WireTapper) (🟢) · [Pentest Search Engines](https://shodan.io) (🟢) · [Threat Actor Usernames](https://threatactorusernames.com) (🟢)
 
-Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢) · [Sci-Hub](https://sci-hub.su/) (🟢 Free) · [Sci-Bot](https://sci-bot.ru/) (🟢 Free) · [VibeCoding Waitlist](https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/?tl=pt-br) (🟢 Free)
+Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢) · [Sci-Hub](https://sci-hub.su/) (🟢 Free) · [Sci-Bot](https://sci-bot.ru/) (🟢 Free) · [VibeCoding Waitlist](https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/?tl=pt-br) (🟢 Free) · [SPED-NFe (NFePHP)](https://github.com/nfephp-org/sped-nfe) (🟢 Free)
 
 
 
