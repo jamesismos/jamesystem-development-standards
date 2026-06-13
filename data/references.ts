@@ -1354,6 +1354,16 @@ export const references: Reference[] = [
     keywords: ["wiretapper", "signal intelligence", "wireless osint", "wifi", "bluetooth", "ble", "iot", "free"]
   },
   {
+    id: "threat-actor-usernames",
+    name: "Threat Actor Usernames",
+    url: "https://threatactorusernames.com",
+    category: "Seguranca / Threat Intel",
+    section: "SEGURANCA",
+    description: "Pesquisa em mais de 2 milhões de nomes de usuário de atores de ameaças para descobrir suas plataformas e locais de operação (🟢 Free)",
+    tags: ["seguranca", "threat-intel", "osint", "username", "recon"],
+    keywords: ["threat actor usernames", "threat intelligence", "threat actor", "username", "recon", "seguranca", "free"]
+  },
+  {
     id: "pentest-search-engines",
     name: "Pentest Search Engines",
     url: "https://shodan.io",
