@@ -167,3 +167,19 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Autostamp Dinâmico (ORM/Database level)**: Adicione listeners ou triggers no nível do banco de dados (ex: SQLAlchemy `before_insert`, triggers PostgreSQL, etc.) que preenchem automaticamente a coluna `workspace_id`/`company_id` com base no relacionamento pai (ex: herdar do ID da conta, conexão bancária ou grupo) ou, em último caso, no workspace padrão do usuário.
 - **Transição Transparente**: Isso garante que código legado ou APIs que ainda não enviam o ID do tenant explicitamente continuem funcionando sem quebrar durante a migração. Remova os listeners apenas após refatorar 100% dos fluxos de escrita.
 
+## Arquitetura e Engenharia de IA
+
+### 1. Coordenação de Agentes e Especialização
+- **Desacoplamento e Granularidade (TradingAgents)**: Evite agentes monolíticos de IA. Divida tarefas complexas em múltiplos agentes especializados com responsabilidades limitadas e focadas, coordenados por um orquestrador central ou barramento de mensagens.
+- **Agnosticismo de Modelos (LibreChat)**: Implemente uma camada de abstração unificada para interações com LLMs (OpenAI, Anthropic, Gemini, modelos locais). Preveja mecanismos resilientes de tratamento de falhas e fallback automatizado para outros provedores caso a API principal fique indisponível.
+- **Engenharia de Habilidades Executáveis (agent-skills)**: Em ambientes automatizados por agentes de desenvolvimento (como Claude Code, Cursor, Antigravity), use especificações formais (`skills/<name>/SKILL.md`) acompanhadas por scripts executáveis dedicados. Isso reduz a dependência de prompts longos e garante consistência na execução de pipelines técnicos.
+
+### 2. Processamento Assíncrono e Multimídia
+- **Pipelines de Renderização e Mídia (HyperFrames/MoneyPrinterTurbo)**: Processamento pesado de mídia (vídeo, áudio TTS, renderizações complexas) deve ocorrer em segundo plano. Crie pipelines de execução linear desacoplados, validando a integridade dos dados em cada etapa para evitar falhas silenciosas.
+- **Processamento Local Pesado (VoxCPM)**: Tarefas locais de machine learning e processamento de áudio/voz de baixa latência devem rodar em workers ou microsserviços dedicados para não bloquear a thread principal do servidor HTTP.
+
+### 3. Sistemas Baseados em Eventos e Tempo Real
+- **Ingestão Reativa baseada em Workers (Agentic Inbox)**: A ingestão e triagem inicial de eventos externos rápidos (como webhooks de e-mails ou mensagens) deve ocorrer em servidores serverless rápidos ou edge workers leves (ex: Cloudflare Workers), delegando o processamento pesado de IA para filas de execução assíncrona.
+- **UIs de Tempo Real (Fincept Terminal)**: Dashboards com atualização de alta frequência de dados devem utilizar WebSockets para transmissão de dados, gerenciando com segurança fallbacks para HTTP polling quando houver perda de conexão.
+
+
