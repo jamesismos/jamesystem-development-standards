@@ -206,6 +206,7 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | | | |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | | | |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | | | | |
+| [gnhf](https://github.com/kunchenguid/gnhf) (🟢 Verde) | | | | | |
 
 ---
 
