@@ -240,6 +240,9 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢 Free) | | | | | |
 | [OpenClaw Medical Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) (🟢 Free) | | | | | |
 | [ML For Beginners](https://github.com/microsoft/ML-For-Beginners) (🟢 Free) | | | | | |
+| [claude-reflect-system](https://github.com/haddock-development/claude-reflect-system) (🟢 Free) | | [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) (🟢 Free) | | | |
+| [mindchain](https://huggingface.co/mindchain) (🟢 Free) | | | | | |
+| [agent-reach](https://github.com/Panniantong/agent-reach) (🟢 Free) | | | | | |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (🟢 Free) | [OpenCut](https://github.com/OpenCut-app/OpenCut) (🟢 Free) | [MiniStack](https://github.com/ministackorg/ministack) (🟢 Free) | | | |
 | | [folio](https://github.com/carlos7ags/folio) (🟢 Free) | [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) (🟢 Free) | | | |
 | | [godot-make-pro-2d-games](https://github.com/gdquest-demos/godot-make-pro-2d-games) (🟢 Free) | [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (🟢 Free) | | | |
@@ -248,7 +251,7 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | | [generative-manim](https://github.com/marcelo-earth/generative-manim) (🟢 Free) | | | | |
 | | [swingmx](https://swingmx.com/guide/introduction.html) (🟢 Free) | | | | |
 
-Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢)
+Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢) · [WireTapper](https://github.com/h9zdev/WireTapper) (🟢) · [Pentest Search Engines](https://shodan.io) (🟢)
 
 Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢) · [Sci-Hub](https://sci-hub.su/) (🟢 Free) · [Sci-Bot](https://sci-bot.ru/) (🟢 Free) · [VibeCoding Waitlist](https://www.reddit.com/r/vibecoding/comments/1r1k2yq/free_api_to_store_your_waitlist_signups_for_your/?tl=pt-br) (🟢 Free)
 

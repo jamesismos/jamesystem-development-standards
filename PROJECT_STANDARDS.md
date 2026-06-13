@@ -179,6 +179,8 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Memória Simbólica e Context Offloading (Padrão TencentDB)**: Reduza o consumo de tokens de contexto em sessões longas substituindo históricos brutos de ferramentas por representações simbólicas resumidas (ex: grafos em sintaxe Mermaid mapeando transições com chaves `node_id`). Forneça mecanismos para o agente resgatar logs brutos offloaded sob demanda fazendo consultas com base no `node_id` associado.
 - **Infraestruturas de IA Local e Privacidade (Padrão LLMs-local)**: Priorize a infraestrutura de IA local (utilizando motores de inferência eficientes como Ollama, llama.cpp ou Apple MLX) para processamento offline de dados confidenciais ou fluxos internos proprietários, minimizando a dependência de APIs em nuvem.
 - **Segurança na Integração Open-Source de IA (Padrão awesome-opencode)**: Ao adotar plugins ou SDKs de desenvolvimento com IA de terceiros, implemente ganchos de sanitização e filtros de contexto locais para evitar o envio inadvertido de chaves de API, segredos ou código proprietário para servidores externos não confiáveis.
+- **Sistema de Aprendizado e Reflexão Autônoma (Padrão Claude Reflect System)**: Para evitar que agentes de desenvolvimento de IA repitam repetidamente os mesmos erros lógicos ou de sintaxe em uma sessão, projete camadas locais de persistência (como um banco SQLite) para catalogar assinaturas de erros e correções bem-sucedidas. Antes de propor novos códigos, consulte semanticamente esse histórico para ajustar decisões de codificação.
+- **Conectividade Scrapless e Roteamento Sem APIs (Padrão Agent-Reach)**: Agentes de IA que necessitem pesquisar e enriquecer contextos com base em dados de mídias sociais ou repositórios públicos (Twitter, Reddit, YouTube, GitHub, Bilibili) devem priorizar middlewares inteligentes de roteamento e raspagem limpa de dados sem necessidade de dependência direta ou chaves de API dispendiosas, otimizando os custos de infraestrutura de dados da aplicação.
 
 
 ### 2. Processamento Assíncrono e Multimídia
@@ -231,6 +233,7 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 ### 2. Infraestrutura de Instalação e Deploy
 - **Cautela em Scripts de Instalação One-liner (curl|bash)**: Scripts de instalação executados diretamente de domínios remotos (ex: `curl | bash`, `irm | iex`) devem sempre ser inspecionados localmente antes de execução, mesmo de projetos conhecidos. Mantenha a prática de baixar, ler e somente então executar, especialmente em ambientes com dados de clientes ou segredos de produção.
 - **Modo Lite vs. Standard**: Sistemas self-hosted complexos (ex: Onyx Standard com indexação RAG) geralmente requerem substancialmente mais recursos do que modos "lite". Documente requisitos mínimos de hardware (RAM, CPU, GPU) antes de provisionar servidores de produção.
+- **Hospedagem Sustentável de Alternativas SaaS (Padrão Deploy Your Own SaaS)**: Avalie sistematicamente catálogos open-source auto-hospedados (como Vaultwarden para Bitwarden, Umami para Analytics, e Nextcloud para armazenamento) para reduzir custos operacionais com ferramentas terceirizadas em novos projetos da empresa ou de clientes, mapeando a infraestrutura Docker-compose e reverse proxies SSL (Caddy, Let's Encrypt) como modelos de implantação padrão.
 
 ## Segurança Ofensiva e Auditoria Web (Padrão OWASP/Caido/Web-Check)
 
@@ -241,6 +244,8 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 
 ### 2. IA Aplicada a Segurança Ofensiva
 - **Uso Ético e Controlado de AI-Pentest**: Agentes de IA voltados para segurança ofensiva (ex: pentest-ai) devem ser executados exclusivamente em ambientes isolados (labs, VMs sem acesso à internet pública) com escopo explicitamente definido e documentado. Nunca execute ferramentas de pentest automatizadas em alvos de produção sem autorização formal por escrito.
+- **Auditoria de Exposição de Ativos Externos (Padrão Pentest Search Engines / Web Check)**: Implemente avaliações de segurança periódicas baseadas em inteligência de ameaças (Threat Intelligence) e OSINT usando motores de busca especializados (Shodan, Censys, FOFA, LeakIX, SOCRadar) para auditar portas expostas, certificados TLS obsoletos e possíveis vazamentos de credenciais ou chaves de API corporativas.
+- **Wireless OSINT e Mitigação de Sinais (Padrão WireTapper / WiGle)**: Ao projetar sistemas de IoT ou gateways sem fio corporativos, implemente a minimização de sinais e desativação de broadcasts não-essenciais. Realize varreduras passivas periódicas e correlação espacial de sinais em busca de dispositivos clonados ou espiões na rede física.
 
 ## Humanização de Dados e UX de Formatação (Padrão Humanizer)
 

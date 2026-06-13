@@ -725,6 +725,17 @@ export const references: Reference[] = [
     tags: ["landing page", "agencia", "design", "marketing"],
     keywords: ["agencia wase", "agencia", "design", "marketing", "site", "landing page", "portfolio"]
   },
+  {
+    id: "deploy-your-own-saas",
+    name: "Deploy Your Own SaaS",
+    url: "https://github.com/Atarity/deploy-your-own-saas",
+    category: "Infraestrutura / Catalogo",
+    section: "JAMESTECH",
+    description: "Lista curada de softwares open-source auto-hospedados (self-hosted) alternativos a produtos SaaS comerciais populares (🟢 Free)",
+    tags: ["self-hosted", "saas", "infraestrutura", "deploy", "alternativa"],
+    keywords: ["deploy your own saas", "self hosted", "open source saas", "alternativas", "cloud", "infra", "free"],
+    manual: "### Deploy Your Own SaaS - Manual e Estratégia de Hospedagem\n\nEste repositório cataloga alternativas auto-hospedadas (self-hosted) e open-source para substituir licenças SaaS comerciais e cortar custos operacionais recorrentes em projetos ou clientes.\n\n#### 1. Principais Alternativas Recomendadas\n* **Nuvem Pessoal / Arquivos**: **Nextcloud** ou **Owncloud** (Alternativas ao Google Drive / Dropbox).\n* **Gestão de Senhas**: **Vaultwarden** (Versão lightweight em Rust do Bitwarden, excelente para rodar com pouca RAM).\n* **VPN / Acesso Remoto**: **WireGuard** ou **Tailscale / Headscale** (Segurança e velocidade de conexão).\n* **Analytics**: **Umami** ou **Plausible** (Alternativas limpas e focadas em privacidade ao Google Analytics).\n* **Chat / Comunicação**: **Matrix / Synapse** ou **Mattermost** (Alternativas ao Slack / Microsoft Teams).\n\n#### 2. Recomendações de Infraestrutura para Self-Hosting\n1. **VPS de Baixo Custo**: Contrate instâncias em provedores focados em custo-benefício (Hetzner, Contabo, DigitalOcean, Linode) rodando Linux (Debian ou Ubuntu LTS).\n2. **Docker & Docker-Compose**: Padronize todos os deploys em containers Docker com volumes externos persistentes montados para backups facilitados.\n3. **Reverse Proxy Automático**: Utilize **Nginx Proxy Manager**, **Caddy** ou **Traefik** para obter certificados SSL automáticos gratuitos via Let's Encrypt."
+  },
   // NOVOS 2026
   {
     id: "trading-agents",
@@ -1229,6 +1240,37 @@ export const references: Reference[] = [
     tags: ["guia", "codex", "llm", "educacao", "curado"],
     keywords: ["codex orange book", "codex", "llm", "guia", "educacao", "curado", "free"]
   },
+  {
+    id: "claude-reflect-system",
+    name: "Claude Reflect System",
+    url: "https://github.com/haddock-development/claude-reflect-system",
+    category: "IA / Memoria",
+    section: "IA",
+    description: "Sistema de auto-melhoria contínua e aprendizado de habilidades (skills) para Claude Code através de logs SQLite e correção semântica de erros (🟢 Free)",
+    tags: ["ia", "memoria", "agent", "skills", "reflector"],
+    keywords: ["claude reflect system", "skills", "claude code", "auto melhoria", "aprendizado", "sqlite", "free"],
+    manual: "### Claude Reflect System - Manual de Uso e Conceitos\n\nO Claude Reflect System estabelece uma camada de metapensamento e memória persistente para agentes de IA (como Claude Code). Ele resolve o problema comum de agentes repetirem o mesmo erro múltiplas vezes na mesma sessão.\n\n#### 1. Arquitetura da Solução\n* **Detecção Semântica de Erros**: O sistema intercepta retornos de erro do terminal, falhas de linter ou correções explícitas do usuário.\n* **Banco de Dados SQLite**: Salva a assinatura do erro, o contexto do arquivo e a correção bem-sucedida aplicada.\n* **Reflexão antes de Codar**: Antes de propor alterações, o agente consulta o histórico de correções semânticas para verificar se um padrão similar de erro já foi corrigido.\n\n#### 2. Como Integrar no seu Fluxo de Agente\n1. **Configuração do SQLite local**:\n   Crie uma tabela simples no seu projeto para persistir o aprendizado:\n   ```sql\n   CREATE TABLE IF NOT EXISTS agent_reflections (\n     id INTEGER PRIMARY KEY AUTOINCREMENT,\n     error_pattern TEXT,\n     correct_solution TEXT,\n     tags TEXT,\n     timestamp DATETIME DEFAULT CURRENT_TIMESTAMP\n   );\n   ```\n2. **Ciclo de Correção**:\n   Quando o usuário fizer uma correção ou o compilador falhar:\n   * Documente o erro e a solução de forma curta e direta no banco.\n   * Nas próximas execuções, injete o contexto de reflexões relevantes no prompt de sistema do agente."
+  },
+  {
+    id: "mindchain",
+    name: "Mindchain",
+    url: "https://huggingface.co/mindchain",
+    category: "IA / Modelos",
+    section: "IA",
+    description: "Repositório Hugging Face com modelos de raciocínio, auto-encoders esparsos (SAEs) e pipelines para geração sintética de movimentos humanóides (🟢 Free)",
+    tags: ["ia", "huggingface", "llm", "sparse-autoencoders", "motion"],
+    keywords: ["mindchain", "hugging face", "sae", "motion data", "qwen", "raciocinio", "free"]
+  },
+  {
+    id: "agent-reach",
+    name: "Agent-Reach",
+    url: "https://github.com/Panniantong/agent-reach",
+    category: "IA / Conectividade",
+    section: "IA",
+    description: "Toolkit open-source para conceder acesso à internet a agentes de IA, permitindo ler e buscar conteúdos de plataformas (Twitter, Reddit, YouTube, GitHub, B站) sem chaves de API (🟢 Free)",
+    tags: ["ia", "agente", "internet", "scraping", "connect"],
+    keywords: ["agent reach", "agent reachability", "web access", "scrapless", "api free", "free"]
+  },
   // SEGURANCA
   {
     id: "web-check",
@@ -1289,6 +1331,27 @@ export const references: Reference[] = [
     description: "Ferramenta de obfuscação e privacidade digital (🟢 Free)",
     tags: ["seguranca", "privacidade", "obfuscacao", "anonimato"],
     keywords: ["obscura", "obfuscacao", "privacidade", "seguranca", "anonimato", "free"]
+  },
+  {
+    id: "wiretapper",
+    name: "WireTapper",
+    url: "https://github.com/h9zdev/WireTapper",
+    category: "Seguranca / OSINT",
+    section: "SEGURANCA",
+    description: "Wireless OSINT e inteligência de sinais — detecção passiva e correlação de sinais Wi-Fi, Bluetooth/BLE, câmeras e IoT integrando WiGle, OpenCellID e Shodan (🟢 Free)",
+    tags: ["seguranca", "osint", "wireless", "recon", "sinais"],
+    keywords: ["wiretapper", "signal intelligence", "wireless osint", "wifi", "bluetooth", "ble", "iot", "free"]
+  },
+  {
+    id: "pentest-search-engines",
+    name: "Pentest Search Engines",
+    url: "https://shodan.io",
+    category: "Seguranca / OSINT",
+    section: "SEGURANCA",
+    description: "Compilação de motores de busca especializados para pentesting, auditoria de infraestrutura, threat intelligence, OSINT, análise de código e credenciais expostas (🟢 Free)",
+    tags: ["seguranca", "pentest", "osint", "shodan", "censys", "recon"],
+    keywords: ["pentest search engines", "shodan", "censys", "fofa", "greynoise", "leakix", "intelx", "urlscan", "wigle", "dorks", "free"],
+    manual: "### Motores de Busca para Pentesting e OSINT - Guia Prático\n\nEstes motores de busca especializados permitem realizar reconhecimento passivo, mapeamento de ativos, análise de exposição e vazamento de credenciais.\n\n#### 1. Infraestrutura e Servidores (Recon & Mapping)\n* **Shodan** ([shodan.io](http://shodan.io)): Busca dispositivos conectados à internet (IoT, roteadores, servidores). Permite encontrar portas abertas, serviços ativos e vulnerabilidades exploráveis.\n* **Censys** ([censys.io](http://censys.io)): Fornece dados precisos sobre a superfície de ataque exposta na internet de hosts e certificados SSL/TLS.\n* **IVRE** ([ivre.rocks](http://ivre.rocks)): Framework open-source self-hosted para inteligência de redes, análise passiva e escaneamento ativo de redes.\n* **Onyphe** ([onyphe.io](http://onyphe.io)): Motor de busca para ciberinteligência e mapeamento de superfície de ataque organizacional.\n\n#### 2. Threat Intelligence & Alertas\n* **GreyNoise** ([viz.greynoise.io](http://viz.greynoise.io)): Analisa o \"ruído de fundo\" da internet para filtrar alertas falsos-positivos e identificar scanners de rede em massa.\n* **FOFA** ([fofa.info](http://fofa.info)): Motor de busca de ativos cibernéticos extremamente rápido e popular para mapeamento de infraestrutura.\n* **ZoomEye** ([zoomeye.org](http://zoomeye.org)): Motor de busca para o espaço cibernético que mapeia computadores, portas, protocolos e serviços.\n* **LeakIX** ([leakix.net](http://leakix.net)): Plataforma que detecta bancos de dados, serviços abertos e credenciais expostas publicamente sem intenção.\n* **SOCRadar** ([socradar.io](http://socradar.io)): Plataforma de threat intelligence para monitoramento de risco externo, vazamento de credenciais e menções na dark web.\n* **Pulsedive** ([pulsedive.com](http://pulsedive.com)): Feed de threat intelligence comunitário focado em enriquecer IOCs (Indicators of Compromise).\n\n#### 3. OSINT e Superfície de Ataque\n* **IntelX** ([intelx.io](http://intelx.io)): Motor de busca voltado para arquivos públicos, e-mails, domínios, dumps de credenciais e pastes.\n* **Netlas** ([app.netlas.io](http://app.netlas.io)): Mapeamento de superfície de ataque através de monitoramento detalhado de DNS, WHOIS e certificados.\n* **FullHunt** ([fullhunt.io](http://fullhunt.io)): API e motor de busca para descoberta contínua de subdomínios, ativos e vetores de ataque em empresas.\n\n#### 4. Análise de Código e Fontes Públicas\n* **Grep.app** ([grep.app](http://grep.app)): Permite buscar strings exatas e expressões regulares em milhões de repositórios do GitHub públicos.\n* **Searchcode** ([searchcode.com](http://searchcode.com)): Busca código-fonte em múltiplos provedores (GitHub, Bitbucket, GitLab) para vazamento de API keys e segredos.\n* **PublicWWW** ([publicwww.com](http://publicwww.com)): Motor de busca de código-fonte HTML/JS/CSS de páginas web ativas na internet. Útil para encontrar assinaturas ou trackers comuns.\n* **Urlscan.io** ([urlscan.io](http://urlscan.io)): Analisador de segurança de URLs que simula o acesso do usuário, exibindo as requests iniciadas, scripts carregados e DOM.\n\n#### 5. Especializados\n* **WiGle** ([wigle.net](http://wigle.net)): Mapa mundial e base de dados de redes Wi-Fi, antenas de celular e dispositivos bluetooth geolocalizados.\n* **crt.sh** ([crt.sh](http://crt.sh)): Certstream público que registra todos os certificados SSL/TLS emitidos. Excelente para descoberta de subdomínios internos.\n* **Vulners** ([vulners.com](http://vulners.com)): Base de dados unificada de vulnerabilidades, exploits e patches de segurança.\n* **Google Dorking**: Técnicas de busca avançada utilizando operadores nativos do Google (ex: `site:example.com filetype:sql`) para encontrar arquivos sensíveis expostos."
   },
   // INFRA & FERRAMENTAS
   {
