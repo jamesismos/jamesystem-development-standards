@@ -182,4 +182,13 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Ingestão Reativa baseada em Workers (Agentic Inbox)**: A ingestão e triagem inicial de eventos externos rápidos (como webhooks de e-mails ou mensagens) deve ocorrer em servidores serverless rápidos ou edge workers leves (ex: Cloudflare Workers), delegando o processamento pesado de IA para filas de execução assíncrona.
 - **UIs de Tempo Real (Fincept Terminal)**: Dashboards com atualização de alta frequência de dados devem utilizar WebSockets para transmissão de dados, gerenciando com segurança fallbacks para HTTP polling quando houver perda de conexão.
 
+## Rastreamento, Localização e Operações de Deploy
+
+### 1. Processamento de Geodados e Integração de APIs
+- **Uso de Protocolos Abertos (Dawarich)**: Para soluções que lidam com dados de geolocalização e histórico de rotas, priorize o suporte a formatos e integrações padronizadas e abertas (como arquivos GPX, GeoJSON, endpoints OwnTracks e Overland) em vez de projetar aplicações de captura proprietárias mobile complexas.
+
+### 2. Segurança operacional e Backup
+- **Segurança de Auto-Update para Dados Críticos**: Sistemas operacionais ou self-hosted que persistam séries temporais densas ou dados históricos sensíveis (ex: logs de localização de anos) devem desencorajar pipelines de atualização automática (auto-updates) sem antes forçar triggers de backup e leitura manual de release notes, minimizando riscos de corrupção ou incompatibilidade de schemas estruturais.
+
+
 
