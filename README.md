@@ -200,12 +200,12 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 ### NOVOS 2026
 
-| IA & Agents | Midia | Infra & Mobile |
-|---|---|---|
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) |
-| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) |
-| [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | |
+| IA & Agents | Midia | Infra & Mobile | Integracao & Workflows |
+|---|---|---|---|
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | [HyperFrames](https://github.com/heygen-com/hyperframes) | [Nango](https://github.com/NangoHQ/nango) | [n8n-workflows](https://github.com/Zie619/n8n-workflows) (🟠 Laranja) |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | [WebToApp](https://github.com/shiaho777/web-to-app) | |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | [Flowsint](https://github.com/reconurge/flowsint) | | |
 
 ---
 

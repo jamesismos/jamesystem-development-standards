@@ -19,9 +19,17 @@
 - **Criptografia de Tokens**: Credenciais de terceiros fornecidas por usuários (ex: tokens OAuth, chaves de API externas) nunca devem ser armazenadas em texto plano. Use criptografia simétrica forte (ex: AES-256-GCM) com chaves armazenadas fora do banco de dados (ex: Secret Manager / Vault).
 - **Sanitização de Webhooks e OSINT**: Entradas vindas de webhooks externos ou rotinas de raspagem de dados públicos devem passar por sanitização e validação de schema estritas antes de serem persistidas ou processadas por agentes de IA, evitando ataques de injeção ou persistência maliciosa.
 
+## Auditoria de Workflows e Agentes (Padrão n8n-workflows)
+
+- **Varredura de Fluxos de IA**: Para projetos que usam automações, integradores visuais ou fluxos encadeados (n8n, Langflow, etc.), utilize ferramentas de auditoria especializadas (ex: `ai-bom`) para detectar:
+  * Chaves de API hardcoded nos payloads/arquivos JSON de fluxo.
+  * Triggers ou Webhooks expostos publicamente sem autenticação ativa.
+  * Agentes com acesso combinado a ferramentas de execução de código e conexões HTTP de saída (risco crítico de Execução de Código Remoto - RCE).
+
 ## Sinais Para Acionar Seguranca
 
 Login, cadastro, banco, upload, pagamento, webhooks, dados pessoais ou APIs publicas.
+
 
 
 
