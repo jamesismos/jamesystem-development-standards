@@ -607,7 +607,7 @@ export const references: Reference[] = [
   {
     id: "ponto-facil",
     name: "Ponto Facill",
-    url: "https://jamesystem.vercel.app/",
+    url: "https://github.com/jamesismos/PontoFacill.Jamesystem",
     category: "RH",
     section: "JAMESYSTEM",
     description: "Sistema de ponto eletronico e gestao de jornada",
