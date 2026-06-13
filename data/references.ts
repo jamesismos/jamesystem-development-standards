@@ -7,6 +7,7 @@ export interface Reference {
   description: string;
   tags: string[];
   keywords: string[];
+  manual?: string;
 }
 
 export const references: Reference[] = [
@@ -1838,6 +1839,17 @@ export const references: Reference[] = [
     description: "Repositório mundial e mirror ativo de acesso livre a milhões de artigos e pesquisas científicas (🟢 Free)",
     tags: ["pesquisa", "academico", "papers", "ciência"],
     keywords: ["sci-hub", "sci hub", "papers", "artigos cientificos", "ciencia", "free"]
+  },
+  {
+    id: "brasilapi",
+    name: "BrasilAPI",
+    url: "https://brasilapi.com.br",
+    category: "Dados / APIs",
+    section: "ESPECIALIZADOS",
+    description: "API gratuita para acesso a dados públicos do Brasil (CEP, bancos, feriados, taxas, etc.) sem autenticação (🟢 Free)",
+    tags: ["api", "brasil", "cep", "feriados", "ibge", "pix", "ncm", "registrobr"],
+    keywords: ["brasilapi", "brasil api", "cep", "bancos", "feriados", "taxas", "ddd", "pix", "registrobr", "ncm", "ibge", "gratuito", "free"],
+    manual: "### BrasilAPI - Manual de Integração e Uso\n\nBrasilAPI é uma API RESTful gratuita para obter informações de interesse público do Brasil, dispensando qualquer chave de acesso ou autenticação.\n\n#### 1. Como Usar (Exemplo JavaScript / Fetch)\n```javascript\n// Buscar dados de um CEP\nfetch('https://brasilapi.com.br/api/cep/v2/01001000')\n  .then(res => res.json())\n  .then(data => console.log(data));\n```\n\n#### 2. Instalação (Pacote Comunitário Node.js)\n```bash\nnpm install brasilapi\n```\nExemplo de uso:\n```javascript\nconst { cep } = require('brasilapi');\ncep('01001000').then(console.log);\n```\n\n#### 3. Endpoints Principais\n* **CEP (v1 & v2)**: `https://brasilapi.com.br/api/cep/v2/{cep}` - Busca de endereço por CEP (com dados geográficos integrados na v2).\n* **Feriados Nacionais**: `https://brasilapi.com.br/api/feriados/v1/{ano}` - Lista feriados nacionais do ano informado.\n* **Taxas**: `https://brasilapi.com.br/api/taxas/v1` - Retorna taxas de juros e índices oficiais do Brasil (Selic, CDI, etc.).\n* **Bancos**: `https://brasilapi.com.br/api/banks/v1` - Retorna lista de instituições financeiras registradas no Brasil.\n* **DDD**: `https://brasilapi.com.br/api/ddd/v1/{ddd}` - Retorna os municípios correspondentes ao código de área DDD informado.\n* **PIX (Participantes)**: `https://brasilapi.com.br/api/pix/v1/participants` - Retorna informações de todos os participantes do PIX.\n* **Registro.br (WHOIS)**: `https://brasilapi.com.br/api/registrobr/v1/{dominio}` - Consulta a disponibilidade e informações de domínios `.br`.\n* **NCM**: `https://brasilapi.com.br/api/ncm/v1` - Retorna códigos e descrições da Nomenclatura Comum do Mercosul.\n* **IBGE**: `https://brasilapi.com.br/api/ibge/uf/v1` - Lista unidades federativas (Estados) e dados geográficos oficiais do IBGE."
   }
 ];
 

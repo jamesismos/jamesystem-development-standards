@@ -294,7 +294,7 @@ Recursos completos e gratuitos para construção de base técnica sólida:
 |---|---|---|---|---|---|
 | [OpenStreetMap](https://nominatim.openstreetmap.org) | [OpenWeather](https://openweathermap.org/api) | [News API](https://newsapi.org) | [Unsplash](https://unsplash.com/developers) | [Open Finance Brasil](https://www.bcb.gov.br/estabilidadefinanceira/openfinance) | [Hugging Face](https://huggingface.co/docs/api-inference) (🟢 Free) |
 | [NASA API](https://api.nasa.gov) | [Weather API](https://www.weatherapi.com/) (🟢 Free) | [The Guardian](https://open-platform.theguardian.com) | [TimeZoneDB](https://timezonedb.com/api) | [NFSe API Federal](https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao) (🟢 Free) | [OpenAI Free Data-Sharing](https://platform.openai.com) (🟢 Free*) |
-| [Open Library](https://openlibrary.org/developers/api) | [WeatherBit](https://www.weatherbit.io/) (🟢 Free) | [GNews API](https://gnews.io/) (🟢 Free) | [Dictionary API](https://dictionaryapi.dev) | | [Google Gemini](https://ai.google.dev/) (🟢 Free) |
+| [Open Library](https://openlibrary.org/developers/api) | [WeatherBit](https://www.weatherbit.io/) (🟢 Free) | [GNews API](https://gnews.io/) (🟢 Free) | [Dictionary API](https://dictionaryapi.dev) | [BrasilAPI](https://brasilapi.com.br) (🟢 Free) | [Google Gemini](https://ai.google.dev/) (🟢 Free) |
 | [Football-Data](https://www.football-data.org/) (🟢 Free) | | [Currents API](https://currentsapi.services/) (🟢 Free) | | | [Anthropic Claude](https://www.anthropic.com/api) (🟢 Free) |
 | [NBA API](https://github.com/swar/nba_api) (🟢 Free) | | [NYT API](https://developer.nytimes.com/) (🟢 Free) | | | [xAI Grok](https://x.ai/api) (🟢 Free) |
 | [ESPN API](https://developer.espn.com/) (🟢 Free) | | | | | |

@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { references, sections } from '../data/references';
+import { Reference, references, sections } from '../data/references';
 
 const POPULAR_TAGS = [
   { label: 'API', value: 'api' },
@@ -16,10 +16,45 @@ const POPULAR_TAGS = [
   { label: 'MCP', value: 'mcp' }
 ];
 
+function getManual(ref: Reference) {
+  if (ref.manual) return ref.manual;
+  return `### Manual de Uso - ${ref.name}\n\nComo utilizar este recurso em seus projetos da JAMESYSTEM:\n\n#### 1. Visão Geral\nEste repositório/ferramenta está sob a categoria **${ref.category}** (Seção **${ref.section}**). Ele é recomendado para guiar decisões arquiteturais, de design ou acelerar o desenvolvimento de MVPs.\n\n#### 2. Instruções de Integração\n1. Clique no botão **Acessar Repositório** abaixo para visitar o site oficial ou código fonte.\n2. Analise os exemplos práticos e a documentação principal do projeto.\n3. Alinhe a implementação com as regras e diretrizes descritas em [PROJECT_STANDARDS.md](file:///d:/ProjetosCode/jamesystem-development-standards/PROJECT_STANDARDS.md).\n\n#### 3. Palavras-Chave & Tags Relacionadas\n* **Tags**: ${ref.tags.join(', ')}\n* **Keywords**: ${ref.keywords.slice(0, 8).join(', ')}`;
+}
+
+function renderMarkdown(text: string) {
+  if (!text) return null;
+  return text.split('\n').map((line, index) => {
+    if (line.startsWith('```')) {
+      return null;
+    }
+    if (line.trim().startsWith('//') || line.trim().startsWith('npm install') || line.trim().startsWith('const ') || line.trim().startsWith('cep(') || line.trim().startsWith('fetch(') || line.trim().startsWith('.then(') || line.trim().startsWith('require(')) {
+      return (
+        <pre key={index} className="code-block">
+          <code>{line}</code>
+        </pre>
+      );
+    }
+    if (line.startsWith('#### ')) {
+      return <h4 key={index} className="modal-h4">{line.replace('#### ', '')}</h4>;
+    }
+    if (line.startsWith('### ')) {
+      return <h3 key={index} className="modal-h3">{line.replace('### ', '')}</h3>;
+    }
+    if (line.startsWith('* ')) {
+      return <li key={index} className="modal-li">{line.replace('* ', '')}</li>;
+    }
+    if (!line.trim()) {
+      return <div key={index} className="modal-spacer" />;
+    }
+    return <p key={index} className="modal-p">{line}</p>;
+  });
+}
+
 export default function Home() {
   const [query, setQuery] = useState('');
   const [activeSection, setActiveSection] = useState('TODOS');
   const [activeTag, setActiveTag] = useState('');
+  const [selectedRef, setSelectedRef] = useState<Reference | null>(null);
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();
@@ -142,7 +177,7 @@ export default function Home() {
 
       <div className="grid">
         {filtered.map((ref) => (
-          <a key={ref.id} href={ref.url} target="_blank" rel="noopener noreferrer" className="card">
+          <div key={ref.id} onClick={() => setSelectedRef(ref)} className="card clickable-card">
             <div className="card-header">
               <h3>{ref.name}</h3>
               <span className={`badge ${ref.section === 'JAMESYSTEM' ? 'brand-jamesystem' : ref.section === 'JAMESTECH' ? 'brand-jamestech' : ''}`}>{ref.section}</span>
@@ -154,12 +189,45 @@ export default function Home() {
               ))}
             </div>
             <span className="category">{ref.category}</span>
-          </a>
+          </div>
         ))}
       </div>
 
       {filtered.length === 0 && (
         <div className="empty">Nenhum resultado encontrado.</div>
+      )}
+
+      {selectedRef && (
+        <div className="modal-overlay" onClick={() => setSelectedRef(null)}>
+          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+            <button className="modal-close" onClick={() => setSelectedRef(null)}>✕</button>
+            <div className="modal-header">
+              <h2>{selectedRef.name}</h2>
+              <div className="modal-meta">
+                <span className="modal-category">{selectedRef.category}</span>
+                <span className="badge modal-badge">{selectedRef.section}</span>
+              </div>
+            </div>
+            <div className="modal-body">
+              <p className="modal-description">{selectedRef.description}</p>
+              <div className="modal-divider" />
+              <div className="modal-manual">
+                {renderMarkdown(getManual(selectedRef))}
+              </div>
+            </div>
+            <div className="modal-footer">
+              <button className="modal-btn-close" onClick={() => setSelectedRef(null)}>Fechar</button>
+              <a
+                href={selectedRef.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="modal-btn-link"
+              >
+                Acessar Repositório
+              </a>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );
