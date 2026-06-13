@@ -1375,6 +1375,17 @@ export const references: Reference[] = [
     keywords: ["threat actor usernames", "threat intelligence", "threat actor", "username", "recon", "seguranca", "free"]
   },
   {
+    id: "the-osint-vault-launcher",
+    name: "The OSINT Vault Launcher",
+    url: "https://theosintvault.io/multi-search-launcher.html",
+    category: "Seguranca / OSINT",
+    section: "SEGURANCA",
+    description: "Lançador multi-busca OSINT browser-native que executa pesquisas de termos (IPs, domínios, emails, usernames) em 80+ plataformas com controle de taxa e modo stealth (🟢 Free)",
+    tags: ["seguranca", "osint", "investigacao", "recon", "web"],
+    keywords: ["the osint vault", "multi search launcher", "osint", "reconnaissance", "investigacao", "stealth mode", "free"],
+    manual: "### The OSINT Vault - Multi-Search Launcher\n\nEste lançador é uma ferramenta browser-native e cliente-side focada em otimização de workflow de investigação OSINT.\n\n#### 1. Recursos Principais\n* **Multi-Search**: Digite um termo de pesquisa (Username, IP, E-mail, Domínio, Telefone) e lance simultaneamente consultas em mais de 80+ bases de dados públicas.\n* **Controle de Taxa (Stealth)**: Evita o bloqueio ou captcha das plataformas controlando o ritmo de abertura e ocultando os cabeçalhos de referência HTTP (Referrer Header).\n* **Local-First / Sem Log**: Por operar inteiramente no lado do cliente (Javascript no browser), as chaves de pesquisa nunca são registradas em servidores de terceiros."
+  },
+  {
     id: "pentest-search-engines",
     name: "Pentest Search Engines",
     url: "https://shodan.io",
