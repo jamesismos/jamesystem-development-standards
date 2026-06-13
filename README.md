@@ -224,6 +224,30 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (🟢 Verde) | | | | | |
 | [awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) (🟢 Verde) | | | | | |
 | [LLMs-local](https://github.com/0xSojalSec/LLMs-local) (🟢 Verde) | | | | | |
+| [Perplexica](https://github.com/ItzCrazyKns/Perplexica) (🟢 Verde) | [yutu](https://github.com/eat-pray-ai/yutu) (🟢 Verde) | [Olares](https://github.com/beclab/Olares) (🟢 Verde) | | | |
+| [Open WebUI](https://github.com/open-webui/open-webui) (🟠 Laranja) | [Obsidian Mind](https://github.com/breferrari/obsidian-mind) (🟢 Verde) | [Pulse](https://github.com/rcourtman/Pulse) (🟢 Verde) | | | |
+| [Jan](https://github.com/janhq/jan) (🟢 Verde) | [developer-icons](https://github.com/xandemon/developer-icons) (🟢 Verde) | [Trafexia](https://github.com/danieldev23/trafexia) (🟢 Verde) | | | |
+| [Continue](https://github.com/continuedev/continue) (🟢 Verde) | [Humanizer](https://github.com/blader/humanizer) (🟢 Verde) | [Prefab](https://github.com/PrefectHQ/prefab) (🟢 Verde) | | | |
+| [Khoj](https://github.com/khoj-ai/khoj) (🟠 Laranja) | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (🟢 Verde) | [Papra](https://github.com/papra-hq/papra) (🟢 Verde) | | | |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (🟢 Verde) | [chatgpt-imagegen](https://github.com/leeguooooo/chatgpt-imagegen) (🟢 Verde) | [PocketPaw](https://github.com/pocketpaw/pocketpaw) (🟢 Verde) | | | |
+| [Whisper](https://github.com/openai/whisper) (🟢 Verde) | [Codex Orange Book](https://github.com/alchaincyf/codex-orange-book) (🟢 Verde) | | | | |
+| [Podcastfy](https://github.com/souzatharsis/podcastfy) (🟢 Verde) | | | | | |
+| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (🟢 Verde) | | | | | |
+| [Onyx](https://github.com/onyx-dot-app/onyx) (🟠 Laranja) | | | | | |
+| [GuppyLM](https://github.com/arman-bd/guppylm) (🟢 Verde) | | | | | |
+| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) (🟢 Verde) | | | | | |
+| [ChubbySkills](https://github.com/chubbyguan/chubbyskills) (🟢 Verde) | | | | | |
+| [OpenAlice](https://github.com/TraderAlice/OpenAlice) (🟢 Verde) | | | | | |
+| [LuxTTS](https://github.com/ysharma3501/LuxTTS) (🟢 Verde) | | | | | |
+| [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢 Verde) | | | | | |
+| [OpenClaw Medical Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) (🟢 Verde) | | | | | |
+| [ML For Beginners](https://github.com/microsoft/ML-For-Beginners) (🟢 Verde) | | | | | |
+
+Segurança: [Web Check](https://web-check.xyz/) (🟢) · [Open Source Web Scanners](https://github.com/psiinon/open-source-web-scanners) (🟢) · [Hacker-Scoper](https://github.com/ItsIgnacioPortal/hacker-scoper) (🟢) · [pentest-ai](https://github.com/0xSteph/pentest-ai) (🟢) · [Caido](https://github.com/caido/caido) (🟠) · [Obscura](https://github.com/h4ckf0r0day/obscura) (🟢) · [OWASP CheatSheet](https://github.com/OWASP/CheatSheetSeries) (🟢) · [Awesome-LLM4Cybersecurity](https://github.com/tmylla/Awesome-LLM4Cybersecurity) (🟢)
+
+Especializados: [Ebook Treasure Chest](https://github.com/jbiaojerry/ebook-treasure-chest) (🟢) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) (🟢)
+
+
 
 ---
 
@@ -243,6 +267,17 @@ Recursos consolidados de arquitetura, escalabilidade e teoria de sistemas em pro
   * [Apache Kafka](https://github.com/apache/kafka): Plataforma distribuída de mensageria orientada a eventos.
   * [Apache Cassandra](https://github.com/apache/cassandra): Banco NoSQL distribuído de alta disponibilidade.
   * [etcd](https://github.com/etcd-io/etcd): Armazenamento chave-valor distribuído e consistente para coordenação.
+
+---
+
+### Roadmaps de Aprendizado em CS (todos 🟢 Verde)
+
+Recursos completos e gratuitos para construção de base técnica sólida:
+
+- **Fundamentos de Ciência da Computação**: [OSSU CS](https://github.com/ossu/computer-science) · [Coding Interview University](https://github.com/jwasham/coding-interview-university) · [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) · [Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)
+- **Desenvolvimento Web e Carreira**: [The Odin Project](https://github.com/TheOdinProject/curriculum) · [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap) *(Frontend / Backend / DevOps / Cloud)*
+- **Dados, ML e MLOps**: [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) · [ML For Beginners (Microsoft)](https://github.com/microsoft/ML-For-Beginners) · [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp)
+- **Segurança**: [OWASP CheatSheet Series](https://github.com/OWASP/CheatSheetSeries) *(referência definitiva de segurança web)*
 
 ---
 

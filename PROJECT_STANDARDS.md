@@ -221,6 +221,46 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 ### 1. Prototipação Arquitetural e Estudos de Caso
 - **Aceleração via Estudos de Caso**: Para acelerar o design de novas interfaces ou validar fluxos de UX complexos, utilize a base técnica e padrões arquiteturais de clones open-source estáveis e validados de grandes plataformas de mercado (ex: Spotify, Airbnb, Netflix). Estude suas soluções de gerenciamento de estado e estruturação de rotas para evitar reinventar padrões já maduros.
 
+## Alternativas Open-Source a Serviços Pagos (Padrão Onyx/Perplexica)
+
+### 1. Avaliação de Custo-Benefício em Ferramentas de IA
+- **Substituição Planejada de SaaS**: Antes de assinar serviços enterprise de IA (ex: Perplexity Pro ~$40/mês, ChatGPT Enterprise ~$60/mês), avalie sistematicamente alternativas self-hosted com licença MIT/Apache (ex: Onyx, Perplexica, AnythingLLM). A diferença de capacidade técnica geralmente não justifica o custo recorrente em projetos internos ou de uso solo.
+- **Separação de Tiers**: Ao usar projetos open-source com edição enterprise paga (ex: Onyx — MIT core vs. pago para SSO/RBAC/Audit), documente explicitamente quais funcionalidades são acessíveis na camada gratuita antes de comprometer o projeto com dependências de features pagas.
+- **Agnosticismo de Modelo como Princípio**: Sistemas de chat/RAG devem ser projetados para aceitar múltiplos backends de LLM (Ollama local, OpenAI, Anthropic, Gemini) através de variáveis de ambiente. Isso evita lock-in de provedor e possibilita migração para inferência local quando o volume de API aumentar.
+
+### 2. Infraestrutura de Instalação e Deploy
+- **Cautela em Scripts de Instalação One-liner (curl|bash)**: Scripts de instalação executados diretamente de domínios remotos (ex: `curl | bash`, `irm | iex`) devem sempre ser inspecionados localmente antes de execução, mesmo de projetos conhecidos. Mantenha a prática de baixar, ler e somente então executar, especialmente em ambientes com dados de clientes ou segredos de produção.
+- **Modo Lite vs. Standard**: Sistemas self-hosted complexos (ex: Onyx Standard com indexação RAG) geralmente requerem substancialmente mais recursos do que modos "lite". Documente requisitos mínimos de hardware (RAM, CPU, GPU) antes de provisionar servidores de produção.
+
+## Segurança Ofensiva e Auditoria Web (Padrão OWASP/Caido/Web-Check)
+
+### 1. Postura de Segurança em Projetos Web
+- **OWASP como Base Mandatória**: Todo projeto web da JAMESYSTEM que exponha formulários, autenticação, upload de arquivos ou APIs deve ser auditado contra o OWASP CheatSheet Series antes de ir para produção. As vulnerabilidades críticas (SQLi, XSS, CSRF, IDOR, SSRF) devem ter contramedidas documentadas no README_DEV do projeto.
+- **Auditoria com Proxy Moderno (Padrão Caido)**: Para testes de segurança em APIs e interfaces web internas, prefira proxies de intercepção modernos (ex: Caido) que oferecem melhor DX do que ferramentas legadas. Registre e reproduza requests suspeitos antes de escalar para analistas de segurança.
+- **Escopo de Bug Bounty e Recon (Padrão Hacker-Scoper/Web-Check)**: Ao realizar testes de penetração ou recon em sistemas próprios, utilize ferramentas de filtragem de escopo (ex: hacker-scoper) para garantir que apenas alvos autorizados sejam testados e ferramentas de análise de exposição (ex: web-check) para identificar superfícies de ataque antes dos atacantes.
+
+### 2. IA Aplicada a Segurança Ofensiva
+- **Uso Ético e Controlado de AI-Pentest**: Agentes de IA voltados para segurança ofensiva (ex: pentest-ai) devem ser executados exclusivamente em ambientes isolados (labs, VMs sem acesso à internet pública) com escopo explicitamente definido e documentado. Nunca execute ferramentas de pentest automatizadas em alvos de produção sem autorização formal por escrito.
+
+## Humanização de Dados e UX de Formatação (Padrão Humanizer)
+
+### 1. Formatação Legível de Dados Técnicos
+- **Humanização Obrigatória em Interfaces**: Dados técnicos exibidos para usuários finais (tamanhos de arquivo, durações, datas relativas, contagens) devem sempre ser formatados em linguagem natural legível (ex: "há 3 minutos", "1.2 GB", "há 2 dias") utilizando bibliotecas de humanização em vez de exibir valores brutos em bytes, timestamps Unix ou ISO.
+- **Consistência de Locale**: A formatação humanizada deve respeitar o locale do usuário (pt-BR, en-US) de forma centralizada via configuração de aplicação, nunca de forma ad-hoc por componente.
+
+## PKM e Mapeamento de Conhecimento Visual (Padrão Obsidian Mind)
+
+### 1. Organização de Conhecimento Organizacional
+- **Mapas Mentais como Ferramenta de Síntese**: Para documentação de arquitetura complexa, fluxos de decisão ou mapeamento de domínios de produto, complemente arquivos de texto com mapas mentais visuais. Prefira formatos portáveis (Mermaid inline em Markdown) para garantir rastreabilidade em Git.
+- **PKM sobre Notas Isoladas**: O repositório de padrões e memória organizacional deve ser navegável como grafo de conhecimento, não como diretório de arquivos planos. Cada documento deve referenciar outros documentos relacionados com links relativos.
+
+## Roadmaps de Carreira e Bases Técnicas (Padrão OSSU/Developer-Roadmap)
+
+### 1. Trilhas de Desenvolvimento Técnico
+- **Roadmaps Públicos como Referência de Contratação**: Para definir critérios de avaliação técnica de candidatos ou planos de desenvolvimento de times, utilize os roadmaps públicos validados pela comunidade (ex: developer-roadmap.io) como base de referência, adaptando às especificidades do stack da JAMESYSTEM.
+- **Currículo Contínuo**: Todo desenvolvedor da equipe deve manter um plano de aprendizado ativo documentado, incluindo progresso em fundamentos de CS (algoritmos, estruturas de dados, sistemas distribuídos) mesmo após a formação inicial. Recursos gratuitos curados (OSSU, Coding Interview University) eliminam a justificativa de custo para lacunas técnicas.
+
+
 
 
 

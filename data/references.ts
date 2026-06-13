@@ -1045,8 +1045,508 @@ export const references: Reference[] = [
     description: "Interface web para buscar APIs gratuitas com tags, docs e exemplos",
     tags: ["catalogo", "api", "web", "busca", "gratuito"],
     keywords: ["free apis", "catalogo", "busca", "api gratuita", "descoberta", "web", "interface", "prototipacao"]
+  },
+  // LOTE 2026 - JUNHO
+  // IA & Self-hosted Search
+  {
+    id: "perplexica",
+    name: "Perplexica",
+    url: "https://github.com/ItzCrazyKns/Perplexica",
+    category: "IA / Busca",
+    section: "IA",
+    description: "Alternativa open-source ao Perplexity — busca web com IA, RAG e LLM local (🟢 Verde)",
+    tags: ["busca", "rag", "perplexity", "ia", "self-hosted"],
+    keywords: ["perplexica", "perplexity", "busca ia", "rag", "search ai", "self-hosted", "alternativa", "verde"]
+  },
+  {
+    id: "open-webui",
+    name: "Open WebUI",
+    url: "https://github.com/open-webui/open-webui",
+    category: "IA / Interface",
+    section: "IA",
+    description: "Interface de chat self-hosted para Ollama, OpenAI e modelos locais (🟠 Laranja: free self-hosted, cloud pago)",
+    tags: ["chat", "ui", "ollama", "self-hosted", "ia"],
+    keywords: ["open webui", "chat ui", "ollama", "interface", "self-hosted", "local", "modelo", "laranja"]
+  },
+  {
+    id: "jan",
+    name: "Jan",
+    url: "https://github.com/janhq/jan",
+    category: "IA / Desktop",
+    section: "IA",
+    description: "ChatGPT offline e local — app desktop open-source para rodar LLMs sem internet (🟢 Verde)",
+    tags: ["ia", "local", "offline", "desktop", "llm"],
+    keywords: ["jan", "chatgpt offline", "local llm", "desktop", "sem internet", "privacidade", "verde"]
+  },
+  {
+    id: "continue-dev",
+    name: "Continue",
+    url: "https://github.com/continuedev/continue",
+    category: "IA / Codificacao",
+    section: "IA",
+    description: "Alternativa open-source ao GitHub Copilot — autocomplete e chat integrado em VS Code e JetBrains (🟢 Verde)",
+    tags: ["copilot", "autocomplete", "ia", "vscode", "coding"],
+    keywords: ["continue", "copilot", "autocomplete", "vscode", "jetbrains", "ia", "coding", "assistente", "verde"]
+  },
+  {
+    id: "khoj",
+    name: "Khoj",
+    url: "https://github.com/khoj-ai/khoj",
+    category: "IA / Conhecimento",
+    section: "IA",
+    description: "Segundo cérebro com IA — busca em arquivos, notas e web. Self-hosted ou cloud (🟠 Laranja)",
+    tags: ["pkm", "busca", "ia", "segundo-cerebro", "rag"],
+    keywords: ["khoj", "segundo cerebro", "pkm", "busca", "notas", "rag", "ia", "knowledge", "laranja"]
+  },
+  {
+    id: "anythingllm",
+    name: "AnythingLLM",
+    url: "https://github.com/Mintplex-Labs/anything-llm",
+    category: "IA / RAG",
+    section: "IA",
+    description: "Workspace RAG privado — chat com documentos usando qualquer LLM local ou cloud (🟢 Verde)",
+    tags: ["rag", "documentos", "ia", "privado", "workspace"],
+    keywords: ["anything llm", "rag", "documentos", "chat", "privado", "local", "workspace", "llm", "verde"]
+  },
+  {
+    id: "whisper",
+    name: "Whisper",
+    url: "https://github.com/openai/whisper",
+    category: "IA / Audio",
+    section: "IA",
+    description: "STT (Speech-to-Text) multilíngue open-source da OpenAI — alternativa ao Otter AI (🟢 Verde)",
+    tags: ["stt", "audio", "transcricao", "ia", "openai"],
+    keywords: ["whisper", "speech to text", "stt", "transcricao", "audio", "openai", "multilingual", "verde"]
+  },
+  {
+    id: "podcastfy",
+    name: "Podcastfy",
+    url: "https://github.com/souzatharsis/podcastfy",
+    category: "IA / Audio",
+    section: "IA",
+    description: "Converte artigos e documentos em podcasts com IA — alternativa ao NotebookLM Audio (🟢 Verde)",
+    tags: ["podcast", "audio", "ia", "conteudo", "tts"],
+    keywords: ["podcastfy", "podcast", "audio", "notebooklm", "ia", "tts", "conteudo", "documentos", "verde"]
+  },
+  {
+    id: "comfyui",
+    name: "ComfyUI",
+    url: "https://github.com/comfyanonymous/ComfyUI",
+    category: "IA / Imagens",
+    section: "IA",
+    description: "Interface de nodes para geração de imagens com Stable Diffusion — alternativa ao Midjourney (🟢 Verde)",
+    tags: ["imagens", "stable-diffusion", "ia", "nodes", "geracao"],
+    keywords: ["comfyui", "stable diffusion", "imagens", "midjourney", "alternativa", "geracao", "ia", "nodes", "verde"]
+  },
+  {
+    id: "onyx-app",
+    name: "Onyx",
+    url: "https://github.com/onyx-dot-app/onyx",
+    category: "IA / Busca Empresarial",
+    section: "IA",
+    description: "Alternativa open-source ao Perplexity/ChatGPT Enterprise — RAG, busca web e conectores (🟠 Laranja: MIT core, SSO/RBAC pago)",
+    tags: ["rag", "busca", "enterprise", "ia", "self-hosted"],
+    keywords: ["onyx", "perplexity", "chatgpt enterprise", "rag", "busca", "conectores", "self-hosted", "laranja"]
+  },
+  {
+    id: "guppylm",
+    name: "GuppyLM",
+    url: "https://github.com/arman-bd/guppylm",
+    category: "IA / Local",
+    section: "IA",
+    description: "Wrapper minimalista para rodar LLMs localmente com interface web leve (🟢 Verde)",
+    tags: ["llm", "local", "wrapper", "ia", "leve"],
+    keywords: ["guppylm", "llm", "local", "wrapper", "interface", "leve", "verde"]
+  },
+  {
+    id: "codebase-memory-mcp",
+    name: "Codebase Memory MCP",
+    url: "https://github.com/DeusData/codebase-memory-mcp",
+    category: "IA / MCP",
+    section: "IA",
+    description: "MCP server para memória persistente de codebases — contexto de código entre sessões de agentes (🟢 Verde)",
+    tags: ["mcp", "memoria", "codebase", "agentes", "contexto"],
+    keywords: ["codebase memory", "mcp", "memoria", "codebase", "agentes", "contexto", "code", "verde"]
+  },
+  {
+    id: "chubbyskills",
+    name: "ChubbySkills",
+    url: "https://github.com/chubbyguan/chubbyskills",
+    category: "IA / Skills",
+    section: "IA",
+    description: "Coleção de skills reutilizáveis para agentes de IA (🟢 Verde)",
+    tags: ["skills", "agentes", "ia", "reutilizavel"],
+    keywords: ["chubbyskills", "skills", "agentes", "ia", "reutilizavel", "verde"]
+  },
+  {
+    id: "openalice",
+    name: "OpenAlice",
+    url: "https://github.com/TraderAlice/OpenAlice",
+    category: "IA / Trading",
+    section: "IA",
+    description: "Framework open-source de trading algorítmico com agentes de IA (🟢 Verde)",
+    tags: ["trading", "ia", "agentes", "algoritmo", "financas"],
+    keywords: ["openalice", "trading", "agentes", "algoritmo", "financas", "bolsa", "verde"]
+  },
+  {
+    id: "lux-tts",
+    name: "LuxTTS",
+    url: "https://github.com/ysharma3501/LuxTTS",
+    category: "IA / Audio",
+    section: "IA",
+    description: "TTS open-source com clonagem de voz em 3s de audio, 48khz, roda em CPU e GPU (🟢 Verde)",
+    tags: ["tts", "voz", "clonagem", "audio", "local"],
+    keywords: ["luxtts", "tts", "voz", "clonagem", "audio", "48khz", "local", "verde"]
+  },
+  {
+    id: "awesome-llm4cybersecurity",
+    name: "Awesome-LLM4Cybersecurity",
+    url: "https://github.com/tmylla/Awesome-LLM4Cybersecurity",
+    category: "IA / Seguranca",
+    section: "IA",
+    description: "Lista curada de pesquisas e ferramentas de LLMs aplicados a cibersegurança (🟢 Verde)",
+    tags: ["ia", "seguranca", "llm", "ciberseguranca", "curado"],
+    keywords: ["llm4cybersecurity", "ia", "ciberseguranca", "seguranca", "llm", "curado", "verde"]
+  },
+  {
+    id: "chatgpt-imagegen",
+    name: "chatgpt-imagegen",
+    url: "https://github.com/leeguooooo/chatgpt-imagegen",
+    category: "IA / Imagens",
+    section: "IA",
+    description: "Tool para geração de imagens via ChatGPT com integração simplificada (🟢 Verde)",
+    tags: ["imagens", "chatgpt", "ia", "geracao"],
+    keywords: ["chatgpt imagegen", "imagens", "chatgpt", "ia", "geracao", "verde"]
+  },
+  {
+    id: "codex-orange-book",
+    name: "Codex Orange Book",
+    url: "https://github.com/alchaincyf/codex-orange-book",
+    category: "IA / Educacao",
+    section: "IA",
+    description: "Guia e curadoria de recursos para desenvolvimento com Codex e LLMs (🟢 Verde)",
+    tags: ["guia", "codex", "llm", "educacao", "curado"],
+    keywords: ["codex orange book", "codex", "llm", "guia", "educacao", "curado", "verde"]
+  },
+  // SEGURANCA
+  {
+    id: "web-check",
+    name: "Web Check",
+    url: "https://web-check.xyz/",
+    category: "Seguranca / OSINT",
+    section: "SEGURANCA",
+    description: "Plataforma OSINT web — analise completa de qualquer dominio (DNS, headers, TLS, tecnologias, exposicao) (🟢 Verde)",
+    tags: ["osint", "seguranca", "dominio", "recon", "web"],
+    keywords: ["web check", "osint", "dominio", "dns", "tls", "headers", "recon", "seguranca", "verde"]
+  },
+  {
+    id: "open-source-web-scanners",
+    name: "Open Source Web Scanners",
+    url: "https://github.com/psiinon/open-source-web-scanners",
+    category: "Seguranca / Catalogo",
+    section: "SEGURANCA",
+    description: "Lista curada de scanners de segurança web open-source (🟢 Verde)",
+    tags: ["seguranca", "scanner", "web", "catalogo", "pentest"],
+    keywords: ["web scanners", "scanner", "seguranca", "web", "pentest", "catalogo", "open source", "verde"]
+  },
+  {
+    id: "hacker-scoper",
+    name: "Hacker-Scoper",
+    url: "https://github.com/ItsIgnacioPortal/hacker-scoper",
+    category: "Seguranca / Pentest",
+    section: "SEGURANCA",
+    description: "CLI para filtrar IPs e domínios dentro do escopo de bug bounty programs (🟢 Verde)",
+    tags: ["bug-bounty", "pentest", "escopo", "cli", "seguranca"],
+    keywords: ["hacker scoper", "bug bounty", "pentest", "escopo", "scope", "cli", "seguranca", "verde"]
+  },
+  {
+    id: "pentest-ai",
+    name: "pentest-ai",
+    url: "https://github.com/0xSteph/pentest-ai",
+    category: "Seguranca / IA",
+    section: "SEGURANCA",
+    description: "Agente de IA para auxilio em pentests — automatiza reconhecimento e exploração (🟢 Verde)",
+    tags: ["pentest", "ia", "agente", "seguranca", "automacao"],
+    keywords: ["pentest ai", "pentest", "ia", "agente", "seguranca", "automacao", "verde"]
+  },
+  {
+    id: "caido",
+    name: "Caido",
+    url: "https://github.com/caido/caido",
+    category: "Seguranca / Web",
+    section: "SEGURANCA",
+    description: "Proxy de auditoria web moderno (alternativa ao Burp Suite) — intercept, replay, fuzzing (🟠 Laranja: community gratis, pro pago)",
+    tags: ["proxy", "burp", "pentest", "web", "seguranca"],
+    keywords: ["caido", "burp suite", "proxy", "intercept", "pentest", "web", "seguranca", "laranja"]
+  },
+  {
+    id: "obscura-sec",
+    name: "Obscura",
+    url: "https://github.com/h4ckf0r0day/obscura",
+    category: "Seguranca / Privacidade",
+    section: "SEGURANCA",
+    description: "Ferramenta de obfuscação e privacidade digital (🟢 Verde)",
+    tags: ["seguranca", "privacidade", "obfuscacao", "anonimato"],
+    keywords: ["obscura", "obfuscacao", "privacidade", "seguranca", "anonimato", "verde"]
+  },
+  // INFRA & FERRAMENTAS
+  {
+    id: "olares",
+    name: "Olares",
+    url: "https://github.com/beclab/Olares",
+    category: "Infraestrutura / Personal Cloud",
+    section: "INFRAESTRUTURA",
+    description: "Sistema operacional de nuvem pessoal self-hosted — apps, IA, armazenamento num único OS (🟢 Verde)",
+    tags: ["personal-cloud", "self-hosted", "os", "infraestrutura", "ia"],
+    keywords: ["olares", "personal cloud", "self-hosted", "os", "infraestrutura", "ia", "armazenamento", "verde"]
+  },
+  {
+    id: "pulse-proxmox",
+    name: "Pulse",
+    url: "https://github.com/rcourtman/Pulse",
+    category: "Infraestrutura / Monitoramento",
+    section: "INFRAESTRUTURA",
+    description: "Dashboard de monitoramento em tempo real para clusters Proxmox VE (🟢 Verde)",
+    tags: ["proxmox", "monitoramento", "dashboard", "infraestrutura", "homelab"],
+    keywords: ["pulse", "proxmox", "monitoramento", "dashboard", "cluster", "homelab", "infraestrutura", "verde"]
+  },
+  {
+    id: "trafexia",
+    name: "Trafexia",
+    url: "https://github.com/danieldev23/trafexia",
+    category: "Infraestrutura / Analytics",
+    section: "INFRAESTRUTURA",
+    description: "Analytics de tráfego web leve e self-hosted (🟢 Verde)",
+    tags: ["analytics", "trafego", "web", "self-hosted", "privacidade"],
+    keywords: ["trafexia", "analytics", "trafego", "web", "self-hosted", "privacidade", "verde"]
+  },
+  {
+    id: "prefab",
+    name: "Prefab",
+    url: "https://github.com/PrefectHQ/prefab",
+    category: "Infraestrutura / Workflows",
+    section: "INFRAESTRUTURA",
+    description: "Orquestrador de workflows e pipelines de dados da equipe Prefect (🟢 Verde)",
+    tags: ["workflow", "pipeline", "orquestrador", "dados", "automacao"],
+    keywords: ["prefab", "prefect", "workflow", "pipeline", "orquestrador", "dados", "automacao", "verde"]
+  },
+  // UX & DESIGN
+  {
+    id: "developer-icons",
+    name: "Developer Icons",
+    url: "https://github.com/xandemon/developer-icons",
+    category: "UX / Assets",
+    section: "UX",
+    description: "Coleção de ícones SVG para tecnologias e ferramentas de desenvolvimento (🟢 Verde)",
+    tags: ["icones", "svg", "design", "assets", "tecnologia"],
+    keywords: ["developer icons", "icones", "svg", "design", "assets", "tecnologia", "verde"]
+  },
+  {
+    id: "awesome-design-md",
+    name: "Awesome Design MD",
+    url: "https://github.com/VoltAgent/awesome-design-md",
+    category: "UX / Catalogo",
+    section: "UX",
+    description: "Coleção curada de recursos, ferramentas e referências de design para desenvolvedores (🟢 Verde)",
+    tags: ["design", "catalogo", "ux", "recursos", "curado"],
+    keywords: ["awesome design", "design", "catalogo", "ux", "recursos", "curado", "verde"]
+  },
+  {
+    id: "humanizer",
+    name: "Humanizer",
+    url: "https://github.com/blader/humanizer",
+    category: "UX / Texto",
+    section: "UX",
+    description: "Biblioteca para humanizar dados — datas, tamanhos, durações em texto legível (🟢 Verde)",
+    tags: ["humanizar", "texto", "datas", "ux", "biblioteca"],
+    keywords: ["humanizer", "humanizar", "texto", "datas", "tamanho", "duracao", "legivel", "biblioteca", "verde"]
+  },
+  // MIDIA & CRIATIVO
+  {
+    id: "obsidian-mind",
+    name: "Obsidian Mind",
+    url: "https://github.com/breferrari/obsidian-mind",
+    category: "Conhecimento / PKM",
+    section: "MEMORIA",
+    description: "Plugin para Obsidian que adiciona mapeamento mental visual de notas (🟢 Verde)",
+    tags: ["obsidian", "pkm", "mapa-mental", "notas", "plugin"],
+    keywords: ["obsidian mind", "obsidian", "pkm", "mapa mental", "notas", "plugin", "verde"]
+  },
+  {
+    id: "yutu",
+    name: "Yutu",
+    url: "https://github.com/eat-pray-ai/yutu",
+    category: "Midia / CLI",
+    section: "MIDIA",
+    description: "CLI completo para gerenciar e operar o YouTube via linha de comando (🟢 Verde)",
+    tags: ["youtube", "cli", "automacao", "midia", "videos"],
+    keywords: ["yutu", "youtube", "cli", "automacao", "videos", "gerenciar", "verde"]
+  },
+  {
+    id: "pocketpaw",
+    name: "PocketPaw",
+    url: "https://github.com/pocketpaw/pocketpaw",
+    category: "Especializado / Pets",
+    section: "ESPECIALIZADOS",
+    description: "App open-source de rastreamento e saúde para pets (🟢 Verde)",
+    tags: ["pets", "saude", "rastreamento", "app"],
+    keywords: ["pocketpaw", "pets", "animais", "saude", "rastreamento", "app", "verde"]
+  },
+  {
+    id: "papra",
+    name: "Papra",
+    url: "https://github.com/papra-hq/papra",
+    category: "Especializado / Documentos",
+    section: "ESPECIALIZADOS",
+    description: "Gerenciador de documentos self-hosted com OCR e organização inteligente (🟢 Verde)",
+    tags: ["documentos", "ocr", "self-hosted", "organizacao", "arquivo"],
+    keywords: ["papra", "documentos", "ocr", "self-hosted", "organizacao", "arquivo", "verde"]
+  },
+  {
+    id: "ebook-treasure-chest",
+    name: "Ebook Treasure Chest",
+    url: "https://github.com/jbiaojerry/ebook-treasure-chest",
+    category: "Catalogo / Livros",
+    section: "ESPECIALIZADOS",
+    description: "Coleção curada de e-books e livros técnicos gratuitos (🟢 Verde)",
+    tags: ["ebooks", "livros", "catalogo", "educacao", "gratuito"],
+    keywords: ["ebook treasure chest", "ebooks", "livros", "catalogo", "educacao", "gratuito", "verde"]
+  },
+  {
+    id: "openclaw-medical",
+    name: "OpenClaw Medical Skills",
+    url: "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills",
+    category: "IA / Saude",
+    section: "IA",
+    description: "Skills medicas especializadas para agentes de IA — diagnostico, triagem e protocolos clinicos (🟢 Verde)",
+    tags: ["medico", "ia", "skills", "saude", "clinica"],
+    keywords: ["openclaw medical", "medico", "ia", "skills", "saude", "clinica", "diagnostico", "verde"]
+  },
+  // FERRAMENTAS WEB (OSINT & DEV)
+  {
+    id: "web-tools-osint",
+    name: "17 Web Tools OSINT",
+    url: "https://reveddit.com",
+    category: "Seguranca / Web Tools",
+    section: "SEGURANCA",
+    description: "Colecao de ferramentas web gratuitas essenciais: reveddit, 12ft.io, archive.is, shodan.io, grep.app, urlscan.io, builtwith.com e mais (🟢 Verde)",
+    tags: ["osint", "web-tools", "seguranca", "investigacao", "recon"],
+    keywords: ["reveddit", "12ft", "archive.is", "shodan", "builtwith", "grep.app", "urlscan", "viewdns", "spyonweb", "blacklight", "publicwww", "web tools", "osint", "verde"]
+  },
+  // APRENDIZADO - CS FUNDAMENTALS
+  {
+    id: "ossu-cs",
+    name: "OSSU Computer Science",
+    url: "https://github.com/ossu/computer-science",
+    category: "Educacao / CS",
+    section: "CORE",
+    description: "Curriculo completo de Ciência da Computação online e gratuito — equivalente a um bacharelado (🟢 Verde)",
+    tags: ["cs", "educacao", "curriculo", "fundamentos", "gratuito"],
+    keywords: ["ossu", "computer science", "ciencia da computacao", "curriculo", "fundamentos", "educacao", "gratuito", "verde"]
+  },
+  {
+    id: "coding-interview-university",
+    name: "Coding Interview University",
+    url: "https://github.com/jwasham/coding-interview-university",
+    category: "Educacao / Algoritmos",
+    section: "CORE",
+    description: "Plano de estudos completo para entrevistas de engenharia em grandes empresas de tech (🟢 Verde)",
+    tags: ["algoritmos", "estruturas-dados", "entrevista", "cs", "educacao"],
+    keywords: ["coding interview university", "algoritmos", "estruturas de dados", "entrevista", "cs", "educacao", "verde"]
+  },
+  {
+    id: "system-design-primer",
+    name: "System Design Primer",
+    url: "https://github.com/donnemartin/system-design-primer",
+    category: "Educacao / Arquitetura",
+    section: "CORE",
+    description: "Guia de referência para design de sistemas, escalabilidade e arquitetura de software (🟢 Verde)",
+    tags: ["arquitetura", "system-design", "escalabilidade", "fundamentos"],
+    keywords: ["system design primer", "arquitetura", "escalabilidade", "system design", "trade-offs", "fundamentos", "verde"]
+  },
+  {
+    id: "odin-project",
+    name: "The Odin Project",
+    url: "https://github.com/TheOdinProject/curriculum",
+    category: "Educacao / Web",
+    section: "CORE",
+    description: "Currículo completo e gratuito de desenvolvimento web full-stack (HTML, CSS, JS, Node, Ruby) (🟢 Verde)",
+    tags: ["web", "fullstack", "educacao", "curriculo", "gratuito"],
+    keywords: ["odin project", "web development", "fullstack", "html", "css", "javascript", "node", "educacao", "verde"]
+  },
+  {
+    id: "developer-roadmap",
+    name: "Developer Roadmap",
+    url: "https://github.com/kamranahmedse/developer-roadmap",
+    category: "Educacao / Carreira",
+    section: "CORE",
+    description: "Roadmaps interativos para frontend, backend, DevOps, cloud e outras carreiras em tech (🟢 Verde)",
+    tags: ["roadmap", "carreira", "frontend", "backend", "devops", "cloud"],
+    keywords: ["developer roadmap", "roadmap", "carreira", "frontend", "backend", "devops", "cloud", "guia", "verde"]
+  },
+  {
+    id: "data-engineering-zoomcamp",
+    name: "Data Engineering Zoomcamp",
+    url: "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+    category: "Educacao / Dados",
+    section: "DADOS",
+    description: "Curso gratuito e prático de engenharia de dados com pipelines, dbt, Spark e cloud (🟢 Verde)",
+    tags: ["dados", "engenharia", "pipeline", "educacao", "gratuito"],
+    keywords: ["data engineering zoomcamp", "engenharia de dados", "pipeline", "dbt", "spark", "cloud", "educacao", "verde"]
+  },
+  {
+    id: "ml-for-beginners",
+    name: "ML For Beginners",
+    url: "https://github.com/microsoft/ML-For-Beginners",
+    category: "Educacao / IA",
+    section: "IA",
+    description: "Curso gratuito de Machine Learning da Microsoft — 12 semanas, 26 lições, projetos práticos (🟢 Verde)",
+    tags: ["ml", "machine-learning", "educacao", "microsoft", "iniciante"],
+    keywords: ["ml for beginners", "machine learning", "microsoft", "educacao", "iniciante", "curso", "verde"]
+  },
+  {
+    id: "mlops-zoomcamp",
+    name: "MLOps Zoomcamp",
+    url: "https://github.com/DataTalksClub/mlops-zoomcamp",
+    category: "Educacao / MLOps",
+    section: "DADOS",
+    description: "Curso gratuito de MLOps — deploy, monitoramento e ciclo de vida de modelos de ML em producao (🟢 Verde)",
+    tags: ["mlops", "ml", "deploy", "educacao", "producao"],
+    keywords: ["mlops zoomcamp", "mlops", "machine learning", "deploy", "monitoramento", "producao", "educacao", "verde"]
+  },
+  {
+    id: "owasp-cheatsheet",
+    name: "OWASP CheatSheet Series",
+    url: "https://github.com/OWASP/CheatSheetSeries",
+    category: "Seguranca / Referencia",
+    section: "SEGURANCA",
+    description: "Referência definitiva de segurança web da OWASP — checklists de vulnerabilidades, defesas e boas práticas (🟢 Verde)",
+    tags: ["owasp", "seguranca", "web", "vulnerabilidade", "referencia"],
+    keywords: ["owasp", "cheatsheet", "seguranca", "web", "vulnerabilidade", "sql injection", "xss", "csrf", "referencia", "verde"]
+  },
+  {
+    id: "book-of-secret-knowledge",
+    name: "Book of Secret Knowledge",
+    url: "https://github.com/trimstray/the-book-of-secret-knowledge",
+    category: "Educacao / Linux",
+    section: "CORE",
+    description: "Compendio de conhecimentos sobre Linux, redes, ferramentas CLI e sysadmin (🟢 Verde)",
+    tags: ["linux", "cli", "redes", "sysadmin", "referencia"],
+    keywords: ["book of secret knowledge", "linux", "cli", "redes", "sysadmin", "ferramentas", "referencia", "verde"]
+  },
+  {
+    id: "free-programming-books",
+    name: "Free Programming Books",
+    url: "https://github.com/EbookFoundation/free-programming-books",
+    category: "Educacao / Livros",
+    section: "CORE",
+    description: "Lista curada de livros gratuitos de programação em mais de 40 idiomas — a maior do GitHub (🟢 Verde)",
+    tags: ["livros", "programacao", "gratuito", "educacao", "catalogo"],
+    keywords: ["free programming books", "livros", "programacao", "gratuito", "educacao", "catalogo", "verde"]
   }
 ];
+
+
 
 export const sections = [
   "CORE", "ERP", "MEMORIA", "UX", "IA", "INFRAESTRUTURA", "DADOS", "SEGURANCA", "SEO", "MIDIA", "OPEN-SOURCE", "ESPECIALIZADOS", "JAMESYSTEM", "JAMESTECH"
