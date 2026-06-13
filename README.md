@@ -13,9 +13,7 @@ JAMESYSTEM representa produtos, aplicativos e softwares.
 Exemplos:
 
 - ERP Controll by JAMESYSTEM
-- Ponto Facil by JAMESYSTEM
-- SkillsV by JAMESYSTEM
-- Onze Vidas by JAMESYSTEM
+- Ponto Facill by JAMESYSTEM
 
 ## Filosofia
 
@@ -188,11 +186,11 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 
 ### PORTFOLIO JAMESYSTEM
 
-[JAMESYSTEM](https://jamesystem.vercel.app) · [ERP Controll](https://github.com/jamesismos/ERPCONTROLL) · [Ponto Facil](https://jamesystem.vercel.app) · [SkillsV](https://jamesystem.vercel.app) · [Onze Vidas](https://jamesystem.vercel.app) · [VaiComigo](https://github.com/jamesismos/VaiComigo-) · [Vigia de Posto](https://github.com/jamesismos/vigiadeposto)
+[JAMESYSTEM](https://jamesystem.vercel.app) · [ERP Controll](https://github.com/jamesismos/ERPCONTROLL) · [Ponto Facill](https://jamesystem.vercel.app)
 
 ### PORTFOLIO JAMESTECH
 
-[JAMESTECH](https://jamestechbr.vercel.app) · [Calcular Rescisao](https://jamestechbr.vercel.app) · [Calcular INSS](https://jamestechbr.vercel.app) · [Juros Abusivos](https://jamestechbr.vercel.app) · [Calculadora IMC](https://github.com/jamesismos/calculadora-top-imc) · [Agencia Wase](https://github.com/jamesismos/agenciawase)
+[JAMESTECH](https://jamestechbr.vercel.app) · [Calcular Rescisao](https://jamestechbr.vercel.app) · [Calcular INSS](https://jamestechbr.vercel.app) · [Juros Abusivos](https://jamestechbr.vercel.app) · [Calculadora IMC](https://github.com/jamesismos/calculadora-top-imc) · [Agencia Wase](https://github.com/jamesismos/agenciawase) · [SkillsV](https://jamesystem.vercel.app) · [Onze Vidas](https://jamesystem.vercel.app) · [VaiComigo](https://github.com/jamesismos/VaiComigo-) · [Vigia de Posto](https://github.com/jamesismos/vigiadeposto) · [IfIDie](https://github.com/jamesismos/IfIdie..)
 
 ### REFERENCIAS NAO-GITHUB
 

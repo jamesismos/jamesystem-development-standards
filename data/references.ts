@@ -606,20 +606,20 @@ export const references: Reference[] = [
   },
   {
     id: "ponto-facil",
-    name: "Ponto Facil",
+    name: "Ponto Facill",
     url: "https://jamesystem.vercel.app/",
     category: "RH",
     section: "JAMESYSTEM",
     description: "Sistema de ponto eletronico e gestao de jornada",
     tags: ["ponto", "rh", "jornada", "horas", "trabalhista"],
-    keywords: ["ponto facil", "ponto eletronico", "batida de ponto", "jornada", "horas extras", "folha de ponto", "marcacao"]
+    keywords: ["ponto facill", "ponto eletronico", "batida de ponto", "jornada", "horas extras", "folha de ponto", "marcacao"]
   },
   {
     id: "skillsv",
     name: "SkillsV",
     url: "https://jamesystem.vercel.app/",
     category: "Educacao",
-    section: "JAMESYSTEM",
+    section: "JAMESTECH",
     description: "Plataforma de skills e desenvolvimento profissional",
     tags: ["skills", "educacao", "cursos", "carreira", "aprendizado"],
     keywords: ["skillsv", "skills v", "habilidades", "competencias", "desenvolvimento", "capacitacao", "treinamento"]
@@ -629,7 +629,7 @@ export const references: Reference[] = [
     name: "Onze Vidas",
     url: "https://jamesystem.vercel.app/",
     category: "Social",
-    section: "JAMESYSTEM",
+    section: "JAMESTECH",
     description: "Projeto social e comunitario Onze Vidas",
     tags: ["social", "comunidade", "impacto", "solidariedade"],
     keywords: ["onze vidas", "social", "comunitario", "projeto social", "solidariedade", "ajuda"]
@@ -639,7 +639,7 @@ export const references: Reference[] = [
     name: "VaiComigo",
     url: "https://github.com/jamesismos/VaiComigo-",
     category: "Mobilidade",
-    section: "JAMESYSTEM",
+    section: "JAMESTECH",
     description: "APP de mobilidade urbana - compartilhamento de transporte",
     tags: ["mobilidade", "transporte", "urbano", "app"],
     keywords: ["vaicomigo", "vai comigo", "mobilidade", "transporte", "urbano", "carona", "compartilhamento"]
@@ -649,7 +649,7 @@ export const references: Reference[] = [
     name: "Vigia de Posto",
     url: "https://github.com/jamesismos/vigiadeposto",
     category: "Utilidade",
-    section: "JAMESYSTEM",
+    section: "JAMESTECH",
     description: "Monitoramento de precos de combustivel em postos",
     tags: ["combustivel", "posto", "monitoramento", "preco", "app"],
     keywords: ["vigia de posto", "combustivel", "gasolina", "etanol", "diesel", "preco", "posto de gasolina"]
@@ -659,7 +659,7 @@ export const references: Reference[] = [
     name: "IfIDie",
     url: "https://github.com/jamesismos/IfIdie..",
     category: "Utilidade",
-    section: "JAMESYSTEM",
+    section: "JAMESTECH",
     description: "Plataforma de legado digital e ultimas vontades",
     tags: ["legado", "digital", "testamento", "vontade"],
     keywords: ["if i die", "se eu morrer", "legado", "digital", "testamento", "ultimas vontades", "heranca"]

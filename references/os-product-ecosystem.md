@@ -24,7 +24,7 @@ Os produtos sao categorizados por maturidade e publico em 4 secoes:
 
 | Secao | Conteudo | Exemplo |
 |---|---|---|
-| Produtos Empresariais | Sistemas de gestao | ERP CONTROLL, PONTO FACIL, VIGIA DE POSTO |
+| Produtos Empresariais | Sistemas de gestao | ERP CONTROLL, PONTO FACILL |
 | Aplicativos | Apps pontuais | VAI COMIGO |
 | Laboratorio | Inovacao e P&D | ONZEVIDAS FC, SKILLS V1 |
 | Em Planejamento | Proximos lancamentos | CONTROLL MARKET, CONTROLL OFICINA |
@@ -83,7 +83,7 @@ Gradiente oficial: `linear-gradient(135deg, #0B3D91 0%, #0A84FF 50%, #00C2FF 100
 | Produto | Cor |
 |---|---|
 | ERP CONTROLL | Azul #0B3D91 |
-| PONTO FACIL | Verde #059669 |
+| PONTO FACILL | Verde #059669 |
 | VIGIA DE POSTO | Laranja #D97706 |
 | VAI COMIGO | Roxo #7C3AED |
 | CONTROLL MARKET | Vermelho #DC2626 |
