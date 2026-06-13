@@ -1271,6 +1271,17 @@ export const references: Reference[] = [
     tags: ["ia", "agente", "internet", "scraping", "connect"],
     keywords: ["agent reach", "agent reachability", "web access", "scrapless", "api free", "free"]
   },
+  {
+    id: "hive",
+    name: "Hive",
+    url: "https://github.com/tt-a1i/hive",
+    category: "IA / Multi-Agent",
+    section: "IA",
+    description: "Orquestrador multi-agente local-first para colaboração simultânea de múltiplos agentes CLI (Claude Code, Cursor, Codex) via PTY (🟢 Free)",
+    tags: ["ia", "agente", "multi-agent", "colaboracao", "orquestracao", "local-first"],
+    keywords: ["hive", "multi-agent", "orquestrador", "claude code", "local-first", "colaborar", "equipe", "free"],
+    manual: "### Hive (tt-a1i/hive) - Manual de Uso e Conceitos\n\nHive é uma ferramenta local-first que permite orquestrar múltiplos agentes CLI locais (como Claude Code, Cursor, Codex) para agirem de forma colaborativa e simultânea na máquina do desenvolvedor.\n\n#### 1. Como Instalar e Rodar\n1. **Requisitos**: Node.js v22+ e agentes CLI instalados e autenticados no `PATH`.\n2. **Instalação Global**:\n   ```bash\n   npm install -g @tt-a1i/hive\n   ```\n3. **Execução**:\n   ```bash\n   hive\n   ```\n   Isso inicia o painel do Hive e a interface do workbench.\n\n#### 2. Fluxo de Colaboração (Orquestrador e Workers)\n* **Orquestrador**: Um agente CLI centralizado assume a liderança do workbench. Ele faz a triagem das demandas do projeto, divide o escopo em subtarefas atômicas e escreve um arquivo compartilhado `tasks.md`.\n* **Workers**: Os outros agentes CLI iniciam processos pseudo-terminais (PTY) locais e assinam as subtarefas do `tasks.md` distribuídas pelo orquestrador.\n* **Coordenação Local**: A troca de mensagens e status é feita localmente ouvindo a porta `127.0.0.1`, mantendo a privacidade total sem depender de servidores em nuvem terceirizados para coordenação dos agentes."
+  },
   // SEGURANCA
   {
     id: "web-check",

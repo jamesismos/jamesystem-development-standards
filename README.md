@@ -243,6 +243,7 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [claude-reflect-system](https://github.com/haddock-development/claude-reflect-system) (🟢 Free) | | [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) (🟢 Free) | | | |
 | [mindchain](https://huggingface.co/mindchain) (🟢 Free) | | | | | |
 | [agent-reach](https://github.com/Panniantong/agent-reach) (🟢 Free) | | | | | |
+| [hive](https://github.com/tt-a1i/hive) (🟢 Free) | | | | | |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (🟢 Free) | [OpenCut](https://github.com/OpenCut-app/OpenCut) (🟢 Free) | [MiniStack](https://github.com/ministackorg/ministack) (🟢 Free) | | | |
 | | [folio](https://github.com/carlos7ags/folio) (🟢 Free) | [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) (🟢 Free) | | | |
 | | [godot-make-pro-2d-games](https://github.com/gdquest-demos/godot-make-pro-2d-games) (🟢 Free) | [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (🟢 Free) | | | |

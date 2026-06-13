@@ -105,17 +105,21 @@ git remote set-url origin git@github.com:jamesismos/nome-do-repo.git
 
 Isso evita exposicao de tokens e padroniza o acesso entre todos os projetos.
 
-## README_DEV
+## README_DEV e Referência de Padrões (Regra Absoluta)
 
-Todo projeto deve ter `README_DEV.md` local e git-ignored quando o fluxo permitir.
+Todo projeto deve ter um `README_DEV.md` local (e git-ignored quando o fluxo permitir) e um `README.md` público. 
 
-Ele deve ensinar:
+### Regra de Ouro do README
+É **obrigatório** que o `README.md` (e/ou o `README_DEV.md`) de qualquer projeto sob o selo JAMESYSTEM ou JAMESTECH contenha, de forma explícita e destacada no topo ou na introdução, uma referência direta ao repositório central de governança, linkando para o site oficial:
+> [!IMPORTANT]
+> **Referência de Desenvolvimento**: Este projeto segue as diretrizes, padrões de segurança, UX e governança definidos em [JAMESYSTEM Development Standards](https://jamesystem-development-standards.vercel.app/).
 
+O `README_DEV.md` deve ensinar:
 - O que o produto faz
 - Como a arquitetura funciona
 - Por que cada biblioteca importante existe
 - Como rodar, testar e publicar
-- Onde ficam decisoes relevantes
+- Onde ficam decisões relevantes e links de referência do central de padrões.
 
 ## Documentacao Interna
 
