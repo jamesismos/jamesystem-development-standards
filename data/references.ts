@@ -1949,7 +1949,7 @@ export const references: Reference[] = [
   {
     id: "free-for-dev",
     name: "Free-For.Dev",
-    url: "https://free-for.dev",
+    url: "https://github.com/ripienaar/free-for-dev",
     category: "Infraestrutura / Catalogo",
     section: "ESPECIALIZADOS",
     description: "Índice massivo e colaborativo de serviços de nuvem, bancos de dados, APIs e infraestruturas com tiers gratuitos para desenvolvedores (🟢 Free)",
