@@ -27,7 +27,8 @@ npm run build
 ## Padroes Obrigatorios
 
 - UTF-8 em todo o stack: HTML meta charset, HTTP headers, banco de dados, arquivos de codigo.
-- PT-BR por padrao: `lang="pt-BR"`, datas em `DD/MM/YYYY`, moeda em `R$`, decimais com `,`.
+- PT-BR por padrao (Regra de Ouro): `lang="pt-BR"`, datas em `DD/MM/YYYY`, moeda em `R$`, decimais com `,`. Todos os comentários, documentação, commits e explicações de IA devem ser em PT-BR (Português do Brasil), visto que o criador é mineiro e os futuros mantenedores serão brasileiros.
+
 - Verificar `templates/ENCODING_LOCALE_CHECKLIST.md` antes de deploy.
 - Verificar `templates/DESIGN_PRINCIPLES.md` antes de qualquer decisao visual.
 

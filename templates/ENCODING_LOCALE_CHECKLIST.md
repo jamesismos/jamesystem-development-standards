@@ -38,6 +38,8 @@ Este checklist deve ser aplicado em **todos** os projetos web, mobile, desktop e
 - [ ] Hora: 24h (`14:30`)
 - [ ] Texto do produto em portugues por padrao
 - [ ] SEO: `hreflang="pt-br"` quando houver versao alternativa
+- [ ] Comentários de código, documentações, commits e saídas de IA: 100% em PT-BR (Regra de Ouro - criador de MG, mantenedores brasileiros)
+
 
 ## APIs e Back-end
 

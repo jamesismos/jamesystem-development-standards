@@ -19,6 +19,8 @@ Antes de alterar este projeto:
 - Manter `README_DEV.md` local e git-ignored quando o fluxo permitir.
 - Nao expor stack ou detalhes internos na interface publica.
 - Nao criar interfaces que parecam geradas por IA. Priorizar identidade, clareza, proporcao, ritmo visual e refinamento sobre efeitos, animacoes ou tendencias temporarias.
+- **Comentários em PT-BR (Regra de Ouro)**: Comentários em todo o código, documentações, mensagens de commit e explicações de IA devem ser obrigatoriamente em **PT-BR (Português do Brasil)**. O criador do projeto é mineiro (Minas Gerais) e os futuros mantenedores serão brasileiros.
+
 
 ## Especialistas
 
