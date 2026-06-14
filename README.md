@@ -246,6 +246,7 @@ Especializados: [Medical Research](https://github.com/aipoch/medical-research-sk
 | [hive](https://github.com/tt-a1i/hive) (🟢 Free) | | | | | |
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) (🟢 Free) | | | | | |
 | [Open Knowledge Format (OKF)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) (🟢 Free) | | | | | |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) (🟢 Free) | | | | | |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (🟢 Free) | [OpenCut](https://github.com/OpenCut-app/OpenCut) (🟢 Free) | [MiniStack](https://github.com/ministackorg/ministack) (🟢 Free) | | | |
 | | [folio](https://github.com/carlos7ags/folio) (🟢 Free) | [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) (🟢 Free) | | | |
 | | [godot-make-pro-2d-games](https://github.com/gdquest-demos/godot-make-pro-2d-games) (🟢 Free) | [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (🟢 Free) | | | |

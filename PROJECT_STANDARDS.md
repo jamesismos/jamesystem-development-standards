@@ -174,6 +174,22 @@ Leia documentacao local antes de implementar. Se o projeto nao tiver documentaca
 
 Evite complexidade desnecessaria. Prefira solucao simples que resolva a dor atual.
 
+### Desenvolvimento Minimalista e Antissuperdimensionamento (Padrão Ponytail)
+
+AI coding agents devem obrigatoriamente seguir a **Escada de Decisão Ponytail** antes de escrever qualquer código ou instalar dependências:
+
+1. **YAGNI (Necessidade Real)**: Isso precisa mesmo existir para resolver a dor atual? Se não for estritamente necessário agora, descarte.
+2. **Biblioteca Padrão (Stdlib)**: A biblioteca nativa da linguagem já faz isso? Use os recursos nativos em vez de criar funções customizadas.
+3. **Plataforma Nativa**: O navegador ou o sistema operacional já possui isso nativo? Priorize o recurso da plataforma (ex: utilizar `<input type="date">` nativo do HTML5 em vez de arrastar uma biblioteca de datepicker externa).
+4. **Dependência Já Instalada**: O projeto já possui alguma biblioteca instalada que resolva isso? Reutilize-a em vez de adicionar uma nova dependência.
+5. **Soluções de Uma Linha**: Se puder ser resolvido de forma limpa em uma única linha funcional, escreva-a.
+6. **Código Mínimo Viável**: Somente quando todas as opções anteriores falharem, escreva a menor quantidade possível de código funcional.
+
+Sempre que um atalho de simplicidade for adotado (como usar tags nativas), o agente deve documentar a escolha no código com um comentário curto (ex: `// ponytail: o browser já possui datepicker nativo`).
+
+Periodicamente, execute revisões de superdimensionamento de código (`/ponytail-review` conceitual) para identificar e remover código redundante, dependências desnecessárias ou abstrações prematuras introduzidas nos commits anteriores.
+
+
 ## Retrocompatibilidade e Tenancy (Padrão Securo)
 
 ### Autostamping de Tenant/Workspace ID
