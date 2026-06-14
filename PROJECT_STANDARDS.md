@@ -196,6 +196,7 @@ Ao adicionar isolamento multiempresa/multitenant em sistemas existentes com dado
 - **Segurança na Integração Open-Source de IA (Padrão awesome-opencode)**: Ao adotar plugins ou SDKs de desenvolvimento com IA de terceiros, implemente ganchos de sanitização e filtros de contexto locais para evitar o envio inadvertido de chaves de API, segredos ou código proprietário para servidores externos não confiáveis.
 - **Sistema de Aprendizado e Reflexão Autônoma (Padrão Claude Reflect System)**: Para evitar que agentes de desenvolvimento de IA repitam repetidamente os mesmos erros lógicos ou de sintaxe em uma sessão, projete camadas locais de persistência (como um banco SQLite) para catalogar assinaturas de erros e correções bem-sucedidas. Antes de propor novos códigos, consulte semanticamente esse histórico para ajustar decisões de codificação.
 - **Conectividade Scrapless e Roteamento Sem APIs (Padrão Agent-Reach)**: Agentes de IA que necessitem pesquisar e enriquecer contextos com base em dados de mídias sociais ou repositórios públicos (Twitter, Reddit, YouTube, GitHub, Bilibili) devem priorizar middlewares inteligentes de roteamento e raspagem limpa de dados sem necessidade de dependência direta ou chaves de API dispendiosas, otimizando os custos de infraestrutura de dados da aplicação.
+- **Representação de Conhecimento Autodescritivo e Markdown-First (Padrão OKF)**: Estruture bases de conhecimento, memórias organizacionais de IA e manuais técnicos de integração em diretórios minimalistas de arquivos Markdown utilizando frontmatter YAML (`type`, `title`, `description`, `resource`, `tags`) conforme a especificação do Open Knowledge Format. Evite esquemas de dados proprietários ou formatos rígidos de bancos de dados para conhecimento estático. Isso permite que qualquer agente de desenvolvimento de IA ou desenvolvedor humano compreenda a tipagem e o escopo de cada conceito de forma diffable, portátil e autodescritiva diretamente através do sistema de arquivos.
 
 
 ### 2. Processamento Assíncrono e Multimídia
@@ -325,7 +326,12 @@ Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll*
 - **Monitoramento de Webservices e Validação Sandbox (Padrão TecnoSpeed)**: Em rotinas de depuração de rejeições ou erros de schemas na SEFAZ, utilize validadores de XML externos e painéis de status de terceiros (ex: TecnoSpeed Ferramentas) para verificar se o erro provém de incompatibilidade de layout (schemas XML desatualizados) ou instabilidades generalizadas no servidor autorizador da UF de destino, evitando alterações desnecessárias no parser interno de XML.
 
 
+## Otimização de Ambientes de Desenvolvimento e Desempenho Local (Padrão optimizerDuck)
 
+### 1. Preparação de Estações Windows para Desenvolvimento
+- **Minimização de Overhead e Telemetria (Padrão optimizerDuck)**: Ao configurar sistemas locais de desenvolvimento executando Windows 10/11 que servirão para compilação e inferência local (Docker, bancos de dados relacionais, IA local/Ollama), desative serviços de telemetria desnecessários, tarefas agendadas em segundo plano de coleta de dados e bloatware corporativo pré-instalado. Isso maximiza os ciclos de CPU e a memória RAM disponíveis para as tarefas reais de desenvolvimento.
+- **Ponto de Restauração Obrigatório**: Como regra de segurança absoluta antes de aplicar qualquer tweak profundo de registro ou script de otimização automatizado (ex: optimizerDuck, Sophia Script), crie um Ponto de Restauração do Sistema (`systempropertiesprotection`). Isso garante a reversibilidade total e imediata caso serviços essenciais de rede, segurança ou autenticação do Windows sejam afetados.
+- **Auditoria de Tweaks**: As otimizações aplicadas devem ser reversíveis e bem-documentadas. Evite otimizadores opacos que aplicam scripts sem detalhar quais chaves de registro estão sendo alteradas.
 
 
 
