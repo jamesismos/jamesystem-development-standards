@@ -84,6 +84,13 @@ Priorize:
 - Formularios com labels reais
 - Performance percebida
 
+## Comentários e Idioma de Desenvolvimento (Regra de Ouro)
+
+Todo projeto sob a tutela da JAMESYSTEM ou JAMESTECH deve seguir a seguinte regra de idioma e escrita de código:
+
+- **PT-BR Mandatório**: Todos os comentários de código (inline e de bloco), documentações internas (`README_DEV.md`, especificações), mensagens de commits e explicações de IA devem ser escritos exclusivamente em **PT-BR (Português do Brasil)**.
+- **Justificativa**: Os futuros mantenedores que farão a manutenção contínua no código serão brasileiros, e o criador original do ecossistema é mineiro (de Minas Gerais).
+
 ## Git E GitHub
 
 Todo projeto JAMESYSTEM e gerenciado via GitHub em `github.com:jamesismos/`.
@@ -307,31 +314,15 @@ Críticas arquiteturais ou de codificação realizadas durante o processo de pai
 - **Consequência (Consequence)**: O risco técnico, vazamento de memória, acoplamento ou problema de manutenção futura decorrente de manter o sintoma.
 - **Solução (Remedy)**: Proposta de refatoração passo a passo ou código revisado que resolve o problema.
 
-## FISCAL FUTURO (Terreno Preparado — ERP Controll)
+## Integrações Fiscais e Emissão de Notas (Padrão SPED-NFe / SEFAZ)
 
-O ERP Controll será preparado para emissão fiscal multiempresa futuramente.
+### 1. Diretrizes de Arquitetura e Comunicação Fiscal
+Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll** utilizando a biblioteca **SPED-NFe (NFePHP)** ou serviços equivalentes:
 
-### Diretrizes de Arquitetura Fiscal:
-1. **Fiscal não pode ser dependência do fluxo operacional**: Agenda, vendas, OS e recebimentos devem continuar funcionando de forma resiliente, mesmo que a SEFAZ ou os serviços fiscais estejam indisponíveis.
-2. **Postergamento de Certificados Digitais**: Não criar tabelas, storage, criptografia ou fluxo de upload de arquivos PFX (A1/A3) agora. Quando surgir a demanda real do primeiro cliente pagante que precise emitir nota fiscal, então a arquitetura de armazenamento seguro de certificados será avaliada.
-3. **Isolamento por `company_id`**: Toda arquitetura fiscal futura deverá respeitar estritamente o isolamento multi-empresa por `company_id`.
-4. **Armazenamento de XML**: Os XMLs autorizados serão armazenados individualmente por empresa/tenant apenas após a entrada em produção do módulo.
-5. **Módulo Plugável**: O módulo fiscal será projetado como um módulo opcional e plugável.
-6. **Evolução de Filas Simples**: Evitar RabbitMQ ou Redis pesados no início. No MVP, use Server Actions + Cron + Edge Functions do Supabase/Vercel. Evolua para filas simples em caso de crescimento inicial, escalando para ferramentas robustas apenas quando houver escala real.
-
----
-
-## Prioridades Atuais do MVP (Foco no Valor)
-
-Para evitar desperdício de energia em recursos secundários enquanto fluxos vitais do sistema estão falhando (ex: impedindo novos cadastros), todo desenvolvimento do **ERP Controll** deve respeitar o seguinte ranking de prioridades:
-
-1. **Cadastro e Login (100% Funcional)**: Corrigir erros de login, sessão e onboarding de novas contas de clientes.
-2. **Agenda Pública (100% Funcional)**: Agendamentos operacionais sem atritos.
-3. **Notificações**: Alertas e confirmações.
-4. **Segmentos (Dicionário de Vocabulário)**: Mapeamento de regras de negócios específicas por ramo.
-5. **Catálogo e Cardápio**: Exposição de serviços/produtos.
-6. **Financeiro**: Fluxos básicos de caixa e recebimentos.
-7. **Fiscal**: Apenas como terreno preparado (sem código de infraestrutura ativo hoje).
+- **Desacoplamento e Filas Assíncronas**: A comunicação com os webservices da SEFAZ é inerentemente instável, lenta e sujeita a timeouts. Nunca efetue chamadas síncronas de transmissão de nota fiscal diretamente na thread de requisição do usuário. Utilize filas de processamento assíncrono (ex: RabbitMQ, Redis queues) para enfileirar e processar o lote de XMLs em segundo plano.
+- **Segurança de Certificados Digitais**: Certificados digitais (A1/PFX) de clientes e emissores contêm dados altamente sensíveis de assinatura e procuração jurídica. Armazene-os de forma criptografada (ex: criptografia simétrica AES-256) no banco de dados e utilize variáveis de ambiente seguras (Key Vaults) para guarda das chaves de criptografia.
+- **Armazenamento de XMLs Autorizados**: A guarda do XML autorizado pela SEFAZ por no mínimo 5 anos é uma obrigação legal fiscal (SPED). Salve o XML assinado e autorizado em serviços de Object Storage redundantes (S3, Cloudflare R2) e registre apenas o caminho/URI no banco de dados.
+- **Monitoramento de Webservices e Validação Sandbox (Padrão TecnoSpeed)**: Em rotinas de depuração de rejeições ou erros de schemas na SEFAZ, utilize validadores de XML externos e painéis de status de terceiros (ex: TecnoSpeed Ferramentas) para verificar se o erro provém de incompatibilidade de layout (schemas XML desatualizados) ou instabilidades generalizadas no servidor autorizador da UF de destino, evitando alterações desnecessárias no parser interno de XML.
 
 
 

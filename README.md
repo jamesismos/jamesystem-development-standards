@@ -93,7 +93,7 @@ templates/DESIGN_PRINCIPLES.md
 ## Padroes Globais Recorrentes
 
 - **UTF-8 obrigatorio em tudo**: `<meta charset="UTF-8">` no HTML, `Content-Type: text/html; charset=utf-8` no HTTP, banco de dados com `utf8mb4`, arquivos salvos em UTF-8. Nunca usar Latin-1, ISO-8859-1 ou Windows-1252.
-- **PT-BR obrigatorio em tudo**: `lang="pt-BR"` no HTML, datas no formato `DD/MM/YYYY`, numeros com `,` como decimal e `.` como milhar, moeda em `R$`, textos em portugues por padrao salvo quando o produto for explicitamente multilingue.
+- **PT-BR obrigatorio em tudo**: `lang="pt-BR"` no HTML, datas no formato `DD/MM/YYYY`, numeros com `,` como decimal e `.` como milhar, moeda em `R$`, textos em portugues por padrao salvo quando o produto for explicitamente multilingue. Comentários em todo o código, documentações e explicações de IA devem ser **obrigatoriamente em PT-BR (Português do Brasil)**, pois o criador é de Minas Gerais e futuros mantenedores serão brasileiros.
 - Incluir Vercel Analytics em projetos web hospedados na Vercel.
 - Usar o Google SEO Starter Guide como referencia base: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=pt_BR
 - Quando AdSense fizer sentido, usar o client configurado internamente via `pagead2.googlesyndication.com/pagead/js/adsbygoogle.js`.
