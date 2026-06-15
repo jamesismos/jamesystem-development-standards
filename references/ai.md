@@ -58,9 +58,9 @@ Framework open-source leve para construir agents de ciberseguranca. Suporta 300+
 
 ### OpenClaw Skills
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Skills Reutilizaveis
-URL: github.com/openclaw/skills (INVALIDO - buscar URL real)
+URL: https://github.com/LeoYeAI/openclaw-master-skills
 
 Principios impactados:
 - Reutilizacao
@@ -68,28 +68,28 @@ Principios impactados:
 - Contexto Operacional
 
 Resumo:
-Biblioteca de skills reutilizaveis para agents, provando que conhecimento operacional pode ser encapsulado. URL pendente de verificacao.
+Biblioteca de skills reutilizaveis para agents, provando que conhecimento operacional pode ser encapsulado.
 
 ---
 
 ### Application Skills
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Conhecimento Operacional
-URL: github.com/openclaw/application-skills (INVALIDO - buscar URL real)
+URL: https://github.com/membranedev/application-skills
 
 Resumo:
-Demonstra que conhecimento de dominio pode ser transformado em skills reutilizaveis por agents. URL pendente de verificacao.
+Demonstra que conhecimento de dominio pode ser transformado em skills reutilizaveis por agents.
 
 ---
 
 ### MCP Toolbox
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Tool Layer
-URL: github.com/modelcontextprotocol/toolbox (INVALIDO - buscar URL real)
+URL: https://github.com/googleapis/mcp-toolbox
 
-Nota: Model Context Protocol existe em github.com/modelcontextprotocol (spec, servers, etc.), mas o repo "toolbox" nao foi encontrado.
+Nota: Model Context Protocol existe em github.com/modelcontextprotocol (spec, servers, etc.). MCP Toolbox e a implementacao oficial do Google.
 
 ---
 
@@ -97,12 +97,12 @@ Nota: Model Context Protocol existe em github.com/modelcontextprotocol (spec, se
 
 ### SuperClaude
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Framework de Agents
-URL: github.com/superclaude/superclaude (INVALIDO - buscar URL real)
+URL: https://github.com/SuperClaude-Org/SuperClaude_Framework
 
 Resumo:
-Framework para orquestracao de agents com padroes de supervisao e decomposicao de tarefas. URL pendente de verificacao.
+Framework para orquestracao de agents com padroes de supervisao e decomposicao de tarefas.
 
 ---
 
@@ -137,12 +137,12 @@ Curso da Microsoft com 16 licoes cobrindo todos os fundamentos de AI Agents. Inc
 
 ### GENesis-AGI
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Autonomous Systems
-URL: github.com/genesis-agi/genesis (INVALIDO - buscar URL real)
+URL: https://github.com/WingedGuardian/GENesis-AGI
 
 Resumo:
-Framework experimental para agentes autonomos com capacidade de autodesenvolvimento. URL pendente de verificacao.
+Framework experimental para agentes autonomos com capacidade de autodesenvolvimento.
 
 ---
 

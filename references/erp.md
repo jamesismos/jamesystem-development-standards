@@ -60,12 +60,12 @@ Sistema de financas pessoais self-hosted com double-entry bookkeeping. REST JSON
 
 ### Memanto
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Dados / Memorizacao
-URL: github.com/memanto/memanto (INVALIDO - buscar URL real)
+URL: https://github.com/moorcheh-ai/memanto
 
 Resumo:
-Sistema de memorizacao para agents, explorando persistencia de contexto entre sessoes. URL pendente de verificacao.
+Sistema de memorizacao para agents, explorando persistencia de contexto entre sessoes.
 
 ---
 

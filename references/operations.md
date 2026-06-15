@@ -4,12 +4,12 @@
 
 ### Isoflow
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Diagramas e Fluxos
-URL: github.com/isoflow/isoflow (INVALIDO - buscar URL real)
+URL: https://github.com/markmanx/isoflow
 
 Resumo:
-Prova que diagramas tecnicos podem ser mantidos como codigo, evitando staleness. URL pendente de verificacao.
+Prova que diagramas tecnicos podem ser mantidos como codigo, evitando staleness.
 
 ---
 
@@ -42,12 +42,12 @@ Ferramenta open source self-hosted de backup para PostgreSQL (tambem MySQL, Mari
 
 ### Stirrup
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Automacao / DevOps
-URL: github.com/stirrup/stirrup (INVALIDO - buscar URL real)
+URL: https://github.com/ArtificialAnalysis/Stirrup
 
 Resumo:
-Ferramenta que reduz a friccao entre desenvolvimento e producao via automacao declarativa. URL pendente de verificacao.
+Ferramenta que reduz a friccao entre desenvolvimento e producao via automacao declarativa.
 
 ---
 

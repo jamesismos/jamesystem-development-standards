@@ -4,9 +4,9 @@
 
 ### Seance
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Context Engineering / Memoria
-URL: github.com/seance/seance (INVALIDO - buscar URL real)
+URL: https://github.com/no1msd/seance
 
 Principios impactados:
 - Context Before Action
@@ -27,7 +27,7 @@ Patterns impactados:
 - Context Validation
 
 Resumo:
-Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que alimenta o modelo. Uma skill de Context Engineering que prioriza contexto sobre prompts gigantes. URL pendente de verificacao.
+Reforca que o verdadeiro ativo nao e o modelo, mas o contexto organizado que alimenta o modelo. Uma skill de Context Engineering que prioriza contexto sobre prompts gigantes.
 
 ---
 
@@ -91,12 +91,12 @@ Simulador de voo open source mantido ha 25+ anos por voluntarios. Usado por 40+ 
 
 ### Prism Desktop
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Desktop / Cross-Platform
-URL: github.com/prism/prism-desktop (INVALIDO - buscar URL real)
+URL: https://github.com/lasselian/prism-desktop
 
 Resumo:
-Framework desktop que busca conciliar performance nativa com desenvolvimento moderno. URL pendente de verificacao.
+Framework desktop que busca conciliar performance nativa com desenvolvimento moderno.
 
 ---
 
@@ -104,12 +104,12 @@ Framework desktop que busca conciliar performance nativa com desenvolvimento mod
 
 ### OpenCut
 
-Status: URL_PENDING (404)
+Status: Validated
 Categoria: Video / Editacao
-URL: github.com/opencut/opencut (INVALIDO - buscar URL real)
+URL: https://github.com/OpenCut-app/OpenCut
 
 Resumo:
-Editor de video open source que explora automacao e versionamento de conteudo visual. URL pendente de verificacao.
+Editor de video open source que explora automacao e versionamento de conteudo visual.
 
 ---
 

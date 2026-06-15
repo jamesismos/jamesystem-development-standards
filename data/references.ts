@@ -8,6 +8,7 @@ export interface Reference {
   tags: string[];
   keywords: string[];
   manual?: string;
+  cost?: 'free' | 'paid' | 'freemium';
 }
 
 export const references: Reference[] = [
@@ -134,37 +135,7 @@ export const references: Reference[] = [
     tags: ["knowledge-graph", "relacionamentos", "analytics"],
     keywords: ["kwipu", "knowledge graph", "grafo", "relacionamentos", "entidades", "conexoes", "analytics", "dados", "exploracao"]
   },
-  {
-    id: "reclip",
-    name: "Reclip",
-    url: "https://github.com/averygan/reclip",
-    category: "Memoria",
-    section: "MEMORIA",
-    description: "PKM e organizacao de conhecimento",
-    tags: ["pkm", "conhecimento", "organizacao"],
-    keywords: ["reclip", "pkm", "personal knowledge management", "conhecimento", "organizacao", "notas", "clips", "recortes", "pesquisa"]
-  },
   // UX
-  {
-    id: "opencut",
-    name: "OpenCut",
-    url: "https://github.com/OpenCut-app/OpenCut",
-    category: "UX",
-    section: "UX",
-    description: "Experiencia de usuario e interface",
-    tags: ["ux", "experiencia", "interface"],
-    keywords: ["opencut", "video", "edicao", "editor", "experiencia", "ux", "interface", "midia", "cortes", "open source"]
-  },
-  {
-    id: "folio",
-    name: "Folio",
-    url: "https://github.com/carlos7ags/folio",
-    category: "UX",
-    section: "UX",
-    description: "Portfolio, showcase e storytelling",
-    tags: ["portfolio", "showcase", "storytelling", "design"],
-    keywords: ["folio", "portfolio", "showcase", "storytelling", "apresentacao", "design", "visual", "marca", "identidade"]
-  },
   {
     id: "ui-ux-pro-max",
     name: "UI UX Pro Max",
@@ -482,16 +453,6 @@ export const references: Reference[] = [
     tags: ["youtube", "soberania", "privacidade"],
     keywords: ["invidious", "youtube", "alternativo", "front-end", "privacidade", "soberania", "videos", "sem anuncios"]
   },
-  {
-    id: "ministack",
-    name: "MiniStack",
-    url: "https://github.com/ministackorg/ministack",
-    category: "Open Source",
-    section: "OPEN-SOURCE",
-    description: "Arquitetura simples para MVPs",
-    tags: ["mvp", "arquitetura", "stack"],
-    keywords: ["ministack", "mvp", "arquitetura", "stack", "simples", "inicio", "prototipo", "leve"]
-  },
   // ESPECIALIZADOS
   {
     id: "opendronemap",
@@ -522,16 +483,6 @@ export const references: Reference[] = [
     description: "Ferramentas para iOS em Go",
     tags: ["ios", "mobile", "go"],
     keywords: ["go ios", "ios", "iphone", "apple", "ferramentas", "mobile", "go", "golang"]
-  },
-  {
-    id: "waza",
-    name: "Waza",
-    url: "https://github.com/tw93/Waza",
-    category: "Especializado",
-    section: "ESPECIALIZADOS",
-    description: "Automacao e workflows",
-    tags: ["automacao", "workflow"],
-    keywords: ["waza", "automacao", "workflow", "tarefas", "rotinas", "produtividade", "scripts"]
   },
   {
     id: "kohaku",

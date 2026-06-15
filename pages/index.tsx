@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import Head from 'next/head';
 import { Reference, references, sections } from '../data/references';
 
 const POPULAR_TAGS = [
@@ -61,11 +62,10 @@ export default function Home() {
     return references.filter((ref) => {
       let matchesSection = true;
       if (activeSection !== 'TODOS') {
+        const isPaid = ref.cost === 'paid' || ref.description.includes('🟠') || ref.keywords.includes('paid');
         if (activeSection === 'FREE') {
-          const isPaid = ref.description.includes('🟠') || ref.keywords.includes('paid');
           matchesSection = !isPaid;
         } else if (activeSection === 'PAGO') {
-          const isPaid = ref.description.includes('🟠') || ref.keywords.includes('paid');
           matchesSection = isPaid;
         } else {
           matchesSection = ref.section === activeSection;
@@ -94,6 +94,17 @@ export default function Home() {
 
   return (
     <div className="container">
+      <Head>
+        <title>JAMESYSTEM Reference Search - Base de Conhecimento</title>
+        <meta name="description" content="Fonte oficial de ativacao de conhecimento da JAMESYSTEM. Busque entre 190+ referencias curadas de arquitetura, IA, ERP, seguranca, UX e mais." />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charSet="UTF-8" />
+        <meta property="og:title" content="JAMESYSTEM Reference Search" />
+        <meta property="og:description" content="Base de conhecimento organizacional com 190+ referencias curadas para desenvolvimento de software." />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="pt_BR" />
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
       <header className="header">
         <h1>JAMESYSTEM Reference Search</h1>
         <p>Fonte oficial de ativacao de conhecimento</p>
