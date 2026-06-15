@@ -2,6 +2,16 @@
 
 Padroes oficiais para projetos JAMESYSTEM.
 
+## Regra Primordial: Divisão em 3 Fases
+
+Todo planejamento e execução de tarefas ou projetos sob a governança da JAMESYSTEM deve ser obrigatoriamente dividido em exatamente **3 Fases**, com cada fase finalizada por um envio ao repositório remoto (`git push`):
+
+1. **Fase 1 (Git Push):** Estrutura inicial, fundamentos, definições e esqueleto base.
+2. **Fase 2 (Git Push):** Implementação das funcionalidades centrais e da lógica de negócio principal.
+3. **Fase 3 (Git Push final):** Refinamento, polimento de interface/UX, otimizações, testes e encerramento.
+
+Esta divisão em 3 etapas com pushes incrementais garante rastreabilidade, commits organizados e clareza na evolução do projeto.
+
 ## Stack Padrao Web
 
 - Next.js
