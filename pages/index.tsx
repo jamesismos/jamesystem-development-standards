@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import Head from 'next/head';
 import { Reference, references, sections } from '../data/references';
 
@@ -56,6 +56,36 @@ export default function Home() {
   const [activeSection, setActiveSection] = useState('TODOS');
   const [activeTag, setActiveTag] = useState('');
   const [selectedRef, setSelectedRef] = useState<Reference | null>(null);
+  const [isReady, setIsReady] = useState(false);
+
+  // Inicializa os filtros a partir dos parâmetros da URL após o componente ser montado no cliente
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q') || '';
+    const section = params.get('section') || 'TODOS';
+    const tag = params.get('tag') || '';
+
+    if (q) setQuery(q);
+    if (section) setActiveSection(section);
+    if (tag) setActiveTag(tag);
+    setIsReady(true);
+  }, []);
+
+  // Sincroniza os filtros ativos com a URL usando URLSearchParams
+  useEffect(() => {
+    if (!isReady) return;
+
+    const params = new URLSearchParams();
+    if (query.trim()) params.set('q', query.trim());
+    if (activeSection && activeSection !== 'TODOS') params.set('section', activeSection);
+    if (activeTag) params.set('tag', activeTag);
+
+    const newSearch = params.toString();
+    const newPath = window.location.pathname + (newSearch ? `?${newSearch}` : '');
+
+    // Atualiza o estado da URL no histórico do navegador sem fazer reload
+    window.history.replaceState({ ...window.history.state, as: newPath, url: newPath }, '', newPath);
+  }, [query, activeSection, activeTag, isReady]);
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();
