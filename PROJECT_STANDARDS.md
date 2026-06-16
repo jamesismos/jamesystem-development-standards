@@ -94,6 +94,21 @@ Priorize:
 - Formularios com labels reais
 - Performance percebida
 
+## Testes Automatizados (Jest)
+
+Todo aplicativo que utiliza este repositório como base de desenvolvimento deve ter testes unitários para regras de negócio configurados e executados localmente.
+
+### Padrão de Configuração
+- **Framework base:** Jest configurado junto ao padrão do compilador do Next.js (`next/jest`).
+- **Instalação básica:** `jest`, `jest-environment-jsdom`, `@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/user-event`.
+- **Scripts mandatórios:** `test`, `test:watch`, `test:coverage`.
+- **Diretório:** Os testes devem ser organizados em `apps/web/__tests__/`.
+
+### Diretrizes de Teste
+- **Foco:** Priorizar testes unitários em lógica pura, como permissões de navegação, formatação/linguagem de negócios, precificação/planos de pagamento e validações críticas (CPF/CNPJ).
+- **Abordagem:** Não começar por testes visuais ou de tela que quebram facilmente com mudanças de layout. Focar em estabilidade lógica.
+- **Isolamento:** Não alterar bancos de dados, rotas ou a lógica de produção apenas para os testes, exceto para isolar funções puras testáveis.
+
 ## Comentários e Idioma de Desenvolvimento (Regra de Ouro)
 
 Todo projeto sob a tutela da JAMESYSTEM ou JAMESTECH deve seguir a seguinte regra de idioma e escrita de código:
