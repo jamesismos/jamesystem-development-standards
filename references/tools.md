@@ -113,6 +113,28 @@ Editor de video open source que explora automacao e versionamento de conteudo vi
 
 ---
 
+### Open Mock
+
+Status: Radar
+Categoria: Mocking / APIs
+URL: https://open-mock.vercel.app
+
+Resumo:
+Serviço e biblioteca contendo 49 mocks prontos para simular integrações com aplicativos populares como Slack, WhatsApp, Twitter/X, e-mails, entre outros.
+
+---
+
+### Claude Skills Collection
+
+Status: Radar
+Categoria: Prompts / IA Skills
+URL: https://github.com/abubakarsiddik31/claude-skills-collection
+
+Resumo:
+Coleção curada de skills e prompts estruturados e otimizados para expandir os recursos e comportamento de agentes baseados em Claude (incluindo Claude Code).
+
+---
+
 ## Radar
 
 ### Novas ferramentas de agentes especializados

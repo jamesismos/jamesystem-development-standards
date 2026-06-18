@@ -146,6 +146,39 @@ Framework experimental para agentes autonomos com capacidade de autodesenvolvime
 
 ---
 
+### Proteus
+
+Status: Radar
+Categoria: Security / Agent Tool
+URL: https://github.com/rafabd1/Proteus
+
+Resumo:
+Plugin especializado para Claude Code e Codex destinado a pesquisa e varredura contínua de vulnerabilidades de segurança, análise de ameaças e modelagem de invasores de forma local e estruturada.
+
+---
+
+### SocratiCode
+
+Status: Radar
+Categoria: Codebase / MCP Server
+URL: https://github.com/giancarloerra/SocratiCode
+
+Resumo:
+Servidor MCP (Model Context Protocol) open-source e local que analisa codebases gerando grafos de dependências, pesquisas semânticas híbridas e análises de impacto no nível de símbolos com privacidade total.
+
+---
+
+### Understand Anything
+
+Status: Radar
+Categoria: Codebase / Knowledge Graph
+URL: https://github.com/Egonex-AI/Understand-Anything
+
+Resumo:
+Ferramenta CLI e plugin (Claude Code/Cursor) que converte repositórios de código complexos em grafos de conhecimento clicáveis e interativos, simplificando a análise de dependências e a visualização de fluxos.
+
+---
+
 ## Radar
 
 ### Novos modelos

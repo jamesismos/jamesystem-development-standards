@@ -228,6 +228,23 @@ Este documento cataloga APIs gratuitas e publicas uteis para produtos JAMESYSTEM
 
 ---
 
+## Notificações e Comunicação
+
+### CallMeBot
+**URL**: https://callmebot.com/blog/free-api-whatsapp-messages/
+**Uso**: Envio gratuito de mensagens do WhatsApp para o próprio telefone do desenvolvedor.
+**Acesso**: Registro rápido em 2 minutos via WhatsApp, sem autenticação complexa de API empresarial.
+**Compatibilidade**: Suporte nativo a formatações (negrito, itálico, links) e compatível com múltiplas linguagens (JavaScript, Python, Rust, PHP, etc.).
+
+**Lição**: Notificações pessoais robustas não precisam de infraestruturas caras de SMS ou WhatsApp Business se o objetivo for monitorar deploys, relatórios ou falhas internas.
+
+**Quando usar**: 
+- Alertas e logs críticos de sistemas e servidores direcionados ao desenvolvedor.
+- Testes locais de fluxos de notificações e alertas.
+- Notificações de waitlists e novos cadastros em MVPs pessoais.
+
+---
+
 ## Matriz de Decisao
 
 | Criterio | OpenWeather | News API | Unsplash | Hugging Face |
