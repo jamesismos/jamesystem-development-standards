@@ -146,36 +146,113 @@ Framework experimental para agentes autonomos com capacidade de autodesenvolvime
 
 ---
 
-### Proteus
-
-Status: Radar
-Categoria: Security / Agent Tool
-URL: https://github.com/rafabd1/Proteus
-
-Resumo:
-Plugin especializado para Claude Code e Codex destinado a pesquisa e varredura contínua de vulnerabilidades de segurança, análise de ameaças e modelagem de invasores de forma local e estruturada.
-
----
-
 ### SocratiCode
 
-Status: Radar
-Categoria: Codebase / MCP Server
+Status: Validated
+Categoria: IA / Codebase MCP
 URL: https://github.com/giancarloerra/SocratiCode
+Custo: 🟢 Free
+
+Principios impactados:
+- Análise Baseada em Símbolos (AST-Aware Chunking)
+- Pesquisa Híbrida RRF (Reciprocal Rank Fusion)
+- Privacidade Local de Codebase
+
+Dominios impactados:
+- Codebase Understanding
+- Semantic Search / RAG de Código
+- Model Context Protocol (MCP)
+
+Patterns impactados:
+- Dependency Graph Analysis
+- Blast Radius Identification
+- Docker & Qdrant local pipelines
 
 Resumo:
-Servidor MCP (Model Context Protocol) open-source e local que analisa codebases gerando grafos de dependências, pesquisas semânticas híbridas e análises de impacto no nível de símbolos com privacidade total.
+Um servidor MCP open-source projetado para rodar localmente no Docker com Ollama e Qdrant. Ele provê ao agente de IA uma compreensão profunda e detalhada do seu codebase por meio de AST-aware chunking, pesquisa semântica híbrida e análise de impacto ("blast radius") no nível do símbolo (funções, classes, tipos).
+
+Manual / Como usar:
+1. **Configuração e Execução do Servidor**:
+   SocratiCode requer o Docker rodando localmente para as bases vetoriais. Crie o container:
+   ```bash
+   docker compose up -d
+   ```
+   A indexação é baseada em Ollama (local) para extrair os embeddings.
+2. **Integração com o seu Agent (ex: Claude Code)**:
+   Adicione o servidor no arquivo de configuração do Claude Code:
+   ```json
+   {
+     "mcpServers": {
+       "socraticode": {
+         "command": "docker",
+         "args": ["run", "-i", "--rm", "-v", ".:/workspace", "giancarloerra/socraticode"]
+       }
+     }
+   }
+   ```
+3. **Casos de Uso Práticos**:
+   - **Pesquisa Semântica**: Peça ao agente para buscar com semântica híbrida RRF: *"Onde tratamos validações de CPF/CNPJ nos planos?"*.
+   - **Análise de Impacto (Blast Radius)**: Peça: *"Se eu alterar a assinatura da função X no backend do ERP, quais controllers serão impactados?"*. O servidor MCP gerará um grafo AST de chamadores recursivos para guiar o patch.
 
 ---
 
 ### Understand Anything
 
-Status: Radar
-Categoria: Codebase / Knowledge Graph
+Status: Validated
+Categoria: IA / Codebase Visualizer
 URL: https://github.com/Egonex-AI/Understand-Anything
+Stars: 63.5k | Lang: TypeScript / Python | License: MIT
+Custo: 🟢 Free
+
+Principios impactados:
+- Visualização de Estrutura de Sistemas
+- Grafos de Aprendizado Orientados a Negócio
+- Análise de Ripple Effects / Diff Impact
+
+Dominios impactados:
+- Architecture Mapping
+- Knowledge Base Discovery (Wiki)
+- Developer Onboarding
+
+Patterns impactados:
+- Multi-Agent Parsing Pipeline
+- Force-Directed Graph Layout
+- Karpathy-pattern LLM Wiki Parsing
 
 Resumo:
-Ferramenta CLI e plugin (Claude Code/Cursor) que converte repositórios de código complexos em grafos de conhecimento clicáveis e interativos, simplificando a análise de dependências e a visualização de fluxos.
+Understand Anything é uma ferramenta CLI e plugin (compatível com Claude Code, Cursor, Copilot, Gemini CLI) que analisa repositórios de código extensos usando um pipeline multi-agente. Ele extrai relacionamentos de dependência, módulos, classes e fluxos, gerando um grafo de conhecimento interativo visualizável no navegador que auxilia no onboarding de novos desenvolvedores.
+
+Manual / Como usar:
+1. **Instalação via Script de Plataforma**:
+   - No Windows (PowerShell):
+     ```powershell
+     iwr -useb https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.ps1 | iex
+     ```
+   - No macOS / Linux:
+     ```bash
+     curl -fsSL https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh | bash -s codex
+     ```
+2. **Analisar o Codebase**:
+   Execute na raiz do projeto:
+   ```bash
+   /understand
+   ```
+   Para gerar as descrições e o dashboard adaptado ao seu idioma (PT-BR):
+   ```bash
+   /understand --language pt
+   ```
+   Isso criará o arquivo de metadados `.understand-anything/knowledge-graph.json` e abrirá um dashboard visual interativo local.
+3. **Analisar Wiki/Documentação (Karpathy Pattern)**:
+   ```bash
+   /understand-knowledge --wiki ./docs
+   ```
+   O interpretador processará o arquivo `index.md`, descobrindo wikilinks implícitos e montando um grafo de ideias interconectadas no navegador.
+4. **Prever Impactos de Alterações**:
+   Antes de dar push em commits complexos, execute:
+   ```bash
+   /understand-diff
+   ```
+   A ferramenta analisará a árvore de dependências local indicando as áreas com maior probabilidade de sofrer efeitos colaterais.
 
 ---
 

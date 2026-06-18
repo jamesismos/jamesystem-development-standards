@@ -228,20 +228,31 @@ Este documento cataloga APIs gratuitas e publicas uteis para produtos JAMESYSTEM
 
 ---
 
-## Notificações e Comunicação
-
 ### CallMeBot
 **URL**: https://callmebot.com/blog/free-api-whatsapp-messages/
-**Uso**: Envio gratuito de mensagens do WhatsApp para o próprio telefone do desenvolvedor.
-**Acesso**: Registro rápido em 2 minutos via WhatsApp, sem autenticação complexa de API empresarial.
-**Compatibilidade**: Suporte nativo a formatações (negrito, itálico, links) e compatível com múltiplas linguagens (JavaScript, Python, Rust, PHP, etc.).
+**Uso**: Envio gratuito de mensagens e alertas de WhatsApp para o próprio telefone do desenvolvedor.
+**Acesso**: Registro rápido em 2 minutos enviando uma mensagem no WhatsApp.
+**Compatibilidade**: Suporte a estilos de formatação (negrito com `*`, itálico com `_`, riscado com `~`) e links urlencoded.
+Custo: 🟢 Free
 
-**Lição**: Notificações pessoais robustas não precisam de infraestruturas caras de SMS ou WhatsApp Business se o objetivo for monitorar deploys, relatórios ou falhas internas.
+**Lição**: Notificações pessoais robustas não precisam de infraestruturas caras ou processos complexos de aprovação de templates da Meta (WhatsApp Business API) se o objetivo for monitorar deploys, relatórios do ERP ou falhas internas diretamente no celular do mantenedor.
 
 **Quando usar**: 
-- Alertas e logs críticos de sistemas e servidores direcionados ao desenvolvedor.
-- Testes locais de fluxos de notificações e alertas.
-- Notificações de waitlists e novos cadastros em MVPs pessoais.
+- Alertas de deploys, builds e falhas de CI/CD.
+- Notificações de novos cadastros de waitlist em MVPs pessoais da JAMESYSTEM.
+- Logs críticos e monitoramento de indisponibilidade de servidores (uptime alerts).
+
+**Manual / Como usar**:
+1. **Ativação e Obtenção da API Key**:
+   - Adicione o número oficial do CallMeBot nos seus contatos do celular: **`+34 694 242 562`**.
+   - Envie uma mensagem de WhatsApp contendo: `I allow callmebot to send me messages`.
+   - O bot responderá com a sua **API Key** pessoal e o formato de requisição.
+2. **Envio via requisição HTTP GET**:
+   Para enviar uma notificação formatada para o seu celular, faça uma requisição urlencoded:
+   ```bash
+   curl -X GET "https://api.callmebot.com/whatsapp.php?phone=[seu_numero_ddi_ddd_telefone]&text=*Alerta+JAMESYSTEM*:+Falha+na+conexao+com+o+banco+no+ERPCONTROLL.&apikey=[sua_api_key]"
+   ```
+   *Nota: O número de telefone deve incluir o código internacional do país (ex: `55` para Brasil).*
 
 ---
 
