@@ -1998,6 +1998,72 @@ export const references: Reference[] = [
     tags: ["ia", "testes", "jest", "nextjs", "frontend", "backend"],
     keywords: ["jest testing", "testes unitarios", "nextjs jest", "regras de negocio", "testing library", "erp controll", "free"],
     manual: "### Jest Testing (Next.js) - Manual de Testes de Regras de Negócio\n\nEste manual define o padrão de testes unitários com Jest para projetos Next.js no ecossistema JAMESYSTEM.\n\n#### 1. Arquivos de Configuração Básica\n* **jest.config.ts**: Configura o Jest com o compilador do Next.js via `next/jest`.\n* **jest.setup.ts**: Importa `@testing-library/jest-dom` para estender asserções de teste.\n* **package.json**: Define scripts de execução: `test` (executa tudo), `test:watch` (monitora alterações) e `test:coverage` (cobertura de código).\n\n#### 2. Regras Críticas de Negócio a Testar\n* **Navegação Dinâmica**: Garantir restrição de acesso por segmento (ex: ADVOCACIA não vê PDV/Estoque; VAREJO não vê Agenda/Agendamento).\n* **Termos e Labels**: Termos financeiros mudam por segmento (ex: Honorários na advocacia; Vendas no varejo; Consultas na saúde).\n* **Precificação/Planos**: Garantir isolamento de planos por tipo de documento (CPF não vê planos corporativos CNPJ e vice-versa).\n* **Mapeamento de Alias**: Rota de agenda deve apontar internamente para appointments.\n\n#### 3. Práticas Recomendadas\n* **Não começar por testes visuais**: Focar em testar lógica pura das regras de negócio (funções utilitárias, hooks e controllers).\n* **Preservar produção**: Não alterar banco de dados, rotas ou a lógica principal além do necessário para tornar as funções testáveis (como transformá-las em funções puras)."
+  },
+  {
+    id: "proteus",
+    name: "Proteus",
+    url: "https://github.com/rafabd1/Proteus",
+    category: "Segurança / Agentes",
+    section: "SEGURANCA",
+    description: "Plugin para Claude Code/Codex e runtime local de pesquisa estruturada de vulnerabilidade contínua (🟢 Free)",
+    tags: ["seguranca", "agentes", "vulnerabilidades", "pentest", "claude-code"],
+    keywords: ["proteus", "rafabd1", "seguranca de codigo", "vulnerabilidades", "off-sec", "offensive research", "claude code", "codex", "plugin", "free"],
+    manual: "### Proteus - Manual de Pesquisa de Vulnerabilidades com IA\n\nProteus é um plugin de IA e CLI voltado para análise estruturada de vulnerabilidades em bases de código de forma contínua e privada.\n\n#### 1. Casos de Uso\n* **Modelagem de Invasores**: Auxilia o agente de IA a se comportar como um analista de segurança ofensiva.\n* **Identificação de Superfícies de Ataque**: Mapeamento de rotas expostas e pontos de entrada de dados suscetíveis a injeções.\n* **Validação de PoCs**: Automatização de testes locais para confirmar se vulnerabilidades apontadas são realmente exploráveis.\n\n#### 2. Requisitos e Execução\n* **Ambiente**: Requer Node.js 24+ por utilizar `node:sqlite` para persistência local.\n* **Configuração**: Pode ser adicionado como ferramenta local ou integrado diretamente ao Claude Code como plugin MCP."
+  },
+  {
+    id: "callmebot",
+    name: "CallMeBot",
+    url: "https://callmebot.com/blog/free-api-whatsapp-messages/",
+    category: "Dados / APIs",
+    section: "ESPECIALIZADOS",
+    description: "API de alta velocidade e gratuita para envio de notificações WhatsApp pessoal para o seu próprio telefone (🟢 Free)",
+    tags: ["api", "notificacoes", "whatsapp", "alertas", "comunicacao"],
+    keywords: ["callmebot", "whatsapp api", "notificacoes gratis", "alertas", "devops alerts", "mensagens", "free"],
+    manual: "### CallMeBot - Manual de Alertas e Notificações Rápidas\n\nCallMeBot é uma API gratuita simplificada para enviar mensagens de WhatsApp para o seu próprio número de celular.\n\n#### 1. Exemplo de Requisição HTTP (GET)\n```bash\ncurl -X GET \"https://api.callmebot.com/whatsapp.php?phone=[seu_telefone]&text=Deploy+realizado+com+sucesso!&apikey=[sua_chave]\"\n```\n\n#### 2. Regras de Utilização\n* **Uso Pessoal**: Excelente para notificar falhas em cron jobs, builds de CI/CD finalizados ou novos cadastros em waitlists de MVPs.\n* **Sem Limitação Comercial Invasiva**: O registro inicial é feito em 2 minutos interagindo com o bot de ativação do CallMeBot no WhatsApp para geração da API Key."
+  },
+  {
+    id: "socraticode",
+    name: "SocratiCode",
+    url: "https://github.com/giancarloerra/SocratiCode",
+    category: "IA / Agentes",
+    section: "IA",
+    description: "Servidor MCP local e open source para compreensão profunda de codebase com pesquisa semântica híbrida e grafos de dependências (🟢 Free)",
+    tags: ["ia", "agentes", "codebase", "mcp", "semantic-search"],
+    keywords: ["socraticode", "mcp server", "giancarloerra", "pesquisa semantica", "codebase understanding", "grafos de dependencias", "analise de impacto", "local", "privado", "free"],
+    manual: "### SocratiCode - Manual de Compreensão Profunda de Código\n\nSocratiCode é um MCP Server projetado para ser executado localmente, fornecendo contexto e entendimento aprimorado de repositórios complexos.\n\n#### 1. Recursos Principais\n* **Pesquisa Semântica Híbrida**: Combina busca por palavra-chave tradicional com vetores semânticos locais.\n* **Análise de Impacto de Símbolos**: Rastreia onde e como modificações em uma função ou classe impactarão outras partes do código.\n* **Grafos de Dependência**: Mapeia relacionamentos complexos entre arquivos e módulos do codebase de forma nativa."
+  },
+  {
+    id: "open-mock",
+    name: "Open Mock",
+    url: "https://open-mock.vercel.app",
+    category: "Mocking / APIs",
+    section: "ESPECIALIZADOS",
+    description: "Serviço e catálogo contendo 49 mockups e simuladores funcionais de integrações para apps populares (Slack, WhatsApp, etc.) (🟢 Free)",
+    tags: ["api", "mocking", "testes", "slack", "whatsapp", "email"],
+    keywords: ["open mock", "mocking", "api mock", "slack mock", "whatsapp mock", "tweet mock", "testes de api", "simulador", "free"],
+    manual: "### Open Mock - Manual de Testes com Mocks de APIs\n\nOpen Mock oferece simuladores prontos para acelerar o desenvolvimento de integrações sem depender de credenciais reais ou gerar custos de chamadas de API durante os testes de desenvolvimento.\n\n#### 1. Integrações Suportadas\n* **Comunicação**: Mocks para Slack, WhatsApp, Twitter/X, Discord e e-mails.\n* **Produtividade**: Mocking de notificações, logs e chamadas de webhooks.\n\n#### 2. Aplicação em Projetos da JAMESYSTEM\nUtilize os endpoints do Open Mock no arquivo de configuração do seu ambiente de staging/desenvolvimento (`.env.development`) para evitar limites de taxa (rate limiting) de serviços oficiais."
+  },
+  {
+    id: "understand-anything",
+    name: "Understand Anything",
+    url: "https://github.com/Egonex-AI/Understand-Anything",
+    category: "IA / Agentes",
+    section: "IA",
+    description: "Ferramenta CLI e plugin que converte codebases complexos em grafos de conhecimento interativos, clicáveis e questionáveis (🟢 Free)",
+    tags: ["ia", "codebase", "knowledge-graph", "claude-code", "cursor"],
+    keywords: ["understand anything", "egonex-ai", "grafo de conhecimento", "visualizacao de codigo", "dependencias de funcao", "claude code plugin", "cursor plugin", "free"],
+    manual: "### Understand Anything - Manual de Visualização de Codebase\n\nUnderstand Anything auxilia desenvolvedores e IAs a navegarem em codebases extensos visualizando o código como um grafo de conhecimento interativo.\n\n#### 1. Recursos em Destaque\n* **Clique & Navegue**: Explore funções e visualize suas dependências de chamada e chamadores em tempo real de forma gráfica.\n* **Perguntas Contextuais**: Converse com a base de código fazendo perguntas de alto nível como 'como funciona o fluxo de pagamentos'.\n* **Previsão de Impacto com /understand-diff**: Rode comandos comparativos para mapear possíveis pontos de quebra antes de aplicar alterações."
+  },
+  {
+    id: "claude-skills-collection",
+    name: "Claude Skills Collection",
+    url: "https://github.com/abubakarsiddik31/claude-skills-collection",
+    category: "IA / Agentes",
+    section: "IA",
+    description: "Coleção aberta de skills, instruções e prompts avançados otimizados para Claude e Claude Code (🟢 Free)",
+    tags: ["ia", "prompts", "skills", "claude-code", "claude"],
+    keywords: ["claude skills collection", "abubakarsiddik31", "prompts claude", "claude code skills", "instrucoes de agentes", "vibecoding", "free"],
+    manual: "### Claude Skills Collection - Guia de Prompts e Ativação de Skills\n\nRepositório contendo prompts estruturados e instruções pré-formatadas para serem consumidas por agentes da família Claude (incluindo o Claude Code).\n\n#### 1. Como Adotar\nCopie os arquivos de especificações de skills (`.md`) para o seu diretório local de customização de agentes (ex: `.agents/skills/`) ou insira os prompts diretamente nas instruções de sistema do seu agente para especializá-lo em tarefas como engenharia de contexto, refatorações avançadas ou auditorias."
   }
 ];
 
