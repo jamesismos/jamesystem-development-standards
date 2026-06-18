@@ -58,6 +58,43 @@ export default function Home() {
   const [selectedRef, setSelectedRef] = useState<Reference | null>(null);
   const [isReady, setIsReady] = useState(false);
 
+  // Manipulador para selecionar e focar nas intenções do usuário
+  const handleIntent = (type: string) => {
+    if (type === 'whatsapp') {
+      const target = references.find(r => r.id === 'callmebot');
+      if (target) {
+        setQuery('callmebot');
+        setActiveSection('ESPECIALIZADOS');
+        setActiveTag('api');
+        setSelectedRef(target);
+      }
+    } else if (type === 'amnesia') {
+      const target = references.find(r => r.id === 'trellis');
+      if (target) {
+        setQuery('trellis');
+        setActiveSection('IA');
+        setActiveTag('agentes');
+        setSelectedRef(target);
+      }
+    } else if (type === 'codebase') {
+      const target = references.find(r => r.id === 'understand-anything');
+      if (target) {
+        setQuery('understand');
+        setActiveSection('IA');
+        setActiveTag('agentes');
+        setSelectedRef(target);
+      }
+    } else if (type === 'testes') {
+      const target = references.find(r => r.id === 'testing-jest');
+      if (target) {
+        setQuery('jest');
+        setActiveSection('IA');
+        setActiveTag('agentes');
+        setSelectedRef(target);
+      }
+    }
+  };
+
   // Inicializa os filtros a partir dos parâmetros da URL após o componente ser montado no cliente
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);

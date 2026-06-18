@@ -2064,6 +2064,17 @@ export const references: Reference[] = [
     tags: ["ia", "prompts", "skills", "claude-code", "claude"],
     keywords: ["claude skills collection", "abubakarsiddik31", "prompts claude", "claude code skills", "instrucoes de agentes", "vibecoding", "free"],
     manual: "### Claude Skills Collection - Guia de Prompts e Ativação de Skills\n\nCatálogo contendo 204 skills estruturadas divididas em 13 categorias, facilitando a adoção de workflows avançados baseados em agentes no Claude Code.\n\n#### 1. Casos de Uso e Skills Comuns\n* **engineering/tdd**: Estrutura um loop disciplinado de TDD com fatiamento vertical e testes unitários prioritários.\n* **productivity/grill-me**: Um guia de entrevista socrática para alinhar as premissas e identificar inconsistências em planos de desenvolvimento antes de iniciar o código.\n* **productivity/caveman**: Reduz drasticamente as respostas da IA a termos curtos e técnicos, resultando em economia de até 60% de tokens de saída.\n* **productivity/handoff**: Consolida o contexto operacional da sessão em um bloco denso de leitura para agentes que continuarão a tarefa.\n\n#### 2. Como Ativar\nCopie a estrutura do arquivo `.md` de uma skill desejada para `.agents/skills/[nome-da-skill]/SKILL.md` na raiz do projeto para o Claude importá-la como instrução local automática."
+  },
+  {
+    id: "trellis",
+    name: "Trellis",
+    url: "https://github.com/mindfold-ai/trellis",
+    category: "IA / Agentes",
+    section: "IA",
+    description: "Harness de agentes open source de contexto persistente para Claude Code que elimina a amnésia de sessões (🟢 Free)",
+    tags: ["ia", "agentes", "persistência", "contexto", "claude-code"],
+    keywords: ["trellis", "mindfold-ai", "contexto persistente", "amnesia", "claude code", "harness", "framework", "desenvolvimento", "free"],
+    manual: "### Trellis - Manual de Contexto Persistente para Claude Code\n\nO Trellis é um harness de agentes open source que cria uma estrutura `.trellis/` no seu repositório local para armazenar demandas, normas, progresso e logs, evitando que o Claude Code reinicie o contexto do zero em cada nova sessão.\n\n#### 1. Estrutura do Diretório `.trellis` e Ciclos\n- **Fluxo Geral**: Planejar -> Implementar -> Validar -> Persistir a experiência de volta no projeto.\n- **Persistência**: Ao encerrar o ciclo, os aprendizados e o estado atual são documentados dentro do diretório, servindo de bootstrap automático na próxima execução.\n\n#### 2. Como Utilizar\n1. Instale o trellis no seu ambiente CLI do Claude Code.\n2. Inicialize o projeto executando:\n   ```bash\n   trellis init\n   ```\n3. Siga o fluxo estruturado para documentar as demandas e a especificação atual de trabalho antes de iniciar o desenvolvimento."
   }
 ];
 
