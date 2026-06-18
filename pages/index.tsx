@@ -140,6 +140,35 @@ export default function Home() {
         <p>Fonte oficial de ativacao de conhecimento</p>
       </header>
 
+      {/* Seção O que você quer fazer? / Assistente de Intenções */}
+      <div className="intents-section">
+        <h3 className="intents-title">
+          🎯 O que você quer fazer ou desenvolver hoje?
+        </h3>
+        <div className="intents-grid">
+          <div className="intent-card" onClick={() => handleIntent('whatsapp')}>
+            <span className="intent-card-icon">💬</span>
+            <h4>WhatsApp Grátis</h4>
+            <p>Enviar notificações para o seu celular sem custos com CallMeBot.</p>
+          </div>
+          <div className="intent-card" onClick={() => handleIntent('amnesia')}>
+            <span className="intent-card-icon">🧠</span>
+            <h4>IA Sem Amnésia</h4>
+            <p>Persistir contexto do Claude Code usando Trellis e Skills.</p>
+          </div>
+          <div className="intent-card" onClick={() => handleIntent('codebase')}>
+            <span className="intent-card-icon">🔍</span>
+            <h4>Compreender Codebase</h4>
+            <p>Mapear grafos de dependência e pesquisar AST com SocratiCode e UA.</p>
+          </div>
+          <div className="intent-card" onClick={() => handleIntent('testes')}>
+            <span className="intent-card-icon">🧪</span>
+            <h4>Testes no Next.js</h4>
+            <p>Configurar e rodar Jest para regras críticas no ERP CONTROLL.</p>
+          </div>
+        </div>
+      </div>
+
       <div className="search-bar">
         <input
           type="text"
