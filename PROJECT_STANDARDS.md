@@ -12,6 +12,20 @@ Todo planejamento e execução de tarefas ou projetos sob a governança da JAMES
 
 Esta divisão em 3 etapas com pushes incrementais garante rastreabilidade, commits organizados e clareza na evolução do projeto.
 
+## Estratégia: O Inverno dos Tokens
+
+O preço atual de inferência de IA (tokens) é artificialmente baixo, sustentado por capital de risco e investimentos ("efeito Netflix"). Não haverá subsídio eterno. O token *vai subir de preço*.
+
+Portanto, **estoque conhecimento e código enquanto está barato**.
+
+- Gere **boilerplates**, **integrações pre-made** e **frameworks próprios consolidados** para o dia a dia:
+  - Autenticação e Login
+  - Servidores HTTP e APIs
+  - Pipelines de CI/CD
+  - Observability (Tracing, Metrics, Logs)
+- O objetivo de ter uma infraestrutura consolidada e com boa especificação é permitir que, no futuro, a manutenção possa ser feita por **modelos de linguagem pequenos e baratos**.
+- Ter estrutura para usar modelos baratos em 2 anos será um diferencial massivo de custo e velocidade.
+
 ## Stack Padrao Web
 
 - Next.js

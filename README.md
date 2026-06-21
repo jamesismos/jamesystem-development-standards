@@ -2,7 +2,7 @@
 
 Este repositorio e a base organizacional da JAMESYSTEM para desenvolvimento de software assistido por IA.
 
-Ele nao existe para criar aplicacoes finais. Ele existe para manter padroes, memoria, governanca, templates, agentes especializados e processos reutilizaveis para todos os projetos da JAMESYSTEM.
+Ele nao existe para criar aplicacoes finais. **Este repositório é um professor, uma Wikipedia do James.** É um setup, um desktop, uma caixa de ferramentas com manual bruto e linguagem acessível. Ele existe para o James aprender, saber onde buscar respostas e para manter padroes, memoria, governanca, templates, agentes especializados e processos reutilizaveis para todos os projetos da JAMESYSTEM.
 
 ## Identidade
 
