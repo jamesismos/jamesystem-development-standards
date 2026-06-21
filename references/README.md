@@ -30,6 +30,7 @@ Referencias sao estudadas, avaliadas e transformadas em principios, dominios, pa
 
 ### Fundamentos e Principios
 - [foundations.md](foundations.md) - Projetos 10+ anos (Linux, Git, PostgreSQL, Docker, WordPress, Firefox, Python, VS Code)
+- [architecture.md](architecture.md) - Manual bruto de decisões estruturais intermediárias (Cache, Resiliência, Modelagem)
 
 ### APIs e Integracoes
 - [free-apis.md](free-apis.md) - Catalogo de APIs gratuitas com termos, limites e licencas
