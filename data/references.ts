@@ -2066,6 +2066,127 @@ export const references: Reference[] = [
     manual: "### Claude Skills Collection - Guia de Prompts e Ativação de Skills\n\nCatálogo contendo 204 skills estruturadas divididas em 13 categorias, facilitando a adoção de workflows avançados baseados em agentes no Claude Code.\n\n#### 1. Casos de Uso e Skills Comuns\n* **engineering/tdd**: Estrutura um loop disciplinado de TDD com fatiamento vertical e testes unitários prioritários.\n* **productivity/grill-me**: Um guia de entrevista socrática para alinhar as premissas e identificar inconsistências em planos de desenvolvimento antes de iniciar o código.\n* **productivity/caveman**: Reduz drasticamente as respostas da IA a termos curtos e técnicos, resultando em economia de até 60% de tokens de saída.\n* **productivity/handoff**: Consolida o contexto operacional da sessão em um bloco denso de leitura para agentes que continuarão a tarefa.\n\n#### 2. Como Ativar\nCopie a estrutura do arquivo `.md` de uma skill desejada para `.agents/skills/[nome-da-skill]/SKILL.md` na raiz do projeto para o Claude importá-la como instrução local automática."
   },
   {
+    id: "architecture-manual",
+    name: "Manual de Arquitetura Intermediária",
+    url: "file:///d:/ProjetosCode/jamesystem-development-standards/references/architecture.md",
+    category: "Arquitetura / Padrões",
+    section: "CORE",
+    description: "Manual bruto de decisões estruturais e pre-mades (Cache, Resiliência, Modelagem) projetados para o Inverno dos Tokens (🟢 Free)",
+    tags: ["arquitetura", "cache", "resiliência", "banco de dados", "inverno-dos-tokens"],
+    keywords: ["architecture", "cache", "redis", "cassandra", "mongodb", "circuit breaker", "resilience", "data modeling", "1m registros", "free"],
+    manual: "### Manual Bruto de Arquitetura Intermediária\n\nEste manual compila as decisões arquiteturais pre-mades da JAMESYSTEM para garantir velocidade e baixo custo de manutenção com modelos LLM.\n\n#### 1. Cache Layer\n- **Onde usar**: Em dados lidos 10x mais que escritos (Eventual Consistency).\n- **Evicção**: Sempre use TTL (Time To Live). Padrão mínimo de 5 minutos, máximo de 24h.\n\n#### 2. Resilience Patterns\n- **Circuit Breaker**: Protege o sistema contra falhas em cascata ao 'abrir' o circuito de chamadas para APIs externas instáveis.\n- **Retries + Jitter**: Nunca faça retry imediato ou fixo. Use backoff exponencial com ruído aleatório para evitar ataques de manada (Thundering Herd).\n\n#### 3. Data Modeling\n- **Cassandra**: Masterless, escalabilidade linear, perfeito para alta taxa de gravação sem JOINs (ex: Telemetria, Logs).\n- **MongoDB**: Ideal para estruturas hierárquicas mutáveis e catálogo de produtos.\n- **Ingestão Massiva (1M+)**: Use Batching, Bulk Loading nativo (`COPY`) ou Mensageria (Kafka/RabbitMQ). Nunca insira linha a linha."
+  },
+  {
+    id: "yt-dlp",
+    name: "yt-dlp",
+    url: "https://github.com/yt-dlp/yt-dlp",
+    category: "Utilitários / Mídia",
+    section: "OPEN-SOURCE",
+    description: "Downloader CLI avançado de mídia para baixar vídeos e áudios em alta qualidade de mais de 1.700 sites (🟢 Free)",
+    tags: ["mídia", "download", "cli", "vídeo", "áudio"],
+    keywords: ["yt-dlp", "youtube-dl", "downloader", "video downloader", "ffmpeg", "arquivamento", "offline", "free"],
+    manual: "### yt-dlp - Manual de Download de Mídia\n\nFerramenta de linha de comando baseada em Python para download de mídia de centenas de plataformas com manipulação avançada de formatos.\n\n#### 1. Como Instalar\nRequer Python 3.10+ e FFmpeg (para mesclar áudio e vídeo).\n```bash\npython3 -m pip install -U yt-dlp\n```\n\n#### 2. Casos de Uso Comuns\n- **Download em Máxima Qualidade**: Baixar o melhor vídeo e o melhor áudio disponíveis e combiná-los automaticamente (requer ffmpeg).\n  ```bash\n  yt-dlp -f \"bv+ba\" \"https://youtube.com/watch?v=EXEMPLO\"\n  ```\n- **Extração Apenas de Áudio**: Útil para arquivar podcasts ou músicas.\n  ```bash\n  yt-dlp -x --audio-format mp3 \"URL\"\n  ```"
+  },
+  {
+    id: "stirling-pdf",
+    name: "Stirling-PDF",
+    url: "https://github.com/Stirling-Tools/Stirling-PDF",
+    category: "Utilitários / Documentos",
+    section: "OPEN-SOURCE",
+    description: "Plataforma self-hosted avançada para manipulação offline de PDFs (OCR, merge, edição, conversão) sem vazar dados sensíveis (🟢 Free)",
+    tags: ["pdf", "ferramentas", "self-hosted", "documentos", "segurança"],
+    keywords: ["stirling", "pdf", "acrobat", "ilovepdf", "ocr", "tesseract", "merge", "split", "assinatura", "free"],
+    manual: "### Stirling-PDF - Manual de Manipulação de PDF Self-Hosted\n\nUma alternativa local e segura a ferramentas de PDF na nuvem, garantindo que documentos com dados sensíveis nunca saiam da sua rede.\n\n#### 1. Instalação via Docker\nA maneira mais segura e rápida de rodar localmente:\n```bash\ndocker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf\n```\n\n#### 2. Casos de Uso Práticos\n- **Pipelines Jurídicos e Contábeis**: Utilizado para assinar digitalmente, unir dezenas de comprovantes em um único dossiê e aplicar redação (tarja preta) em dados de clientes antes de enviar para terceiros.\n- **Digitalização Pesquisável**: Aplica OCR em lote usando o Tesseract em PDFs antigos escaneados como imagem, permitindo seleção de texto."
+  },
+  {
+    id: "homepage",
+    name: "Homepage",
+    url: "https://github.com/gethomepage/homepage",
+    category: "Infraestrutura / Dashboard",
+    section: "INFRAESTRUTURA",
+    description: "Dashboard estático hiper-responsivo e altamente personalizável para agregar o status de servidores e serviços homelab (🟢 Free)",
+    tags: ["dashboard", "homelab", "self-hosted", "monitoramento"],
+    keywords: ["homepage", "gethomepage", "dashboard", "homelab", "servidor", "status", "docker discovery", "free"],
+    manual: "### Homepage - Manual de Dashboard Unificado\n\nPainel frontal para agregar status em tempo real (CPU, RAM, Discos, APIs) de todos os serviços da sua infraestrutura.\n\n#### 1. Configuração e Auto-Discovery\nInstalação via Docker. O Homepage possui integração com a API do Docker, permitindo *auto-discovery* via labels nos seus containers, evitando configuração manual pesada.\n\n#### 2. Casos de Uso\n- **Painel Corporativo de Operações**: Agrega atalhos e status de saúde do ERP, painel de monitoramento do Grafana, interface de bancos de dados e Proxies em uma única tela inicial leve.\n- **Homelab Privado**: Central de mídia mostrando requisições do Pi-Hole, streams ativos no Plex e relatórios de downloads."
+  },
+  {
+    id: "localsend",
+    name: "LocalSend",
+    url: "https://github.com/localsend/localsend",
+    category: "Utilitários / Rede",
+    section: "OPEN-SOURCE",
+    description: "Aplicativo cross-platform para transferência offline, segura e veloz de arquivos na mesma rede local (alternativa multiplataforma ao AirDrop) (🟢 Free)",
+    tags: ["transferência", "arquivos", "rede-local", "p2p", "offline"],
+    keywords: ["localsend", "airdrop", "compartilhamento", "lan", "wi-fi", "offline", "zero-config", "segurança", "free"],
+    manual: "### LocalSend - Manual de Transferência LAN P2P\n\nFerramenta para enviar arquivos entre Windows, Mac, Linux, iOS e Android instantaneamente na mesma rede WiFi, sem necessidade de internet ou servidores.\n\n#### 1. Como Funciona\n- Utiliza **mDNS/Bonjour** para descobrir outros dispositivos na rede local com o app aberto automaticamente (Zero-config).\n- Transfere dados via protocolo HTTPS REST com criptografia ponta a ponta (TLS 1.2+).\n\n#### 2. Casos de Uso na JAMESYSTEM\n- **Ambiente de Escritório Isolado**: Transferência de bases de dados massivas, dumps SQL ou compilações de aplicativos pesados entre notebooks de desenvolvedores sem gargalar a internet externa do escritório."
+  },
+  {
+    id: "appflowy",
+    name: "AppFlowy",
+    url: "https://github.com/AppFlowy-IO/AppFlowy",
+    category: "Produtividade / Workspace",
+    section: "OPEN-SOURCE",
+    description: "Workspace colaborativo focado em soberania de dados, integrando IA local e bancos de dados — a principal alternativa open source ao Notion (🟢 Free)",
+    tags: ["workspace", "notas", "projetos", "self-hosted", "ia"],
+    keywords: ["appflowy", "notion", "workspace", "base de conhecimento", "wiki", "offline-first", "ollama", "free"],
+    manual: "### AppFlowy - Manual de Workspace Soberano\n\nPlataforma de anotações e bancos de dados rica em blocos, desenhada primariamente para funcionar *offline-first* e proteger a privacidade das ideias e documentos.\n\n#### 1. Arquitetura e IA Local\n- Construído com Rust (alta performance) e Flutter.\n- Pode ser conectado a LLMs rodando na própria máquina (via Ollama) para resumos e brainstorming dentro dos documentos sem enviar propriedades intelectuais para a nuvem.\n\n#### 2. Casos de Uso Corporativo\n- **Wiki de Arquitetura Interna**: Hospedar manuais de desenvolvimento, guias de onboard, schemas de banco de dados e playbooks de resposta a incidentes na intranet local da empresa usando o AppFlowy Cloud self-hosted via Docker."
+  },
+  {
+    id: "immich",
+    name: "immich",
+    url: "https://github.com/immich-app/immich",
+    category: "Mídia / IA",
+    section: "INFRAESTRUTURA",
+    description: "Plataforma completa de backup e gestão de fotos self-hosted com recursos de IA avançados de busca semântica, OCR e reconhecimento facial (🟢 Free)",
+    tags: ["fotos", "backup", "self-hosted", "ia", "machine-learning"],
+    keywords: ["immich", "google photos", "galeria", "nas", "reconhecimento facial", "busca semantica", "ocr", "free"],
+    manual: "### immich - Manual de Backup de Mídia Inteligente\n\nSolução de galeria em infraestrutura própria, que roda modelos de Machine Learning locais para indexar o seu acervo pessoal ou empresarial de imagens.\n\n#### 1. Capacidades de IA Integradas\n- **CLIP (Busca Semântica)**: Permite pesquisar em linguagem natural (ex: \"documentos em cima da mesa azul\").\n- **Facial Recognition**: Clusterização e agrupamento de indivíduos.\n\n#### 2. Aviso de Produção\n> [!WARNING]\n> O Immich está sob desenvolvimento extremamente rápido. Nunca o utilize como *única* fonte de backup. Implemente sempre a regra 3-2-1 (3 cópias, 2 mídias diferentes, 1 cópia off-site)."
+  },
+  {
+    id: "reactive-resume",
+    name: "Reactive-Resume",
+    url: "https://github.com/AmruthPillai/Reactive-Resume",
+    category: "Produtividade / Carreira",
+    section: "OPEN-SOURCE",
+    description: "Construtor de currículos gratuito e self-hostável com preview em tempo real e integração com IAs para assistência na escrita (🟢 Free)",
+    tags: ["currículo", "carreira", "construtor", "pdf", "ia"],
+    keywords: ["reactive-resume", "resume builder", "curriculo", "ats friendly", "pdf", "vagas", "free"],
+    manual: "### Reactive-Resume - Manual de Gestão de Perfis\n\nUma ferramenta baseada em React/Vite capaz de renderizar PDFs perfeitos no lado do cliente sem depender de infraestruturas pesadas.\n\n#### 1. IA Bring Your Own Key (BYOK)\nPermite integrar sua própria chave da OpenAI, Gemini ou Anthropic para que o sistema gere sugestões e melhore as frases do currículo diretamente no editor.\n\n#### 2. Casos de Uso JAMESYSTEM\n- Pode ser encapsulado/oferecido em módulos de RH para gerar fichas padronizadas de colaboradores em exportações PDF consistentes para apresentação de alocação (bodyshop) a clientes corporativos."
+  },
+  {
+    id: "whisper",
+    name: "Whisper",
+    url: "https://github.com/openai/whisper",
+    category: "IA / Modelos",
+    section: "IA",
+    description: "Modelo robusto de reconhecimento automático de fala (ASR) e tradução da OpenAI para transcrição offline em 99 idiomas (🟢 Free)",
+    tags: ["ia", "transcrição", "áudio", "machine-learning", "asr"],
+    keywords: ["whisper", "openai", "transcrição", "reconhecimento de voz", "legenda", "srt", "audio para texto", "offline", "free"],
+    manual: "### Whisper (OpenAI) - Manual de Transcrição Local\n\nModelo open-source Transformer de ponta a ponta, insensível a sotaques e ruídos de fundo, executável na própria máquina.\n\n#### 1. Instalação de Requisitos\nExige FFmpeg para decodificar o áudio, e Python + PyTorch.\n```bash\npip install -U openai-whisper\n```\n\n#### 2. Hierarquia de Modelos (Tokens vs Precisão)\nModelos pequenos (`tiny`, `base`) exigem pouca VRAM (~1GB) e rodam rápido em CPU, mas com menor precisão. O modelo `large-v3` atinge nível humano em transcrições, mas consome 10GB+ de VRAM.\n\n#### 3. Casos de Uso\n- Transcrever dezenas de horas de reuniões técnicas antigas para gerar documentação automatizada, sem pagar taxas de transição de nuvem por minuto."
+  },
+  {
+    id: "n8n",
+    name: "n8n",
+    url: "https://github.com/n8n-io/n8n",
+    category: "Operações / Automação",
+    section: "OPERACAO",
+    description: "Plataforma visual robusta de automação de workflows baseada em nós para integrar centenas de APIs e criar Agentes de IA (🟢 Free)",
+    tags: ["automação", "workflows", "no-code", "low-code", "integração"],
+    keywords: ["n8n", "zapier", "make", "workflows", "automacao", "langchain", "ia agents", "processos", "free"],
+    manual: "### n8n - Manual de Orquestração e Automação de Fluxos\n\nAlternativa self-hostável e *fair-code* ao Zapier, desenhada para cenários complexos onde código (JS/Python) precisa coexistir com nós visuais.\n\n#### 1. Casos de Uso Avançados\n- **Criação Rápida de Agentes IA**: Utiliza nós nativos baseados no LangChain para construir agentes autônomos equipados com *tools* (ex: acessar banco, buscar no Google) injetados diretamente no fluxo visual.\n- **Sincronização ERP**: Conectar Webhooks de plataformas de e-commerce ao banco PostgreSQL próprio para atualizar estoques instantaneamente sem depender de crons pesados.\n\n#### 2. Deploy em Produção\nUse a imagem Docker `docker.n8n.io/n8nio/n8n`. Para cargas altas de execução assíncrona, configure o *Queue-mode* utilizando workers distribuídos orquestrados via Redis/BullMQ."
+  },
+  {
+    id: "firecrawl",
+    name: "Firecrawl",
+    url: "https://github.com/mendableai/firecrawl",
+    category: "IA / Dados",
+    section: "DADOS",
+    description: "API e crawler open-source que converte URLs inteiras em Markdown ou JSON estruturado impecável para alimentar modelos de IA e RAGs (🟢 Free)",
+    tags: ["scraping", "crawler", "ia", "rag", "markdown"],
+    keywords: ["firecrawl", "mendable", "web scraping", "llm crawler", "markdown", "extracao de dados", "zod schema", "free"],
+    manual: "### Firecrawl - Manual de Ingestão de Dados para IA\n\nFerramenta especializada em resolver o problema do \"lixo de HTML\" ao ingerir páginas da web para o contexto de um LLM.\n\n#### 1. Capacidades\n- Converte DOM massivo em puro Markdown focado no conteúdo, eliminando menus, pop-ups e headers invisíveis.\n- Permite extração estruturada: você fornece um Zod Schema via código e a ferramenta devolve a página preenchida em um JSON tipado.\n- Integra via servidor MCP (Model Context Protocol) diretamente com ferramentas locais de desenvolvimento assistido.\n\n#### 2. Casos de Uso Práticos\n- **Monitoramento Competitivo**: Scrapeia automaticamente landing pages de concorrentes na web, converte em JSON estruturado com preços e atualiza o banco de dados interno diariamente."
+  },
+  {
     id: "trellis",
     name: "Trellis",
     url: "https://github.com/mindfold-ai/trellis",
@@ -2077,8 +2198,6 @@ export const references: Reference[] = [
     manual: "### Trellis - Manual de Contexto Persistente para Claude Code\n\nO Trellis é um harness de agentes open source que cria uma estrutura `.trellis/` no seu repositório local para armazenar demandas, normas, progresso e logs, evitando que o Claude Code reinicie o contexto do zero em cada nova sessão.\n\n#### 1. Estrutura do Diretório `.trellis` e Ciclos\n- **Fluxo Geral**: Planejar -> Implementar -> Validar -> Persistir a experiência de volta no projeto.\n- **Persistência**: Ao encerrar o ciclo, os aprendizados e o estado atual são documentados dentro do diretório, servindo de bootstrap automático na próxima execução.\n\n#### 2. Como Utilizar\n1. Instale o trellis no seu ambiente CLI do Claude Code.\n2. Inicialize o projeto executando:\n   ```bash\n   trellis init\n   ```\n3. Siga o fluxo estruturado para documentar as demandas e a especificação atual de trabalho antes de iniciar o desenvolvimento."
   }
 ];
-
-
 
 export const sections = [
   "CORE", "ERP", "MEMORIA", "UX", "IA", "INFRAESTRUTURA", "DADOS", "SEGURANCA", "SEO", "MIDIA", "OPEN-SOURCE", "ESPECIALIZADOS", "JAMESYSTEM", "JAMESTECH"
