@@ -2196,6 +2196,17 @@ export const references: Reference[] = [
     tags: ["ia", "agentes", "persistência", "contexto", "claude-code"],
     keywords: ["trellis", "mindfold-ai", "contexto persistente", "amnesia", "claude code", "harness", "framework", "desenvolvimento", "free"],
     manual: "### Trellis - Manual de Contexto Persistente para Claude Code\n\nO Trellis é um harness de agentes open source que cria uma estrutura `.trellis/` no seu repositório local para armazenar demandas, normas, progresso e logs, evitando que o Claude Code reinicie o contexto do zero em cada nova sessão.\n\n#### 1. Estrutura do Diretório `.trellis` e Ciclos\n- **Fluxo Geral**: Planejar -> Implementar -> Validar -> Persistir a experiência de volta no projeto.\n- **Persistência**: Ao encerrar o ciclo, os aprendizados e o estado atual são documentados dentro do diretório, servindo de bootstrap automático na próxima execução.\n\n#### 2. Como Utilizar\n1. Instale o trellis no seu ambiente CLI do Claude Code.\n2. Inicialize o projeto executando:\n   ```bash\n   trellis init\n   ```\n3. Siga o fluxo estruturado para documentar as demandas e a especificação atual de trabalho antes de iniciar o desenvolvimento."
+  },
+  {
+    id: "app-models",
+    name: "Modelos de Aplicativo (Tauri, Expo, Capacitor)",
+    url: "https://github.com/jamesismos/jamesystem-development-standards/blob/main/references/app-models.md",
+    category: "Arquitetura",
+    section: "CORE",
+    description: "Manual bruto de identidade arquitetural e padrões de segurança para apps Desktop (Tauri), Celular (Expo) e Híbridos (Capacitor) (🟢 Free)",
+    tags: ["arquitetura", "desktop", "mobile", "hibrido", "seguranca", "tauri", "expo", "capacitor"],
+    keywords: ["app-models", "tauri", "expo", "capacitor", "react native", "next.js", "seguranca", "pwa", "jwt", "tls pinning", "securestore", "keychain", "keystore", "csp", "ipc", "boilerplates"],
+    manual: "### Modelos de Aplicativo - Manual de Identidade e Segurança\n\nEste manual define a identidade de engenharia e os padrões mandatórios para aplicações desktop, celulares e híbridas da JAMESYSTEM.\n\n#### 1. Stacks Oficiais\n- **Desktop**: Tauri (Rust + Web Stack padrão Next.js/React/Tailwind).\n- **Celular (Mobile Nativo)**: React Native + Expo (TypeScript e Expo Router).\n- **Híbrido (PWA + Capacitor)**: Next.js PWA + Capacitor (Build Estático SSG).\n\n#### 2. Base de Segurança\n- **Criptografia em Repouso**: Utilização de chaves nativas do sistema (expo-secure-store no mobile, Keychain/Keyring no desktop).\n- **Criptografia em Trânsito**: TLS Pinning em canais financeiros ou sensíveis.\n- **Isolamento de IPC**: Bloqueio de APIs shell e scripts arbitrários no frontend do Tauri, executando operações por comandos em Rust.\n- **CSP (Content Security Policy)**: Diretiva rígida bloqueando unsafe-inline e delimitando conexões permitidas."
   }
 ];
 

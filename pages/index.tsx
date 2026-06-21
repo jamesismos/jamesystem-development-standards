@@ -92,6 +92,14 @@ export default function Home() {
         setActiveTag('agentes');
         setSelectedRef(target);
       }
+    } else if (type === 'app-models') {
+      const target = references.find(r => r.id === 'app-models');
+      if (target) {
+        setQuery('app-models');
+        setActiveSection('CORE');
+        setActiveTag('arquitetura');
+        setSelectedRef(target);
+      }
     }
   };
 
@@ -202,6 +210,11 @@ export default function Home() {
             <span className="intent-card-icon">🧪</span>
             <h4>Testes no Next.js</h4>
             <p>Configurar e rodar Jest para regras críticas no ERP CONTROLL.</p>
+          </div>
+          <div className="intent-card" onClick={() => handleIntent('app-models')}>
+            <span className="intent-card-icon">📱</span>
+            <h4>Modelos de App</h4>
+            <p>Escolher a stack oficial (Tauri, Expo, Capacitor) e guias de segurança.</p>
           </div>
         </div>
       </div>
