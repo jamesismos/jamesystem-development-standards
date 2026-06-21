@@ -31,6 +31,7 @@ Referencias sao estudadas, avaliadas e transformadas em principios, dominios, pa
 ### Fundamentos e Principios
 - [foundations.md](foundations.md) - Projetos 10+ anos (Linux, Git, PostgreSQL, Docker, WordPress, Firefox, Python, VS Code)
 - [architecture.md](architecture.md) - Manual bruto de decisões estruturais intermediárias (Cache, Resiliência, Modelagem)
+- [app-models.md](app-models.md) - Identidade de arquitetura de aplicativos (Desktop, Celular, Híbrido e Segurança)
 
 ### APIs e Integracoes
 - [free-apis.md](free-apis.md) - Catalogo de APIs gratuitas com termos, limites e licencas

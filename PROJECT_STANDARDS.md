@@ -389,6 +389,19 @@ Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll*
 - **Auditoria de Tweaks**: As otimizações aplicadas devem ser reversíveis e bem-documentadas. Evite otimizadores opacos que aplicam scripts sem detalhar quais chaves de registro estão sendo alteradas.
 
 
+## Modelos de Aplicativos e Identidade (App Models)
+
+Para maximizar a consistência, a segurança e a portabilidade dos produtos sob a governança da JAMESYSTEM, o desenvolvimento de novos aplicativos deve seguir os modelos oficiais:
+
+- **Desktop**: O padrão oficial é o **Tauri** (Rust + Web Stack da JAMESYSTEM). Ele elimina o overhead do Electron, oferecendo excelente performance, leveza e comunicação segura via IPC.
+- **Celular (Mobile Nativo)**: O padrão oficial é o **React Native + Expo** (TypeScript). Ele viabiliza o compartilhamento de tipos e lógica com a stack web, além de acesso direto a chaves de criptografia e biometria do dispositivo.
+- **Híbrido (PWA + Capacitor)**: O padrão oficial é o **Next.js PWA + Capacitor**. Recomendado para deploy multiplataforma imediato a partir de uma base web já existente.
+- **A Base de Segurança**: Qualquer que seja o modelo escolhido, é mandatório seguir práticas estritas de criptografia local em repouso (SecureStore/Keychain), tráfego seguro (TLS Pinning) e mitigação de vulnerabilidades (CSP, higienização de inputs e tratamento de tokens JWT/OAuth).
+
+Para obter as diretrizes detalhadas de arquitetura, implementação e comandos de inicialização (boilerplates), consulte o manual [app-models.md](references/app-models.md).
+
+
+
 
 
 
