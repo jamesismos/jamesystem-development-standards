@@ -388,6 +388,14 @@ Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll*
 - **Ponto de Restauração Obrigatório**: Como regra de segurança absoluta antes de aplicar qualquer tweak profundo de registro ou script de otimização automatizado (ex: optimizerDuck, Sophia Script), crie um Ponto de Restauração do Sistema (`systempropertiesprotection`). Isso garante a reversibilidade total e imediata caso serviços essenciais de rede, segurança ou autenticação do Windows sejam afetados.
 - **Auditoria de Tweaks**: As otimizações aplicadas devem ser reversíveis e bem-documentadas. Evite otimizadores opacos que aplicam scripts sem detalhar quais chaves de registro estão sendo alteradas.
 
+### 2. Preservação de Hardware (SSDs) e Telemetria de IA
+- **Prevenção de Desgaste por Ferramentas IA (Codex/Cursor)**: Assistentes de código e CLIs baseados em IA frequentemente realizam gravação ininterrupta e excessiva de logs de rastreamento (TRACE) em bancos de dados locais (ex: `logs_2.sqlite`), o que pode degradar rapidamente a vida útil e o limite físico de escrita de unidades SSD (um problema agravado pelo comportamento contínuo de fsync subjacente do SQLite).
+- **Remediação Direta via SQLite Trigger**: Para bloquear silenciosamente esse acúmulo de diagnóstico inútil sem quebrar o funcionamento do app (já que variáveis de ambiente como `RUST_LOG=warn` muitas vezes são ignoradas pelo pipeline do agente), injete um trigger de descarte diretamente no banco de logs problemático. Isso salva o hardware sem impactar os históricos de conversa do desenvolvedor, que residem em bases isoladas.
+  * *Comando Padrão de Remediação*:
+    ```bash
+    sqlite3 ~/.codex/logs_2.sqlite "CREATE TRIGGER IF NOT EXISTS block_log_inserts BEFORE INSERT ON logs BEGIN SELECT RAISE(IGNORE); END;"
+    ```
+
 
 ## Modelos de Aplicativos e Identidade (App Models)
 
