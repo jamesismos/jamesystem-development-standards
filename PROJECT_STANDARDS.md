@@ -389,12 +389,24 @@ Ao integrar sistemas fiscais brasileiros (NF-e, NFC-e, NFS-e) no **ERP Controll*
 - **Auditoria de Tweaks**: As otimizações aplicadas devem ser reversíveis e bem-documentadas. Evite otimizadores opacos que aplicam scripts sem detalhar quais chaves de registro estão sendo alteradas.
 
 ### 2. Preservação de Hardware (SSDs) e Telemetria de IA
-- **Prevenção de Desgaste por Ferramentas IA (Codex/Cursor)**: Assistentes de código e CLIs baseados em IA frequentemente realizam gravação ininterrupta e excessiva de logs de rastreamento (TRACE) em bancos de dados locais (ex: `logs_2.sqlite`), o que pode degradar rapidamente a vida útil e o limite físico de escrita de unidades SSD (um problema agravado pelo comportamento contínuo de fsync subjacente do SQLite).
-- **Remediação Direta via SQLite Trigger**: Para bloquear silenciosamente esse acúmulo de diagnóstico inútil sem quebrar o funcionamento do app (já que variáveis de ambiente como `RUST_LOG=warn` muitas vezes são ignoradas pelo pipeline do agente), injete um trigger de descarte diretamente no banco de logs problemático. Isso salva o hardware sem impactar os históricos de conversa do desenvolvedor, que residem em bases isoladas.
-  * *Comando Padrão de Remediação*:
-    ```bash
-    sqlite3 ~/.codex/logs_2.sqlite "CREATE TRIGGER IF NOT EXISTS block_log_inserts BEFORE INSERT ON logs BEGIN SELECT RAISE(IGNORE); END;"
-    ```
+- **Objetivo**: Evitar escrita local desnecessária causada por níveis de diagnóstico excessivos em ferramentas de IA, sem remover dados necessários para suporte, segurança, auditoria ou recuperação de sessões.
+- **Medir Antes de Intervir**: Tamanho absoluto de um arquivo não comprova desgaste anormal. Registre tamanho inicial, tamanho final e período de observação para identificar crescimento contínuo incompatível com o uso real. No Windows, use o exemplo abaixo com a ferramenta fechada ou em uso normal, sem alterar arquivos:
+  ```powershell
+  Get-ChildItem "$HOME\.codex", "$env:APPDATA\Cursor" -Recurse -File -ErrorAction SilentlyContinue |
+    Where-Object { $_.Name -match 'log|trace|sqlite|wal' } |
+    Sort-Object Length -Descending |
+    Select-Object -First 30 FullName, Length, LastWriteTime
+  ```
+- **Preferir Configuração Suportada**: Mantenha `trace` e `debug` desativados no uso cotidiano. No Codex CLI e app-server, `RUST_LOG` controla a verbosidade; use `error` ou `warn` e habilite níveis detalhados apenas durante diagnóstico com duração definida. No Cursor e em outras ferramentas, use primeiro as configurações documentadas de log, telemetria, retenção e limpeza da versão instalada.
+  ```powershell
+  $env:RUST_LOG = 'warn'
+  codex
+  ```
+- **Retenção e Limpeza**: Feche completamente a aplicação antes de arquivar ou excluir logs. Preserve uma amostra recente quando houver erro em investigação e automatize limpeza apenas de formatos documentados como descartáveis. Nunca apague arquivos de sessão, credenciais, configuração ou bancos cujo papel não tenha sido confirmado.
+- **Não Alterar Bancos Internos**: É proibido adicionar triggers, editar tabelas ou bloquear gravações diretamente em bancos SQLite internos do Codex, Cursor ou ferramentas equivalentes. Nomes como `logs_2.sqlite`, schemas e contratos de persistência são detalhes internos sujeitos a mudança; a alteração pode causar corrupção, perda de diagnóstico ou falha após atualização.
+- **Escalonamento**: Se a escrita continuar excessiva com log em `warn`/`error`, atualize a ferramenta, reproduza o problema por período curto, guarde métricas de crescimento e versão e abra um relatório no canal oficial do fornecedor. Uma mitigação externa temporária deve ser reversível, documentada e testada em cópia antes de uso.
+- **Quando Não Aplicar**: Não reduza logs obrigatórios de produção, trilhas de auditoria, eventos de segurança ou diagnósticos solicitados pelo suporte. A regra trata somente de telemetria local excessiva de ferramentas de desenvolvimento.
+- **Referência Oficial do Codex**: Consulte [Environment variables](https://developers.openai.com/codex/environment-variables) para os níveis aceitos por `RUST_LOG` e o comportamento documentado dos diagnósticos locais.
 
 
 ## Modelos de Aplicativos e Identidade (App Models)
@@ -407,8 +419,6 @@ Para maximizar a consistência, a segurança e a portabilidade dos produtos sob 
 - **A Base de Segurança**: Qualquer que seja o modelo escolhido, é mandatório seguir práticas estritas de criptografia local em repouso (SecureStore/Keychain), tráfego seguro (TLS Pinning) e mitigação de vulnerabilidades (CSP, higienização de inputs e tratamento de tokens JWT/OAuth).
 
 Para obter as diretrizes detalhadas de arquitetura, implementação e comandos de inicialização (boilerplates), consulte o manual [app-models.md](references/app-models.md).
-
-
 
 
 
