@@ -2207,6 +2207,28 @@ export const references: Reference[] = [
     tags: ["arquitetura", "desktop", "mobile", "hibrido", "seguranca", "tauri", "expo", "capacitor"],
     keywords: ["app-models", "tauri", "expo", "capacitor", "react native", "next.js", "seguranca", "pwa", "jwt", "tls pinning", "securestore", "keychain", "keystore", "csp", "ipc", "boilerplates"],
     manual: "### Modelos de Aplicativo - Manual de Identidade e Segurança\n\nEste manual define a identidade de engenharia e os padrões mandatórios para aplicações desktop, celulares e híbridas da JAMESYSTEM.\n\n#### 1. Stacks Oficiais\n- **Desktop**: Tauri (Rust + Web Stack padrão Next.js/React/Tailwind).\n- **Celular (Mobile Nativo)**: React Native + Expo (TypeScript e Expo Router).\n- **Híbrido (PWA + Capacitor)**: Next.js PWA + Capacitor (Build Estático SSG).\n\n#### 2. Base de Segurança\n- **Criptografia em Repouso**: Utilização de chaves nativas do sistema (expo-secure-store no mobile, Keychain/Keyring no desktop).\n- **Criptografia em Trânsito**: TLS Pinning em canais financeiros ou sensíveis.\n- **Isolamento de IPC**: Bloqueio de APIs shell e scripts arbitrários no frontend do Tauri, executando operações por comandos em Rust.\n- **CSP (Content Security Policy)**: Diretiva rígida bloqueando unsafe-inline e delimitando conexões permitidas."
+  },
+  {
+    id: "librepods",
+    name: "LibrePods",
+    url: "https://github.com/kavishdevar/librepods",
+    category: "Engenharia Reversa",
+    section: "OPEN-SOURCE",
+    description: "Implementação de código aberto do protocolo proprietário dos AirPods da Apple, permitindo recursos nativos (controle de ruído, bateria, gestos) em Linux e Android (🟢 Free)",
+    tags: ["bluetooth", "airpods", "apple", "linux", "android", "reverse-engineering", "hardware"],
+    keywords: ["librepods", "airpods", "apple", "linux", "android", "bluetooth", "noise cancellation", "ear detection"],
+    manual: "### LibrePods - Manual de Suporte a Hardware Apple\n\nLibrePods permite utilizar funcionalidades restritas do ecossistema Apple em plataformas abertas como Linux e Android.\n\n#### 1. Capacidades Principais\n- **Controle Total**: Alternância de modos de ruído, detecção de ouvido, status preciso de bateria.\n- **Recursos Avançados**: Head gestures e conversational awareness funcionais em Android e Linux.\n\n#### 2. Casos de Uso Práticos\n- **Ambientes Híbridos**: Desenvolvedores que utilizam estações de trabalho Linux mas possuem periféricos Apple (AirPods) podem obter a mesma experiência (ou superior) de integração de hardware que teriam no macOS."
+  },
+  {
+    id: "pixelrag",
+    name: "PixelRAG",
+    url: "https://github.com/StarTrail-org/PixelRAG",
+    category: "IA / RAG Visual",
+    section: "IA",
+    description: "Motor de busca visual e RAG que converte documentos e páginas web em screenshots (preservando tabelas e layouts) para indexação multimodal, com suporte nativo ao Claude Code (🟢 Free)",
+    tags: ["rag", "ia", "multimodal", "claude-code", "scraping", "visao"],
+    keywords: ["pixelrag", "rag", "screenshot", "claude code", "plugin", "pixelbrowse", "visual search", "web scraping", "multimodal", "vision"],
+    manual: "### PixelRAG - Manual de RAG Visual\n\nAo invés de sofrer com o parsing de HTML que quebra tabelas e layouts, o PixelRAG tira \"fotos\" das páginas (screenshots) e usa LLMs multimodais para ler os dados diretamente da imagem.\n\n#### 1. Principais Recursos\n- **RAG Visual**: Extrai informações preservando estruturas que o texto puro joga fora (gráficos, tabelas densas, infográficos).\n- **Plugin para Claude Code**: O skill `pixelbrowse` ensina o Claude a \"olhar\" para páginas web convertidas em screenshots via CLI (`pixelshot`), permitindo ao modelo raciocinar sobre a interface.\n\n#### 2. Como usar com Agentes\n- Instale a CLI (`uv tool install pixelrag`) e adicione o plugin do marketplace: `claude plugin marketplace add StarTrail-org/PixelRAG` -> `claude plugin install pixelbrowse@pixelrag-plugins`.\n- O agente passa a entender a semântica visual do que está renderizado na tela."
   }
 ];
 
