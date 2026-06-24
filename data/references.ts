@@ -2229,6 +2229,105 @@ export const references: Reference[] = [
     tags: ["rag", "ia", "multimodal", "claude-code", "scraping", "visao"],
     keywords: ["pixelrag", "rag", "screenshot", "claude code", "plugin", "pixelbrowse", "visual search", "web scraping", "multimodal", "vision"],
     manual: "### PixelRAG - Manual de RAG Visual\n\nAo invés de sofrer com o parsing de HTML que quebra tabelas e layouts, o PixelRAG tira \"fotos\" das páginas (screenshots) e usa LLMs multimodais para ler os dados diretamente da imagem.\n\n#### 1. Principais Recursos\n- **RAG Visual**: Extrai informações preservando estruturas que o texto puro joga fora (gráficos, tabelas densas, infográficos).\n- **Plugin para Claude Code**: O skill `pixelbrowse` ensina o Claude a \"olhar\" para páginas web convertidas em screenshots via CLI (`pixelshot`), permitindo ao modelo raciocinar sobre a interface.\n\n#### 2. Como usar com Agentes\n- Instale a CLI (`uv tool install pixelrag`) e adicione o plugin do marketplace: `claude plugin marketplace add StarTrail-org/PixelRAG` -> `claude plugin install pixelbrowse@pixelrag-plugins`.\n- O agente passa a entender a semântica visual do que está renderizado na tela."
+  },
+  {
+    id: "adobe-downloader",
+    name: "Adobe-Downloader",
+    url: "https://github.com/X1a0He/Adobe-Downloader",
+    category: "Ferramentas / Utilitários",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta para macOS (Swift) voltada ao download e instalação independente de pacotes oficiais de aplicativos da Adobe.",
+    tags: ["macos", "adobe", "swift", "downloader", "ferramentas"],
+    keywords: ["adobe", "mac", "download", "install", "creative cloud bypass"],
+    manual: "### Adobe-Downloader\n\nUtilitário prático para usuários de macOS que precisam baixar versões específicas dos produtos da Adobe ou encontram problemas de instalação no gerenciador oficial (Creative Cloud)."
+  },
+  {
+    id: "arcdlp",
+    name: "arcdlp",
+    url: "https://github.com/archisvaze/arcdlp",
+    category: "Ferramentas / Mídia",
+    section: "OPEN-SOURCE",
+    description: "GUI multiplataforma em Electron focada em privacidade, utilizando yt-dlp para downloads de áudio e vídeo em alta qualidade.",
+    tags: ["yt-dlp", "electron", "video", "youtube", "privacidade"],
+    keywords: ["arcdlp", "yt-dlp", "gui", "download", "youtube", "vimeo", "soundcloud"],
+    manual: "### arcdlp\n\nAplicativo local para baixar vídeos com foco em privacidade. Por rodar localmente (sem telemetria via nuvem) e utilizar a engine do `yt-dlp`, garante velocidade, seleção nativa de formato e proteção contra os anúncios de sites conversores de terceiros."
+  },
+  {
+    id: "clean-architecture-dotnet",
+    name: "CleanArchitecture (Jason Taylor)",
+    url: "https://github.com/jasontaylordev/CleanArchitecture",
+    category: "Arquitetura",
+    section: "CORE",
+    description: "Template / Boilerplate para desenvolvimento robusto e escalável em .NET (C#) aplicando os princípios da Clean Architecture.",
+    tags: ["c#", ".net", "clean-architecture", "asp.net-core", "entity-framework"],
+    keywords: ["clean architecture", "dotnet", "csharp", "template", "backend", "api"],
+    manual: "### Clean Architecture Template (.NET)\n\nTemplate inicial ideal para grandes sistemas corporativos. Facilita o setup do projeto garantindo a separação rígida de camadas (Domain, Application, Infrastructure, WebUI) e integração nativa com injeção de dependências e Entity Framework Core."
+  },
+  {
+    id: "profile-readme-generator",
+    name: "Profile Readme Generator",
+    url: "https://github.com/maurodesouza/profile-readme-generator",
+    category: "Ferramentas / Web",
+    section: "OPEN-SOURCE",
+    description: "Gerador visual para construir arquivos README.md atrativos para perfis do GitHub, incluindo ícones e estatísticas.",
+    tags: ["github", "readme", "generator", "typescript", "portfolio"],
+    keywords: ["readme", "github profile", "stats", "skills", "gerador"],
+    manual: "### Profile Readme Generator\n\nFerramenta web (feita em TypeScript) para desenvolvedores criarem READMEs altamente visuais sem precisar decorar sintaxes difíceis de shields.io ou formatações Markdown complexas."
+  },
+  {
+    id: "joypad-os",
+    name: "Joypad OS (USBRetro)",
+    url: "https://github.com/joypad-ai/joypad-os",
+    category: "Hardware / Retrogaming",
+    section: "OPEN-SOURCE",
+    description: "Firmware universal (C/C++) para adaptadores microcontrolados que conectam gamepads modernos a consoles retrô e vice-versa.",
+    tags: ["hardware", "firmware", "retro", "gamepad", "rp2040", "esp32"],
+    keywords: ["joypad", "usb", "retro", "adaptador", "controle", "bluetooth"],
+    manual: "### Joypad OS\n\nIdeal para o cenário *maker* e entusiastas. Permite que hardwares de baixo custo (RP2040, ESP32) atuem como adaptadores universais (ex: utilizar um controle de PS4 num Nintendo 64) via manipulação de sinais de timing (PIO) muito precisos."
+  },
+  {
+    id: "pytube-downloader",
+    name: "pytube-downloader",
+    url: "https://github.com/thisal-d/pytube-downloader",
+    category: "Ferramentas / Mídia",
+    section: "OPEN-SOURCE",
+    description: "Aplicativo desktop em Python (GUI amigável) para download de vídeos isolados ou playlists inteiras do YouTube.",
+    tags: ["python", "youtube", "pytube", "downloader", "gui"],
+    keywords: ["pytube", "youtube", "download", "playlist", "python gui"],
+    manual: "### pytube-downloader\n\nVoltado à conveniência e usabilidade. Perfeito para casos de uso como estudantes que precisam salvar em lote playlists inteiras de cursos do YouTube para assistir offline sem precisar lidar com o terminal."
+  },
+  {
+    id: "design-md",
+    name: "design.md (Google Labs)",
+    url: "https://github.com/google-labs-code/design.md",
+    category: "IA / Design",
+    section: "IA",
+    description: "Especificação oficial para ensinar sistemas de design visual (tokens, regras, contrastes) a ferramentas e agentes de IA.",
+    tags: ["ia", "design", "design-system", "claude-code", "cursor", "yaml", "markdown"],
+    keywords: ["design.md", "google labs", "tokens", "wcag", "agentes ia", "ui", "ux"],
+    manual: "### design.md\n\nUm formato revolucionário criado pela Google Labs que serve como \"contrato universal\" entre equipes de Design e IAs. Ele combina YAML (hex, fontes) e Markdown (o motivo e onde aplicar), garantindo que agentes como Cursor ou Claude Code gerem código visual 100% aderente ao guia da marca e com acessibilidade (WCAG AA)."
+  },
+  {
+    id: "gmail-infinity",
+    name: "Gmail-infinity (ShadowHackrs)",
+    url: "https://github.com/ShadowHackrs/gmail-account-creator",
+    category: "Automação / Testes",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta em Python e Playwright focada na criação automatizada e furtiva de contas do Gmail com suporte a bypass antibot.",
+    tags: ["python", "playwright", "automacao", "bot", "scraping", "gmail"],
+    keywords: ["gmail", "account creator", "bot", "cloakbrowser", "proxy", "captcha bypass"],
+    manual: "### Gmail-infinity\n\n*(Também conhecido como gmail-account-creator)*. Ferramenta de automação agressiva com CloakBrowser e APIs para resolver CAPTCHA e SMS. Útil para equipes de infraestrutura/QA (Red Teaming) que necessitam simular geração de tráfego, cadastros em massa ou testes de stress em larga escala."
+  },
+  {
+    id: "spotiflac",
+    name: "SpotiFLAC",
+    url: "https://github.com/spotbye/SpotiFLAC",
+    category: "Ferramentas / Mídia",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta para download de arquivos de áudio em altíssima qualidade (Lossless/FLAC) baseada em links de playlists do Spotify.",
+    tags: ["spotify", "flac", "audio", "lossless", "downloader", "musica"],
+    keywords: ["spotiflac", "spotify", "flac", "download", "lossless", "alta fidelidade"],
+    manual: "### SpotiFLAC\n\nFerramenta ponte voltada para audiófilos: embora utilize a organização do usuário através das URLs do Spotify, obtém silenciosamente as faixas nativas sem compressão de outras fontes de streaming compatíveis, fornecendo arquivos ideais para hardwares de alta fidelidade de som."
   }
 ];
 
