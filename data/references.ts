@@ -2438,6 +2438,28 @@ export const references: Reference[] = [
     tags: ["fitness", "dataset", "academia", "gym", "json", "json-dataset"],
     keywords: ["exercises-dataset", "fitness", "academia", "personal trainer", "exercicios", "gif"],
     manual: "### Exercises Dataset\n\nDataset extremamente rico contendo 1.324 exercícios físicos estruturados em JSON, cobrindo grupo muscular, equipamentos necessários, thumbnails e GIFs animados do movimento, além de instruções de execução traduzidas para diversos idiomas (incluindo Espanhol e Italiano).\n\n*Aviso de Licença e Uso Comercial:* O repositório é licenciado apenas para fins **educacionais e de pesquisa não-comerciais**. Os direitos de imagem pertencem ao ExerciseDB (AscendAPI). Caso decida criar um aplicativo comercial no futuro (por exemplo, um app pago de dose única para Personal Trainers), você precisará substituir as mídias proprietárias/imagens ou adquirir uma licença comercial oficial direto com a detentora dos dados (AscendAPI)."
+  },
+  {
+    id: "restudy",
+    name: "Restudy",
+    url: "https://restudy.com.br/",
+    category: "Ferramentas / Produtividade",
+    section: "OPEN-SOURCE",
+    description: "Plataforma web de estudos que combina Inteligência Artificial para gerar Quizzes e Flashcards de repetição espaçada, além de Pomodoro e gamificação.",
+    tags: ["estudos", "ia", "flashcards", "pomodoro", "quiz", "gamificacao"],
+    keywords: ["restudy", "estudos", "enem", "vestibular", "flashcards ia", "quiz pdf", "pomodoro"],
+    manual: "### Restudy\n\nUma plataforma de estudos brasileira baseada em inteligência artificial. Permite converter materiais em PDF ou texto em quizzes interativos e flashcards com sistema de repetição espaçada (SRS). Também inclui relógio Pomodoro integrado, gerenciamento de calendário de estudos, acompanhamento de progresso e elementos de gamificação para manter o foco acadêmico."
+  },
+  {
+    id: "seanime",
+    name: "Seanime",
+    url: "https://github.com/5rahim/seanime",
+    category: "Sistemas / Streaming",
+    section: "OPEN-SOURCE",
+    description: "Media server e aplicativo desktop multiplataforma para gerenciar bibliotecas locais de animes, streaming e leitura de mangás com integração com AniList.",
+    tags: ["media-server", "anime", "manga", "desktop", "tauri", "torrent"],
+    keywords: ["seanime", "anilist", "streaming", "manga reader", "torrent integration", "anime4k", "qbittorrent"],
+    manual: "### Seanime\n\nUm poderoso media server e client desktop cross-platform (Windows, Linux, macOS) para entusiastas de animes e mangás. Integra-se nativamente com a API do AniList para gerenciar listas pessoais de progresso. Possui player de vídeo embutido de altíssima qualidade (com suporte a legendas avançadas SSA/ASS, upscaling via Anime4K e tradução automática) e sistema de busca e download de torrents integrado (qBittorrent, Real-Debrid, Torbox)."
   }
 ];
 
