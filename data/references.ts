@@ -2328,6 +2328,17 @@ export const references: Reference[] = [
     tags: ["spotify", "flac", "audio", "lossless", "downloader", "musica"],
     keywords: ["spotiflac", "spotify", "flac", "download", "lossless", "alta fidelidade"],
     manual: "### SpotiFLAC\n\nFerramenta ponte voltada para audiófilos: embora utilize a organização do usuário através das URLs do Spotify, obtém silenciosamente as faixas nativas sem compressão de outras fontes de streaming compatíveis, fornecendo arquivos ideais para hardwares de alta fidelidade de som."
+  },
+  {
+    id: "whatsapp-api",
+    name: "whatsapp-api (Felipe Douglas)",
+    url: "https://github.com/felipeDS91/whatsapp-api",
+    category: "Mensageria / Automação",
+    section: "OPEN-SOURCE",
+    description: "API REST em Node.js (TypeScript) para envio automatizado de mensagens via WhatsApp utilizando whatsapp-web.js e arquitetura de filas.",
+    tags: ["whatsapp", "api", "node.js", "typescript", "express", "typeorm"],
+    keywords: ["whatsapp api", "bot", "whatsapp-web.js", "mensageria", "fila", "felipe douglas"],
+    manual: "### whatsapp-api\n\nUma implementação de back-end completa e educacional que expõe o envio de mensagens do WhatsApp via API REST. O projeto destaca-se por separar o processo de recebimento de requisições web do worker que despacha as mensagens na fila, garantindo maior estabilidade.\n\n*Nota de Segurança: O uso de bibliotecas de injeção no WhatsApp Web (como o `whatsapp-web.js`) viola os Termos de Serviço da plataforma. É estritamente recomendado apenas para estudos arquiteturais ou projetos experimentais internos devido ao alto risco de banimento permanente do número.*"
   }
 ];
 
