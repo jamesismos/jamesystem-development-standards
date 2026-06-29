@@ -2339,6 +2339,17 @@ export const references: Reference[] = [
     tags: ["whatsapp", "api", "node.js", "typescript", "express", "typeorm"],
     keywords: ["whatsapp api", "bot", "whatsapp-web.js", "mensageria", "fila", "felipe douglas"],
     manual: "### whatsapp-api\n\nUma implementação de back-end completa e educacional que expõe o envio de mensagens do WhatsApp via API REST. O projeto destaca-se por separar o processo de recebimento de requisições web do worker que despacha as mensagens na fila, garantindo maior estabilidade.\n\n*Nota de Segurança: O uso de bibliotecas de injeção no WhatsApp Web (como o `whatsapp-web.js`) viola os Termos de Serviço da plataforma. É estritamente recomendado apenas para estudos arquiteturais ou projetos experimentais internos devido ao alto risco de banimento permanente do número.*"
+  },
+  {
+    id: "altstore",
+    name: "AltStore",
+    url: "https://github.com/altstoreio/AltStore",
+    category: "Sistemas / iOS",
+    section: "OPEN-SOURCE",
+    description: "Uma App Store alternativa para dispositivos iOS não desbloqueados (non-jailbroken) que permite o sideloading de aplicativos (.ipa).",
+    tags: ["ios", "app-store", "sideloading", "swift", "apple"],
+    keywords: ["altstore", "ios", "ipa", "sideload", "jailbreak", "altserver"],
+    manual: "### AltStore\n\nUma solução engenhosa para instalar aplicativos (como emuladores) no iPhone/iPad sem precisar de jailbreak. O AltStore assina os arquivos `.ipa` usando o seu próprio Apple ID gratuito e se comunica com um servidor desktop (AltServer) via Wi-Fi para instalar e renovar automaticamente os certificados dos aplicativos em segundo plano, evitando que eles expirem após 7 dias."
   }
 ];
 
