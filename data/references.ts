@@ -2427,6 +2427,17 @@ export const references: Reference[] = [
     tags: ["alpr", "anpr", "placas", "visao computacional", "ai"],
     keywords: ["fast-alpr", "reconhecimento", "placa", "deep learning", "edge computing", "onnx"],
     manual: "### fast-alpr\n\nFramework extremamente versátil para aplicações de visão computacional (deep learning) que precisam detectar e ler placas de veículos em variados formatos (Latino, Asiático). Projetado para alta performance em CPUs, GPUs ou processamento na ponta (Edge Computing / Raspberry Pi)."
+  },
+  {
+    id: "exercises-dataset",
+    name: "Exercises Dataset",
+    url: "https://github.com/hasaneyldrm/exercises-dataset",
+    category: "Inteligência Artificial / Mídia",
+    section: "OPEN-SOURCE",
+    description: "Dataset abrangente com 1.324 exercícios físicos contendo animações (GIFs), thumbnails, grupos musculares e instruções multilíngues.",
+    tags: ["fitness", "dataset", "academia", "gym", "json", "json-dataset"],
+    keywords: ["exercises-dataset", "fitness", "academia", "personal trainer", "exercicios", "gif"],
+    manual: "### Exercises Dataset\n\nDataset extremamente rico contendo 1.324 exercícios físicos estruturados em JSON, cobrindo grupo muscular, equipamentos necessários, thumbnails e GIFs animados do movimento, além de instruções de execução traduzidas para diversos idiomas (incluindo Espanhol e Italiano).\n\n*Aviso de Licença e Uso Comercial:* O repositório é licenciado apenas para fins **educacionais e de pesquisa não-comerciais**. Os direitos de imagem pertencem ao ExerciseDB (AscendAPI). Caso decida criar um aplicativo comercial no futuro (por exemplo, um app pago de dose única para Personal Trainers), você precisará substituir as mídias proprietárias/imagens ou adquirir uma licença comercial oficial direto com a detentora dos dados (AscendAPI)."
   }
 ];
 
