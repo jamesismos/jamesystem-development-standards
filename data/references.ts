@@ -2350,6 +2350,83 @@ export const references: Reference[] = [
     tags: ["ios", "app-store", "sideloading", "swift", "apple"],
     keywords: ["altstore", "ios", "ipa", "sideload", "jailbreak", "altserver"],
     manual: "### AltStore\n\nUma solução engenhosa para instalar aplicativos (como emuladores) no iPhone/iPad sem precisar de jailbreak. O AltStore assina os arquivos `.ipa` usando o seu próprio Apple ID gratuito e se comunica com um servidor desktop (AltServer) via Wi-Fi para instalar e renovar automaticamente os certificados dos aplicativos em segundo plano, evitando que eles expirem após 7 dias."
+  },
+  {
+    id: "face-recognition-sdk",
+    name: "Open-Source-Face-Recognition-SDK",
+    url: "https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK",
+    category: "Inteligência Artificial / Biometria",
+    section: "OPEN-SOURCE",
+    description: "SDK open-source para reconhecimento facial e processamento on-premise (C/C++, Python) para Windows e Linux.",
+    tags: ["biometria", "reconhecimento facial", "ai", "sdk", "c++", "python"],
+    keywords: ["face recognition", "biometria", "landmarks", "offline", "deep learning", "on-premise"],
+    manual: "### Open-Source Face Recognition SDK\n\nSDK voltado para reconhecimento de imagens sem dependência de nuvem. Permite que empresas construam soluções como catracas de acesso ou registro de ponto rodando de forma 100% offline via 'template matching', extraindo características faciais sem comprometer a privacidade enviando os dados para fora do servidor interno."
+  },
+  {
+    id: "sparkle",
+    name: "Sparkle",
+    url: "https://github.com/thedogecraft/sparkle",
+    category: "Ferramentas / Utilitários",
+    section: "OPEN-SOURCE",
+    description: "Utilitário de otimização (debloating) e gerenciamento de rede (DNS) via interface gráfica nativa no Windows.",
+    tags: ["windows", "otimizacao", "dns", "debloat", "gui"],
+    keywords: ["sparkle", "limpeza", "dns", "debloat", "windows optimization"],
+    manual: "### Sparkle\n\nAplicativo focado no usuário final do Windows. Traz os clássicos comandos do terminal (sfc, chkdsk, cleanmgr) para uma interface amigável e centralizada. Um grande destaque é o gerenciador visual de DNS, facilitando a troca entre Cloudflare, Google e OpenDNS sem navegar por menus obscuros do Windows."
+  },
+  {
+    id: "claude-bug-bounty",
+    name: "claude-bug-bounty",
+    url: "https://github.com/shuvonsec/claude-bug-bounty",
+    category: "Segurança / Hacking",
+    section: "OPEN-SOURCE",
+    description: "Conjunto de automações baseadas no 'Claude Code' voltadas para a descoberta de vulnerabilidades (Bug Bounty).",
+    tags: ["bug bounty", "seguranca", "claude code", "ai", "red team", "linux"],
+    keywords: ["bug bounty", "claude code", "hacking", "vulnerabilidades", "recon", "red team"],
+    manual: "### claude-bug-bounty\n\nTransforma o Claude Code em um assistente autônomo para segurança ofensiva. Ele utiliza habilidades customizadas (skills) e prompts treinados em centenas de relatórios reais (HackerOne) para automatizar fluxos de reconhecimento e descoberta de falhas lógicas através do terminal."
+  },
+  {
+    id: "skillkit",
+    name: "skillkit",
+    url: "https://github.com/rohitg00/skillkit",
+    category: "Ferramentas / IA",
+    section: "OPEN-SOURCE",
+    description: "Middleware (Node.js) que atua como um sistema de skills portátil, padronizando ferramentas customizadas para dezenas de IAs diferentes.",
+    tags: ["skillkit", "ai", "agents", "middleware", "node.js"],
+    keywords: ["skillkit", "claude", "cursor", "copilot", "skills", "portabilidade"],
+    manual: "### skillkit\n\nExcelente solução para padronização de equipes (Node.js). Permite escrever scripts/habilidades que são traduzidos e funcionam instantaneamente em mais de 30 IA Agents (como Cursor, Copilot ou ferramentas CLI), resolvendo o problema de fragmentação de ferramentas entre desenvolvedores."
+  },
+  {
+    id: "go-whatsapp-web-multidevice",
+    name: "go-whatsapp-web-multidevice",
+    url: "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+    category: "Mensageria / Automação",
+    section: "OPEN-SOURCE",
+    description: "API RESTful leve em Golang para interação com o WhatsApp (arquitetura Multidispositivo).",
+    tags: ["whatsapp", "golang", "api", "bot", "docker"],
+    keywords: ["whatsapp", "go", "multidevice", "api rest", "stickers", "webhooks"],
+    manual: "### go-whatsapp-web-multidevice\n\nAlternativa aos projetos em Node.js. Essa API feita em Golang tem a vantagem de consumir muito pouca memória (RAM). Inclui suporte a webhooks assíncronos e até ferramentas embutidas de conversão de imagens para figurinhas (stickers) nativamente."
+  },
+  {
+    id: "scrcpy-gui",
+    name: "scrcpy-gui (Tauri)",
+    url: "https://github.com/kil0bit-kb/scrcpy-gui",
+    category: "Ferramentas / Utilitários",
+    section: "OPEN-SOURCE",
+    description: "GUI profissional em Tauri/React para o scrcpy, facilitando o espelhamento avançado de telas Android.",
+    tags: ["scrcpy", "tauri", "react", "android", "gui"],
+    keywords: ["scrcpy-gui", "espelhamento", "android", "tauri", "camera", "webcam"],
+    manual: "### scrcpy-gui\n\nSubstitui a linha de comando pura da excelente ferramenta `scrcpy` por uma interface de altíssima qualidade (Tauri v2 + React 19). Permite operar de forma visual ajustes finos de bitrate, resolução, rotação, temas e transformar o dispositivo em webcam, atualizando também o motor scrcpy internamente."
+  },
+  {
+    id: "fast-alpr",
+    name: "fast-alpr",
+    url: "https://github.com/ankandrew/fast-alpr",
+    category: "Inteligência Artificial / Visão",
+    section: "OPEN-SOURCE",
+    description: "Framework open-source super-rápido para o reconhecimento automático de placas veiculares (ALPR/ANPR).",
+    tags: ["alpr", "anpr", "placas", "visao computacional", "ai"],
+    keywords: ["fast-alpr", "reconhecimento", "placa", "deep learning", "edge computing", "onnx"],
+    manual: "### fast-alpr\n\nFramework extremamente versátil para aplicações de visão computacional (deep learning) que precisam detectar e ler placas de veículos em variados formatos (Latino, Asiático). Projetado para alta performance em CPUs, GPUs ou processamento na ponta (Edge Computing / Raspberry Pi)."
   }
 ];
 
