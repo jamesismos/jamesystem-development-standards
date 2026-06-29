@@ -416,10 +416,24 @@ Para maximizar a consistência, a segurança e a portabilidade dos produtos sob 
 - **Desktop**: O padrão oficial é o **Tauri** (Rust + Web Stack da JAMESYSTEM). Ele elimina o overhead do Electron, oferecendo excelente performance, leveza e comunicação segura via IPC.
 - **Celular (Mobile Nativo)**: O padrão oficial é o **React Native + Expo** (TypeScript). Ele viabiliza o compartilhamento de tipos e lógica com a stack web, além de acesso direto a chaves de criptografia e biometria do dispositivo.
 - **Híbrido (PWA + Capacitor)**: O padrão oficial é o **Next.js PWA + Capacitor**. Recomendado para deploy multiplataforma imediato a partir de uma base web já existente.
-- **A Base de Segurança**: Qualquer que seja o modelo escolhido, é mandatório seguir práticas estritas de criptografia local em repouso (SecureStore/Keychain), tráfego seguro (TLS Pinning) e mitigação de vulnerabilidades (CSP, higienização de inputs e tratamento de tokens JWT/OAuth).
+- **A Base de Segurança**: Qualquer que seja o modelo escolhido, é mandatório seguir práticas estritas de criptografia local em repouso (SecureStore/Keychain), tráfego seguro (TLS Pinning) and mitigação de vulnerabilidades (CSP, higienização de inputs e tratamento de tokens JWT/OAuth).
 
 Para obter as diretrizes detalhadas de arquitetura, implementação e comandos de inicialização (boilerplates), consulte o manual [app-models.md](references/app-models.md).
 
 
+## Arquitetura Offline-First e SaaS Adaptativo (Padrões do ERP Controll)
 
+Com base nas decisões estratégicas do projeto interno **ERP Controll**, os sistemas comerciais sob governança da JAMESYSTEM focados em pequenos e médios negócios devem seguir as seguintes diretrizes arquiteturais:
 
+### 1. Sobrevivência Offline e Transição de Perfil
+- **SQLite como Coração da Operação**: Em pontos de venda ou operação direta com o cliente, o banco de dados local (`SQLite` via Electron/Tauri) deve ser o motor principal. O sistema nunca pode travar ou bloquear uma venda por queda de internet.
+- **Nuvem como Retaguarda Opcional**: O `Supabase` ou equivalente atua como camada de backup, espelhamento remoto (Cloud) e Dashboard administrativo web, recebendo sincronizações do banco local.
+- **Crescimento Transparente (CPF -> CNPJ)**: Todo usuário deve ser provisionado tanto localmente quanto na nuvem (Auth) desde o dia zero, facilitando o upgrade de um profissional autônomo (CPF) para empresa (CNPJ) sem necessidade de migrações dolorosas.
+
+### 2. Design de Sistema Adaptativo (Motor != Segmento)
+- **Dicionário de Segmentos Reforçado**: A arquitetura do sistema não deve ser fragmentada por ramo de atividade. Em vez disso, constroem-se **Motores Operacionais Curingas** (ex: Arquitetura movida a Agenda, movida a Ordens de Serviço, movida a Varejo).
+- O cliente, ao selecionar seu ramo (Advocacia, Borracharia, Barbearia), engatilha uma injeção de terminologias e regras visuais que mascaram o ERP. O "Motor de Serviço" vai exibir *Processos e Audiências* para o advogado, mas *Veículos e Orçamentos* para o mecânico. O sistema se molda a quem o cliente é.
+
+### 3. Integração Agnóstica e Open Finance (Padrão Strategy)
+- Nunca acople regras de negócio do núcleo a marcas ou bibliotecas específicas de hardware/APIs. Impressoras, leitores, WhatsApp e afins devem usar o padrão Strategy (provedores intercambiáveis).
+- **Automação Financeira**: Prefira usar o **Open Finance regulado** (via integrações de webhooks na nuvem) como via principal e automatizada de conciliação bancária, deixando os antigos uploads de OFX/CNAB apenas como recursos manuais de contingência.
