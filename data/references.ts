@@ -2471,6 +2471,61 @@ export const references: Reference[] = [
     tags: ["erp", "open-source", "python", "javascript", "frappe", "vue"],
     keywords: ["erpnext", "frappe", "accounting", "inventory", "manufacturing", "erp-completo"],
     manual: "### ERPNext\n\nUma das referências mais consolidadas do mercado mundial em termos de ERP open-source. Construído em cima do Frappe Framework (Python/JS) e utilizando o Frappe UI (baseado em Vue.js), ele oferece módulos robustos de Contabilidade, Gestão de Estoque, Manufatura (incluindo controle de capacidade e subcontratação), Ativos e Projetos. É uma excelente referência de engenharia e modelagem de negócios para o desenvolvimento do nosso próprio CONTROLL ERP."
+  },
+  {
+    id: "mineru",
+    name: "MinerU",
+    url: "https://github.com/opendatalab/MinerU",
+    category: "Inteligência Artificial / Documentação",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta de alta precisão para converter PDF, DOCX, PPTX e imagens em Markdown e JSON estruturados, otimizada para RAG.",
+    tags: ["pdf-parser", "markdown", "rag", "ocr", "layout-analysis", "python"],
+    keywords: ["mineru", "pdf converter", "ocr", "rag", "formula latex", "markdown extractor"],
+    manual: "### MinerU\n\nUm motor de parsing de documentos extremamente poderoso. Converte arquivos complexos (PDFs com múltiplas colunas, imagens escaneadas, tabelas e fórmulas matemáticas) em Markdown e LaTeX limpos e estruturados, ideais para alimentar pipelines de RAG (Retrieval-Augmented Generation) e LLMs. Roda em CPU e GPU offline."
+  },
+  {
+    id: "voicebox",
+    name: "Voicebox",
+    url: "https://github.com/jamiepine/voicebox",
+    category: "Inteligência Artificial / Mídia",
+    section: "OPEN-SOURCE",
+    description: "Estúdio de voz baseado em IA local-first para clonagem de voz (TTS) e ditado global (STT) alternativo ao ElevenLabs.",
+    tags: ["tts", "voice-cloning", "stt", "whisper", "audio-studio", "tauri"],
+    keywords: ["voicebox", "elevenlabs alternative", "voice cloning", "speech generator", "whisper dictation", "mcp server"],
+    manual: "### Voicebox\n\nUm estúdio de voz local-first completo. Permite clonar qualquer voz a partir de segundos de áudio de referência e gerar fala em 23 idiomas (usando motores leves como Kokoro e Qwen3-TTS), além de possuir ditado global com Whisper e um servidor MCP integrado que permite que agentes (como o Claude Code ou Cursor) falem de volta com você usando a voz clonada."
+  },
+  {
+    id: "ai-website-cloner-template",
+    name: "ai-website-cloner-template",
+    url: "https://github.com/JCodesMore/ai-website-cloner-template",
+    category: "Inteligência Artificial / Web",
+    section: "OPEN-SOURCE",
+    description: "Template de automação de engenharia reversa para clonar qualquer site em código limpo usando Claude Code e Chrome MCP.",
+    tags: ["website-cloner", "claude-code", "chrome-mcp", "ai-agents", "reverse-engineering"],
+    keywords: ["ai website cloner", "clone website", "reverse engineering", "claude code template", "chrome mcp"],
+    manual: "### ai-website-cloner-template\n\nTemplate focado em engenharia reversa visual de interfaces. Acoplado ao Claude Code e ao Chrome MCP, o agente navega de forma automatizada no site alvo, extrai cores, espaçamentos, tipografia e assets, e reconstrói o frontend inteiro em um clone idêntico e componentizado de forma autônoma."
+  },
+  {
+    id: "anthropic-cybersecurity-skills",
+    name: "Anthropic-Cybersecurity-Skills",
+    url: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+    category: "Inteligência Artificial / Segurança",
+    section: "OPEN-SOURCE",
+    description: "A maior biblioteca aberta de habilidades de cibersegurança para agentes de IA, mapeada para frameworks como MITRE ATT&CK e F3.",
+    tags: ["cybersecurity", "ai-skills", "mitre-attack", "mitre-f3", "pentest", "red-team"],
+    keywords: ["anthropic cybersecurity skills", "mcp skills", "ciberseguranca", "mitre attack", "fight fraud", "dfir", "hacking ai"],
+    manual: "### Anthropic-Cybersecurity-Skills\n\nBiblioteca aberta contendo 817 habilidades estruturadas (no padrão agentskills.io) voltadas para cibersegurança e Red Teaming. Mapeia automações de auditoria, análise forense e engenharia reversa para o Claude Code ou Cursor, alinhando as ações da IA a frameworks internacionais (MITRE ATT&CK, NIST, e o recente MITRE F3 de combate a fraudes financeiras)."
+  },
+  {
+    id: "agent-native",
+    name: "agent-native",
+    url: "https://github.com/BuilderIO/agent-native",
+    category: "Inteligência Artificial / Framework",
+    section: "OPEN-SOURCE",
+    description: "Framework open-source para construir aplicações SaaS nativas para agentes de IA, integrando ações, banco SQL e UI dinâmica.",
+    tags: ["framework", "ai-agents", "mcp", "drizzle", "saas-template", "vue-react"],
+    keywords: ["agent-native", "builder.io", "agent framework", "saas", "visual plan", "visual-recap"],
+    manual: "### agent-native\n\nFramework inovador da Builder.io para criar softwares 'agent-native', ou seja, sistemas onde os agentes de IA operam diretamente nas ações internas do app em vez de apenas conversarem ao lado dele. Traz estruturas prontas de banco de dados (Drizzle SQL), logs de observabilidade e renderização de UI dinâmica para o agente interagir em tempo real."
   }
 ];
 
