@@ -2460,6 +2460,17 @@ export const references: Reference[] = [
     tags: ["media-server", "anime", "manga", "desktop", "tauri", "torrent"],
     keywords: ["seanime", "anilist", "streaming", "manga reader", "torrent integration", "anime4k", "qbittorrent"],
     manual: "### Seanime\n\nUm poderoso media server e client desktop cross-platform (Windows, Linux, macOS) para entusiastas de animes e mangás. Integra-se nativamente com a API do AniList para gerenciar listas pessoais de progresso. Possui player de vídeo embutido de altíssima qualidade (com suporte a legendas avançadas SSA/ASS, upscaling via Anime4K e tradução automática) e sistema de busca e download de torrents integrado (qBittorrent, Real-Debrid, Torbox)."
+  },
+  {
+    id: "erpnext",
+    name: "ERPNext (Frappe)",
+    url: "https://github.com/frappe/erpnext",
+    category: "Sistemas / ERP",
+    section: "OPEN-SOURCE",
+    description: "ERP completo e 100% open-source voltado para finanças, manufatura, inventário e gestão de projetos.",
+    tags: ["erp", "open-source", "python", "javascript", "frappe", "vue"],
+    keywords: ["erpnext", "frappe", "accounting", "inventory", "manufacturing", "erp-completo"],
+    manual: "### ERPNext\n\nUma das referências mais consolidadas do mercado mundial em termos de ERP open-source. Construído em cima do Frappe Framework (Python/JS) e utilizando o Frappe UI (baseado em Vue.js), ele oferece módulos robustos de Contabilidade, Gestão de Estoque, Manufatura (incluindo controle de capacidade e subcontratação), Ativos e Projetos. É uma excelente referência de engenharia e modelagem de negócios para o desenvolvimento do nosso próprio CONTROLL ERP."
   }
 ];
 
