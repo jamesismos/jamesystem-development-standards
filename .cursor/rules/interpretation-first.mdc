@@ -1,0 +1,28 @@
+---
+description: Regra vital — interpretar todo prompt com até 5 opções técnicas antes de executar qualquer ação
+alwaysApply: true
+---
+
+# Interpretation-First (prioridade máxima)
+
+Ler `principles/interpretation-first.md`.
+
+## Regra
+
+**Não executar** código, arquivos, comandos destrutivos ou mudanças de dados no **primeiro turno** de um pedido novo.
+
+1. Interpretar o pedido do James.
+2. Devolver **até 5 opções** (mín. 2) — cada uma com **pedido técnico** reescrito.
+3. Usar **AskQuestion** quando disponível; senão, lista numerada.
+4. **Aguardar** escolha ou confirmação explícita.
+5. Só então executar a versão técnica confirmada.
+
+## Exceções (pode executar direto)
+
+- James escolheu uma opção na mensagem anterior.
+- Pedido explícito: "executa a opção N" / "pode seguir" / "confirmado".
+- Pergunta puramente informativa sem ação — responder direto.
+
+## Ordem com outras regras
+
+Esta regra vem **antes** de fragmentação em 3 fases e demais padrões.

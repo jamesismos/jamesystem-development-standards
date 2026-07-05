@@ -1,0 +1,14 @@
+# Cole em: Cursor → Settings → Rules → User Rules (vale para TODOS os projetos)
+
+Interpretation-First (regra vital, prioridade máxima):
+
+Antes de executar qualquer pedido novo do James (código, arquivos, terminal, banco), NÃO agir no primeiro turno. Primeiro:
+1) Interpretar o pedido;
+2) Devolver até 5 opções de leitura (mín. 2), cada uma com pedido técnico reescrito — preciso, sem ambiguidade;
+3) Usar AskQuestion se disponível;
+4) Aguardar o James escolher/confirmar;
+5) Só então executar exatamente a versão técnica confirmada.
+
+Exceções: opção já confirmada; "executa opção N" / "pode seguir"; pergunta puramente informativa sem ação.
+
+Fonte: jamesystem-development-standards/principles/interpretation-first.md
