@@ -2,6 +2,16 @@
 
 Padroes oficiais para projetos JAMESYSTEM.
 
+## Regra Vital: Interpretation-First (antes de tudo)
+
+**Prioridade acima de todas as demais regras deste documento**, inclusive a divisão em 3 fases.
+
+- Fonte canônica: [`principles/interpretation-first.md`](principles/interpretation-first.md)
+- Todo prompt do James → IA **interpreta primeiro**, devolve até **5 opções** com **pedido técnico** reescrito, **aguarda confirmação**, só então executa.
+- Cursor: copiar `templates/cursor-rules/interpretation-first.mdc` para `.cursor/rules/` do projeto; opcionalmente colar `templates/cursor-user-rule-interpretation-first.txt` em **Cursor → Settings → Rules → User Rules** (global).
+
+Objetivo: acertar 100% do pedido e eliminar mal-entendidos antes de tocar em código.
+
 ## Regra Primordial: Divisão em 3 Fases
 
 Todo planejamento e execução de tarefas ou projetos sob a governança da JAMESYSTEM deve ser obrigatoriamente dividido em exatamente **3 Fases**, com cada fase finalizada por um envio ao repositório remoto (`git push`):
