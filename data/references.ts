@@ -2525,7 +2525,116 @@ export const references: Reference[] = [
     description: "Framework open-source para construir aplicações SaaS nativas para agentes de IA, integrando ações, banco SQL e UI dinâmica.",
     tags: ["framework", "ai-agents", "mcp", "drizzle", "saas-template", "vue-react"],
     keywords: ["agent-native", "builder.io", "agent framework", "saas", "visual plan", "visual-recap"],
-    manual: "### agent-native\n\nFramework inovador da Builder.io para criar softwares 'agent-native', ou seja, sistemas onde os agentes de IA operam diretamente nas ações internas do app em vez de apenas conversarem ao lado dele. Traz estruturas prontas de banco de dados (Drizzle SQL), logs de observabilidade e renderização de UI dinâmica para o agente interagir em tempo real."
+  },
+  {
+    id: "astryx",
+    name: "Astryx (Meta)",
+    url: "https://astryx.atmeta.com/",
+    category: "Design System / Web",
+    section: "OPEN-SOURCE",
+    description: "Design system open-source da Meta estruturado para ser legível e utilizável por agentes de IA e humanos (agent-ready).",
+    tags: ["design-system", "meta", "stylex", "react", "agent-ready", "ui"],
+    keywords: ["astryx", "meta design system", "stylex", "agentic ui", "componentes react"],
+    manual: "### Astryx\n\nDesign system open-source desenvolvido pela Meta. É planejado para que agentes de IA (como Claude Code ou Cursor) consigam interpretar os componentes de UI sem ambiguidade. Utiliza React e StyleX, oferecendo componentes acessíveis, suporte nativo a temas e comando 'swizzle' para extrair código de componentes diretamente para o projeto."
+  },
+  {
+    id: "agentic-inbox",
+    name: "agentic-inbox (Cloudflare)",
+    url: "https://github.com/cloudflare/agentic-inbox",
+    category: "Mensageria / IA",
+    section: "OPEN-SOURCE",
+    description: "Cliente de e-mail auto-hospedado nativo em IA executado inteiramente na infraestrutura de borda (edge) da Cloudflare.",
+    tags: ["cloudflare", "email", "ai-agents", "mcp", "sqlite", "durable-objects"],
+    keywords: ["agentic-inbox", "cloudflare email routing", "workers ai", "email agent", "sqlite edge"],
+    manual: "### Cloudflare Agentic Inbox\n\nAplicativo modelo de cliente de e-mail integrado a agentes de IA, executado na borda. Utiliza Cloudflare Email Routing, Durable Objects para banco de dados SQLite isolado por caixa de correio, e Workers AI. Suporta o protocolo MCP para conectar assistentes externos e automatizar fluxos como triagem de suporte e rascunhos de respostas inteligentes."
+  },
+  {
+    id: "obsidian-smart2brain",
+    name: "obsidian-Smart2Brain",
+    url: "https://github.com/your-papa/obsidian-Smart2Brain",
+    category: "Produtividade / IA",
+    section: "OPEN-SOURCE",
+    description: "Plugin local-first para o Obsidian que conecta assistentes de IA diretamente às notas locais com foco em privacidade.",
+    tags: ["obsidian", "plugin", "rag", "ollama", "local-first", "ia"],
+    keywords: ["obsidian-smart2brain", "smart2brain", "ollama obsidian", "rag local", "segundo cerebro"],
+    manual: "### obsidian-Smart2Brain\n\nPlugin local-first focado em privacidade para Obsidian. Conecta notas locais a modelos de IA (usando Ollama local ou APIs na nuvem como OpenAI) através de RAG, permitindo conversar com a base de conhecimento e extrair insights citando links das notas originais sem enviar dados para a nuvem."
+  },
+  {
+    id: "applier-in",
+    name: "applier-in (Gabriel Greco)",
+    url: "https://github.com/gabrielgreco1/applier-in",
+    category: "Ferramentas / Automação",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta de automação local para candidatura de vagas em massa no LinkedIn usando web scraping.",
+    tags: ["linkedin", "automacao", "scraping", "python", "selenium", "easy-apply"],
+    keywords: ["applier-in", "linkedin auto apply", "candidatura automatica", "linkedin python"],
+    manual: "### applier-in\n\nScript em Python para automação local de candidaturas a vagas de emprego no LinkedIn. Utilizando bibliotecas de automação de navegadores (como Selenium/Playwright), navega de forma autônoma pela seção de vagas e preenche formulários repetitivos de candidatura rápida ('Easy Apply').\n\n*Nota de Uso: Ferramentas de automação agressivas violam os termos de uso do LinkedIn e podem resultar em suspensão temporária ou permanente de perfil. Recomenda-se cautela extrema e uso apenas para fins de estudo.*"
+  },
+  {
+    id: "flipoff",
+    name: "FlipOff",
+    url: "https://github.com/magnum6actual/flipoff",
+    category: "Ferramentas / Web",
+    section: "OPEN-SOURCE",
+    description: "Emulador web minimalista de painéis mecânicos retrô do tipo split-flap com efeitos sonoros realistas.",
+    tags: ["split-flap", "retro", "javascript", "audio", "display"],
+    keywords: ["flipoff", "split flap board", "painel mecanico", "retro display"],
+    manual: "### FlipOff\n\nEmulador web leve e minimalista em JavaScript puro e sem dependências externas para recriar painéis mecânicos estilo split-flap (antigos displays de aeroportos). Possui efeitos sonoros de 'clack' realistas e design responsivo, ideal para usar displays antigos como displays decorativos em tempo real."
+  },
+  {
+    id: "wififorge",
+    name: "WifiForge",
+    url: "https://github.com/blackhillsinfosec/WifiForge",
+    category: "Segurança / Wi-Fi",
+    section: "OPEN-SOURCE",
+    description: "Ambiente virtualizado em Docker para simulação e ensino de ataques e defesas em redes Wi-Fi sem hardware físico.",
+    tags: ["wifi", "docker", "seguranca", "emulador", "mininet-wifi", "pentest"],
+    keywords: ["wififorge", "wifi pentest lab", "mininet wifi docker", "wpa3 simulation"],
+    manual: "### WifiForge\n\nAmbiente emulado empacotado em Docker voltado ao ensino e testes éticos de segurança em redes sem fio. Utilizando Mininet-WiFi e simulação de drivers no kernel Linux, cria cenários complexos com estações e access points virtuais para simular vulnerabilidades (WEP, WPA, WPA2 Enterprise, WPA3 e WPS) de maneira legal e controlada, dispensando placas Wi-Fi externas."
+  },
+  {
+    id: "traceix",
+    name: "Traceix",
+    url: "https://traceix.com/",
+    category: "Segurança / Auditoria IA",
+    section: "OPEN-SOURCE",
+    description: "Plataforma de auditoria de segurança e triagem de malwares para agentes de IA de desenvolvimento.",
+    tags: ["seguranca", "ia", "auditoria", "mcp", "ipfs", "malware"],
+    keywords: ["traceix", "traceix mesh", "auditoria ia", "malware scan mcp", "file hash check"],
+    manual: "### Traceix\n\nPlataforma de triagem de segurança integrada por MCP (Traceix Mesh). Permite que agentes de IA como Cursor ou Cline consultem a base de dados de hashes descentralizada (IPFS) para verificar a integridade e segurança de arquivos e binários baixados localmente antes de sua execução, protegendo a estação de desenvolvimento."
+  },
+  {
+    id: "awesome-cv",
+    name: "Awesome CV",
+    url: "https://github.com/posquit0/Awesome-CV",
+    category: "Documentos / LaTeX",
+    section: "OPEN-SOURCE",
+    description: "Template de LaTeX moderno, limpo e profissional para elaboração de currículos e cartas de apresentação.",
+    tags: ["latex", "cv", "resume", "design", "template"],
+    keywords: ["awesome-cv", "cv latex", "resume template latex", "fancy cv"],
+    manual: "### Awesome CV\n\nUm dos templates de LaTeX para currículos mais populares no GitHub. Inspirado no estilo 'Fancy CV', possui layout moderno, seções bem estruturadas, parametrização simples de cores/fontes e total compatibilidade com XeTeX/LuaTeX para exportação em PDF de alta qualidade."
+  },
+  {
+    id: "alexandria-audiobook",
+    name: "Alexandria Audiobook",
+    url: "https://github.com/Finrandojin/alexandria-audiobook",
+    category: "Inteligência Artificial / Áudio",
+    section: "OPEN-SOURCE",
+    description: "Ferramenta local (Python/Docker) para conversão avançada de textos em audiolivros com múltiplas vozes por IA.",
+    tags: ["audiobook", "tts", "vozes-ia", "qwen3-tts", "audio-generation", "docker"],
+    keywords: ["alexandria", "audiobook generator", "tts multi voice", "text to speech book", "pinokio tts"],
+    manual: "### Alexandria Audiobook\n\nFerramenta avançada executada localmente para converter livros ou roteiros em audiolivros de alta definição. Utilizando Qwen3-TTS e processamento local por GPU, a ferramenta consegue analisar o texto, categorizar diálogos por personagens, gerar sons não-verbais (como suspiros e risadas) e clonar vozes de forma offline, exportando o resultado final em M4B com suporte a capítulos."
+  },
+  {
+    id: "invio",
+    name: "Invio",
+    url: "https://github.com/kittendevv/Invio",
+    category: "Financeiro / Faturamento",
+    section: "OPEN-SOURCE",
+    description: "Sistema minimalista auto-hospedado (SvelteKit) para faturamento e gestão de cobranças com foco em privacidade.",
+    tags: ["sveltekit", "invoice", "financeiro", "self-hosted", "faturamento", "pdf"],
+    keywords: ["invio", "invoice generator", "self hosted invoicing", "freelancer billing"],
+    manual: "### Invio\n\nSoftware de emissão e gestão de faturas (invoicing) de código aberto e auto-hospedado (SvelteKit + Docker). Focado em privacidade e minimalismo, oferece links públicos sem senha para envio de faturas, auditoria de mudanças, geração eficiente de relatórios em PDF via WeasyPrint, e suporte a 2FA (TOTP)."
   }
 ];
 
