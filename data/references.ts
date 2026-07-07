@@ -2635,6 +2635,17 @@ export const references: Reference[] = [
     tags: ["sveltekit", "invoice", "financeiro", "self-hosted", "faturamento", "pdf"],
     keywords: ["invio", "invoice generator", "self hosted invoicing", "freelancer billing"],
     manual: "### Invio\n\nSoftware de emissão e gestão de faturas (invoicing) de código aberto e auto-hospedado (SvelteKit + Docker). Focado em privacidade e minimalismo, oferece links públicos sem senha para envio de faturas, auditoria de mudanças, geração eficiente de relatórios em PDF via WeasyPrint, e suporte a 2FA (TOTP)."
+  },
+  {
+    id: "t3mp3st",
+    name: "T3MP3ST",
+    url: "https://github.com/elder-plinius/T3MP3ST",
+    category: "Segurança / Auditoria IA",
+    section: "OPEN-SOURCE",
+    description: "Estudo e framework conceitual de automação multiagente focado em simulação e auditoria de segurança (Red Teaming).",
+    tags: ["cybersecurity", "red-team", "ai-agents", "security-framework"],
+    keywords: ["t3mp3st", "elder-plinius", "offensive security framework", "red teaming ai"],
+    manual: "### T3MP3ST\n\nFramework conceitual de orquestração multiagente focado em simulação de segurança defensiva e ofensiva (Red Teaming). O projeto ilustra como integrar múltiplos assistentes de IA (como Claude Code ou Cursor) para automatizar a descoberta de vulnerabilidades lógicas e validar a postura defensiva de aplicações em ambientes de homologação.\n\n*Nota de Uso: Ferramentas e frameworks desta categoria devem ser executados estritamente em ambientes simulados, controlados e sobre sistemas sob autorização formal por escrito, respeitando as leis de privacidade e segurança da informação aplicáveis.*"
   }
 ];
 
