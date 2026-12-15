@@ -1,6 +1,14 @@
 # Regra Vital: Interpretação Antes da Execução (Interpretation-First)
 
-> **Status:** obrigatória em todos os projetos. Prioridade máxima — aplicar antes de qualquer outra ação.
+> **Status:** obrigatória em todos os projetos, **para mudança grande ou pedido ambíguo** (decisão do James em 2026-12-15).
+> Pedido claro e seguro: a IA executa direto e informa no fim.
+
+## Quando vale (2026-12-15)
+
+- **Interpretar e esperar:** mudança estrutural (banco/schema, RLS e permissões, login e sessão, pagamentos,
+  deploy, rotas públicas, apagar dados, arquivos de regra) ou pedido que dá para entender de mais de um jeito.
+- **Executar direto:** pedido claro, reversível e sem risco (texto, estilo, correção pontual, teste, documentação).
+- Em dúvida entre os dois: interpretar.
 
 ## A regra
 
@@ -14,7 +22,7 @@ Toda vez que o James enviar um prompt, pergunta ou tarefa, a IA **NÃO executa i
 
 ## Escopo
 
-- Vale para **todo prompt**, em **qualquer projeto** (CONTROLL, standards, ou qualquer outro).
+- Vale em **qualquer projeto** (CONTROLL, standards, ou qualquer outro), nos casos da seção "Quando vale".
 - Objetivo: acertar 100% do pedido e eliminar mal-entendidos antes de tocar em código, arquivos ou dados.
 
 ## Formato de resposta esperado

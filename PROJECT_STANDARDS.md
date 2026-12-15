@@ -7,7 +7,8 @@ Padroes oficiais para projetos JAMESYSTEM.
 **Prioridade acima de todas as demais regras deste documento**, inclusive a divisão em 3 fases.
 
 - Fonte canônica: [`principles/interpretation-first.md`](principles/interpretation-first.md)
-- Todo prompt do James → IA **interpreta primeiro**, devolve até **5 opções** com **pedido técnico** reescrito, **aguarda confirmação**, só então executa.
+- Mudança grande ou pedido ambíguo → IA **interpreta primeiro**, devolve até **5 opções** com **pedido técnico** reescrito, **aguarda confirmação**, só então executa. Pedido claro e seguro → executa direto (decisão de 2026-12-15).
+- Regras comuns de todos os projetos (inclui esta): [`templates/REGRAS_COMUNS.md`](templates/REGRAS_COMUNS.md), aplicadas em cada `CLAUDE.md` por `scripts/atualizar-regras.sh`.
 - Cursor: copiar `templates/cursor-rules/interpretation-first.mdc` para `.cursor/rules/` do projeto; opcionalmente colar `templates/cursor-user-rule-interpretation-first.txt` em **Cursor → Settings → Rules → User Rules** (global).
 
 Objetivo: acertar 100% do pedido e eliminar mal-entendidos antes de tocar em código.
