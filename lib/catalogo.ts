@@ -41,7 +41,7 @@ const MEUS: [string, string, string, string, string][] = [
   ['travessia', 'Travessia', 'https://apptravessia.vercel.app', 'Estudo de Direito com questões oficiais da OAB.', 'Law study with official Brazilian bar exam questions. In Portuguese.'],
   ['vereda', 'Vereda', 'https://appvereda.vercel.app', 'Estudo para o vestibular da UEMG.', 'Study app for a Brazilian university entrance exam. In Portuguese.'],
   ['timerbjj', 'TimerBJJ', 'https://timerbjj.vercel.app', 'Timer e placar de Jiu-Jitsu para academias.', 'Jiu-Jitsu timer and scoreboard for gyms, in five languages.'],
-  ['ponto-facill', 'Ponto Fácill', 'https://pontofacillweb.vercel.app', 'Controle de ponto com PIN e relatório em Excel.', 'Time clock with PIN and Excel reports. In Portuguese.'],
+  ['ponto-facill', 'Ponto Fácill', 'https://pontofacill-app.vercel.app', 'Controle de ponto com PIN e relatório em Excel.', 'Time clock with PIN and Excel reports. In Portuguese.'],
   ['james-tech', 'James Tech', 'https://jamestechbr.vercel.app', 'Suporte de informática, remoto e em Guanhães.', 'Computer support in Brazil, remote and on site.'],
 ]
 
