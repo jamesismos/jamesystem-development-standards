@@ -105,7 +105,7 @@ vercel --prod
 ```markdown
 ## Referencias
 
-- [JAMESYSTEM Development Standards](https://jamesystem-development-standards.vercel.app/)
+- [JAMESYSTEM Development Standards](https://jamesystem.vercel.app/)
 - [PROJECT_STANDARDS.md](https://github.com/jamesismos/jamesystem-development-standards/blob/main/PROJECT_STANDARDS.md)
 - [Supabase Docs](https://supabase.com/docs)
 ```
@@ -116,7 +116,7 @@ E **obrigatorio** que o README.md (e/ou README_DEV.md) contenha referencia diret
 
 ```markdown
 > [!IMPORTANT]
-> **Referencia de Desenvolvimento**: Este projeto segue as diretrizes, padroes de seguranca, UX e governanca definidos em [JAMESYSTEM Development Standards](https://jamesystem-development-standards.vercel.app/).
+> **Referencia de Desenvolvimento**: Este projeto segue as diretrizes, padroes de seguranca, UX e governanca definidos em [JAMESYSTEM Development Standards](https://jamesystem.vercel.app/).
 ```
 
 ## Git Ignore

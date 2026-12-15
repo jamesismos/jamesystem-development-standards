@@ -26,3 +26,4 @@ patterns/
 # Contexto e conhecimento organizacional — nao expor em repositorios publicos
 context/
 knowledge/
+*.tsbuildinfo
