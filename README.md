@@ -17,6 +17,13 @@ Este repositorio e a base organizacional da JAMESYSTEM para desenvolvimento de s
 
 Ele nao existe para criar aplicacoes finais. **Este repositório é um professor, uma Wikipedia do James.** É um setup, um desktop, uma caixa de ferramentas com manual bruto e linguagem acessível. Ele existe para o James aprender, saber onde buscar respostas e para manter padroes, memoria, governanca, templates, agentes especializados e processos reutilizaveis para todos os projetos da JAMESYSTEM.
 
+## Regras comuns de todos os projetos
+
+`templates/REGRAS_COMUNS.md` junta o vídeo do Diolinux, o ERPCONTROLL e este standards: quem decide, análise de impacto,
+Teste CONTROLL, testes, memória de decisões, segurança, fonte oficial, celular e issues.
+Para aplicar ou atualizar em projetos: `scripts/atualizar-regras.sh ~/Projetos/<projeto> ...`
+(atualiza só o bloco comum do `CLAUDE.md` e põe os modelos de issue que faltarem).
+
 ## Identidade Organizacional
 
 JAMESYSTEM é o guarda-chuva oficial de produtos, serviços e experimentações liderado por **James Oliveira (Fundador)**, dividido em três frentes de atuação:

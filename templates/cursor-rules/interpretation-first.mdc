@@ -9,7 +9,7 @@ Fonte canônica: https://github.com/jamesismos/jamesystem-development-standards/
 
 ## Regra
 
-**Não executar** código, arquivos, comandos destrutivos ou mudanças de dados no **primeiro turno** de um pedido novo.
+**Mudança grande ou pedido ambíguo:** não executar no primeiro turno. Pedido claro e seguro: executar direto.
 
 1. Interpretar o pedido do James.
 2. Devolver **até 5 opções** (mín. 2) — cada uma com **pedido técnico** reescrito.
