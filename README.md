@@ -1,5 +1,18 @@
 # JAMESYSTEM Development Standards
 
+**Site:** [jamesystem.vercel.app](https://jamesystem.vercel.app) · **English:** [jamesystem.vercel.app/en](https://jamesystem.vercel.app/en)
+
+O site é público e este repositório é privado. Como as partes se ligam:
+
+- `data/references.ts`: base completa, para uso interno.
+- `lib/catalogo.ts`: decide o que aparece no site, junta repetidos e acerta os acentos. A lista `FORA` guarda o que não vai a público.
+- `data/en.json`: textos em inglês, pelo mesmo `id`. Ferramenta nova sem tradução aparece em português até ganhar a sua linha aqui.
+- `components/Catalogo.tsx`: a página, igual nos dois idiomas.
+
+```bash
+npm ci && npm run dev
+```
+
 Este repositorio e a base organizacional da JAMESYSTEM para desenvolvimento de software assistido por IA.
 
 Ele nao existe para criar aplicacoes finais. **Este repositório é um professor, uma Wikipedia do James.** É um setup, um desktop, uma caixa de ferramentas com manual bruto e linguagem acessível. Ele existe para o James aprender, saber onde buscar respostas e para manter padroes, memoria, governanca, templates, agentes especializados e processos reutilizaveis para todos os projetos da JAMESYSTEM.

@@ -1,0 +1,801 @@
+{
+ "cs249r": {
+  "desc": "Open textbook and course on machine learning systems, published by MIT Press"
+ },
+ "filipe-deschamps": {
+  "desc": "Articles on simplicity, pragmatism and avoiding overengineering, in Portuguese"
+ },
+ "cai": {
+  "desc": "Framework for building AI security agents"
+ },
+ "seance": {
+  "desc": "Context, memory and knowledge retrieval for agents"
+ },
+ "modernwms": {
+  "desc": "Open source warehouse management system"
+ },
+ "isoflow": {
+  "desc": "Draw process flows and infrastructure diagrams"
+ },
+ "databasus": {
+  "desc": "PostgreSQL backups with point-in-time recovery and verification"
+ },
+ "firefly-iii": {
+  "desc": "Self-hosted personal finance: accounts, spending and reports"
+ },
+ "mcp-toolbox": {
+  "desc": "Connects AI agents to databases and business tools"
+ },
+ "memoh": {
+  "desc": "Shared memory for teams and agents"
+ },
+ "memanto": {
+  "desc": "Long-term memory for AI agents"
+ },
+ "kwipu": {
+  "desc": "Knowledge graphs built from your data"
+ },
+ "ui-ux-pro-max": {
+  "desc": "Skill that reviews interfaces and UX"
+ },
+ "godot-2d": {
+  "desc": "Polish and quality for 2D games in Godot"
+ },
+ "openclaw": {
+  "desc": "Reusable skills for agents"
+ },
+ "application-skills": {
+  "desc": "Skills for building applications"
+ },
+ "ai-agents-beginners": {
+  "desc": "Microsoft course on AI agents"
+ },
+ "superclaude": {
+  "desc": "Framework for orchestrating Claude agents"
+ },
+ "mini-swe-agent": {
+  "desc": "Minimal software engineering agent"
+ },
+ "awesome-evolving": {
+  "desc": "Curated list of self-improving agents"
+ },
+ "genesis-agi": {
+  "desc": "Experimental general-purpose agent framework"
+ },
+ "500-agents": {
+  "desc": "500 AI agent projects by industry"
+ },
+ "runtipi": {
+  "desc": "Run and manage a home server with one-click apps"
+ },
+ "cactus": {
+  "desc": "Runs AI models efficiently on phones"
+ },
+ "traccar": {
+  "desc": "GPS tracking platform"
+ },
+ "qualcomm-hub": {
+  "desc": "AI models ready for mobile devices"
+ },
+ "prism-desktop": {
+  "desc": "Cross-platform desktop app framework"
+ },
+ "deadreckoning": {
+  "desc": "Offline-first navigation and resilience"
+ },
+ "flightgear": {
+  "desc": "Open source flight simulator with over 25 years of history"
+ },
+ "tablecruncher": {
+  "desc": "Opens and analyzes large tables"
+ },
+ "ffn": {
+  "desc": "Performance metrics for finance, in Python"
+ },
+ "stirrup": {
+  "desc": "Automates data pipelines"
+ },
+ "tensorflow": {
+  "desc": "Machine learning framework"
+ },
+ "dirsearch": {
+  "desc": "Finds exposed paths on web servers you are allowed to test"
+ },
+ "proxybridge": {
+  "desc": "Gateway and proxy for routing app traffic"
+ },
+ "malicious-pdf": {
+  "desc": "Test PDFs for checking how your systems handle unsafe files"
+ },
+ "claude-legal": {
+  "desc": "Legal analysis and compliance with Claude"
+ },
+ "geo-seo": {
+  "desc": "SEO for local search and AI search engines"
+ },
+ "show-me-money": {
+  "desc": "Ideas and models for earning from software"
+ },
+ "usesend": {
+  "desc": "Open source email and notification sending"
+ },
+ "ai-humanizer": {
+  "desc": "Improves clarity and tone of AI-written text"
+ },
+ "invidious": {
+  "desc": "Alternative front end for YouTube"
+ },
+ "opendronemap": {
+  "desc": "Maps and 3D models from drone photos"
+ },
+ "medical-research": {
+  "desc": "Skills for medical research"
+ },
+ "go-ios": {
+  "desc": "Go tools for working with iOS devices"
+ },
+ "kohaku": {
+  "desc": "Visual multi-agent simulation"
+ },
+ "clashmac": {
+  "desc": "Proxy and network client for macOS"
+ },
+ "espectre": {
+  "desc": "Performance measurement and profiling"
+ },
+ "dia2": {
+  "desc": "Dialogue text-to-speech model"
+ },
+ "jamesystem-site": {
+  "desc": "Jamesystem: products, apps and software"
+ },
+ "erp-controll": {
+  "desc": "Business management system with stock, finance, reports and invoices, in development"
+ },
+ "ponto-facil": {
+  "desc": "Time clock with PIN, hours balance and Excel reports"
+ },
+ "skillsv": {
+  "desc": "Skills and professional development platform"
+ },
+ "onze-vidas": {
+  "desc": "Community and social project"
+ },
+ "jamesystem-vaicomigo": {
+  "desc": "Urban mobility and ride sharing app"
+ },
+ "jamesystem-vigiadeposto": {
+  "desc": "Tracks fuel prices at gas stations"
+ },
+ "jamesystem-ifidie": {
+  "desc": "Digital legacy and last wishes platform"
+ },
+ "jamestech-site": {
+  "desc": "James Tech: computer support and services"
+ },
+ "jamestech-calcular-rescisao": {
+  "desc": "Severance pay calculator for Brazilian workers"
+ },
+ "jamestech-calcular-inss": {
+  "desc": "Brazilian social security and retirement calculator"
+ },
+ "jamestech-juros-abusivos": {
+  "desc": "Checks for abusive interest in loans and contracts"
+ },
+ "jamestech-imc": {
+  "desc": "Body mass index calculator"
+ },
+ "jamestech-agenciawase": {
+  "desc": "Landing page for a design and marketing agency"
+ },
+ "deploy-your-own-saas": {
+  "desc": "Curated list of self-hosted alternatives to popular SaaS products",
+  "guide": "#### Good starting points\n* **Files**: Nextcloud or ownCloud, instead of Google Drive or Dropbox.\n* **Passwords**: Vaultwarden, light enough for a small server.\n* **Remote access**: WireGuard, Tailscale or Headscale.\n* **Analytics**: Umami or Plausible.\n* **Team chat**: Matrix or Mattermost.\n#### Hosting it yourself\n1. Rent a low-cost Linux server (Hetzner, Contabo, DigitalOcean or Linode).\n2. Run everything in Docker, with volumes outside the containers so backups are simple.\n3. Use Nginx Proxy Manager, Caddy or Traefik for automatic SSL certificates."
+ },
+ "trading-agents": {
+  "desc": "Multi-agent framework for financial trading research"
+ },
+ "librechat": {
+  "desc": "One interface for ChatGPT, Claude, Gemini and others"
+ },
+ "hyperframes": {
+  "desc": "Write HTML, render video. Built for agents"
+ },
+ "fincept-terminal": {
+  "desc": "Open source financial terminal"
+ },
+ "money-printer": {
+  "desc": "Generates short videos with AI"
+ },
+ "agentic-inbox": {
+  "desc": "Self-hosted email client with AI, on Cloudflare",
+  "guide": "Runs on Cloudflare with one isolated database per mailbox. Sorts support messages and drafts replies."
+ },
+ "voxcpm": {
+  "desc": "Multilingual text-to-speech with voice cloning, including Brazilian Portuguese"
+ },
+ "flowsint": {
+  "desc": "Visual investigation of public data in graphs"
+ },
+ "agent-skills-addy": {
+  "desc": "Production-grade skills for AI coding agents"
+ },
+ "nango": {
+  "desc": "Integrates 800+ APIs with unified auth and proxy"
+ },
+ "web-to-app": {
+  "desc": "Turns a website into a native Android app"
+ },
+ "caveman": {
+  "desc": "Skill that makes agents answer in far fewer tokens"
+ },
+ "github-store": {
+  "desc": "App store for GitHub releases, on Android and desktop"
+ },
+ "bookorbit": {
+  "desc": "Self-hosted library for ebooks, PDFs, audiobooks and manga"
+ },
+ "whatsapp-web-reveng": {
+  "desc": "Study of the WhatsApp Web protocol over WebSockets"
+ },
+ "awesome-opencode": {
+  "desc": "Plugins and tools for AI-assisted development"
+ },
+ "clone-wars": {
+  "desc": "More than 100 open source clones of popular apps, for learning"
+ },
+ "llms-local": {
+  "desc": "Guide to running language models on your own computer"
+ },
+ "jiruhub": {
+  "desc": "Desktop app for anime, manga and films with extensions"
+ },
+ "openstreetmap": {
+  "desc": "Geocoding and open map data"
+ },
+ "nasa-api": {
+  "desc": "Space data, astronomy images and Mars weather"
+ },
+ "openweather": {
+  "desc": "Current weather, 5-day forecast, air quality and UV. Free: 1,000 calls a day"
+ },
+ "news-api": {
+  "desc": "News from 80+ sources. Free: 100 requests a day"
+ },
+ "unsplash-api": {
+  "desc": "High quality photos. Free: 50 requests an hour"
+ },
+ "timezone-db": {
+  "desc": "Time zones and daylight saving time"
+ },
+ "open-library": {
+  "desc": "Open data on books, ISBNs, authors and covers"
+ },
+ "dictionary-api": {
+  "desc": "Definitions, pronunciation and synonyms, free"
+ },
+ "hugging-face-inference": {
+  "desc": "Text, vision and audio models through an API"
+ },
+ "football-data": {
+  "desc": "European football matches, tables and statistics"
+ },
+ "open-finance-brasil": {
+  "desc": "Brazil's regulated open banking APIs. Requires user consent"
+ },
+ "public-apis": {
+  "desc": "The best known list of free public APIs, by topic"
+ },
+ "free-apis": {
+  "desc": "Search free APIs with tags, docs and examples"
+ },
+ "perplexica": {
+  "desc": "Open source AI web search, an alternative to Perplexity"
+ },
+ "open-webui": {
+  "desc": "Self-hosted chat interface for Ollama, OpenAI and local models"
+ },
+ "jan": {
+  "desc": "Desktop app that runs AI models offline"
+ },
+ "continue-dev": {
+  "desc": "Open source AI autocomplete and chat for VS Code and JetBrains"
+ },
+ "khoj": {
+  "desc": "AI second brain that searches files, notes and the web"
+ },
+ "anythingllm": {
+  "desc": "Private workspace to chat with your documents"
+ },
+ "podcastfy": {
+  "desc": "Turns articles and documents into podcasts"
+ },
+ "comfyui": {
+  "desc": "Node-based interface for generating images"
+ },
+ "onyx-app": {
+  "desc": "Enterprise search and chat connected to your tools"
+ },
+ "guppylm": {
+  "desc": "Tiny language model you can study and train"
+ },
+ "codebase-memory-mcp": {
+  "desc": "Keeps code context across agent sessions"
+ },
+ "chubbyskills": {
+  "desc": "Reusable skills for AI agents"
+ },
+ "openalice": {
+  "desc": "Trading agents framework"
+ },
+ "lux-tts": {
+  "desc": "Voice cloning from 3 seconds of audio, on CPU or GPU"
+ },
+ "awesome-llm4cybersecurity": {
+  "desc": "Research and tools on AI applied to cybersecurity"
+ },
+ "chatgpt-imagegen": {
+  "desc": "Generates images through ChatGPT"
+ },
+ "codex-orange-book": {
+  "desc": "Guide to developing with Codex"
+ },
+ "claude-reflect-system": {
+  "desc": "Helps Claude Code learn from past corrections",
+  "guide": "It gives an agent memory of its own mistakes, so it stops repeating them.\n#### How it works\n* Captures terminal errors, linter failures and your corrections.\n* Stores the error, the file context and the fix in a local SQLite database.\n* Checks that history before proposing a change.\n#### In your workflow\nWrite each error and fix in one short line, then load the relevant ones into the agent's instructions in the next session."
+ },
+ "mindchain": {
+  "desc": "Research models for reasoning and humanoid motion"
+ },
+ "agent-reach": {
+  "desc": "Gives AI agents access to read and search the internet"
+ },
+ "hive": {
+  "desc": "Runs several coding agents together on your machine",
+  "guide": "Coordinates several command line agents on your own machine.\n#### Install\nYou need Node.js 22 or newer and the agents already signed in.\n```\nnpm install -g @tt-a1i/hive\nhive\n```\n#### How it works\n* One agent leads, splits the work and writes `tasks.md`.\n* The others pick up tasks in their own terminals.\n* Coordination stays on `127.0.0.1`."
+ },
+ "brooks-lint": {
+  "desc": "AI code reviewer based on classic software books",
+  "guide": "Reviews your code and bases each comment on a classic software book.\n#### Install in Claude Code\n```\n/plugin marketplace add hyhmrright/brooks-lint\n```\n* `/brooks-lint:brooks-review` reviews the current file or diff.\n* `/brooks-lint:brooks-health` scores the project from 0 to 100.\n#### Every comment has four parts\n1. Symptom: what the code does.\n2. Source: the book and chapter.\n3. Consequence: the risk of leaving it.\n4. Remedy: the suggested change."
+ },
+ "web-check": {
+  "desc": "Full analysis of any domain: DNS, headers, TLS and technologies"
+ },
+ "open-source-web-scanners": {
+  "desc": "List of open source web security scanners"
+ },
+ "hacker-scoper": {
+  "desc": "Filters addresses that are in scope for a bug bounty program"
+ },
+ "pentest-ai": {
+  "desc": "AI assistant for authorized penetration tests"
+ },
+ "caido": {
+  "desc": "Modern web auditing proxy, an alternative to Burp Suite"
+ },
+ "obscura-sec": {
+  "desc": "Privacy and obfuscation tool"
+ },
+ "wiretapper": {
+  "desc": "Study of Wi-Fi, Bluetooth and IoT signals around you"
+ },
+ "threat-actor-usernames": {
+  "desc": "Threat intelligence on known threat actor usernames"
+ },
+ "the-osint-vault-launcher": {
+  "desc": "Opens one search across 80+ public sources",
+  "guide": "Runs in the browser and opens the same search in many public sources.\n* Search a username, IP, email, domain or phone number.\n* Spaces out requests to avoid being blocked.\n* Searches are not recorded on a server.\nUse it on your own data or on investigations you are authorized to do."
+ },
+ "pentest-search-engines": {
+  "desc": "Search engines for security research and exposure checks",
+  "guide": "#### Servers and infrastructure\n* **Shodan** (shodan.io) and **Censys** (censys.io): devices and services exposed on the internet.\n* **IVRE** (ivre.rocks): self-hosted network intelligence.\n* **Onyphe** (onyphe.io), **FOFA** (fofa.info) and **ZoomEye** (zoomeye.org): attack surface search.\n#### Threat intelligence\n* **GreyNoise** (viz.greynoise.io): separates real alerts from background noise.\n* **LeakIX** (leakix.net): services left open by mistake.\n* **SOCRadar** (socradar.io) and **Pulsedive** (pulsedive.com): external risk and indicators.\n#### Domains and certificates\n* **Netlas** (app.netlas.io), **FullHunt** (fullhunt.io) and **crt.sh** (crt.sh).\n#### Code and pages\n* **Grep.app** (grep.app), **Searchcode** (searchcode.com) and **PublicWWW** (publicwww.com).\n* **urlscan.io** (urlscan.io): shows what a page loads, safely.\n* **Vulners** (vulners.com): vulnerabilities and patches.\nUse them on systems you own or have permission to test."
+ },
+ "olares": {
+  "desc": "Personal cloud operating system you host yourself"
+ },
+ "pulse-proxmox": {
+  "desc": "Real-time monitoring for Proxmox clusters"
+ },
+ "trafexia": {
+  "desc": "Lightweight self-hosted traffic analysis"
+ },
+ "prefab": {
+  "desc": "Build data apps and workflows in Python"
+ },
+ "developer-icons": {
+  "desc": "SVG icons for development tools"
+ },
+ "awesome-design-md": {
+  "desc": "Design references for developers"
+ },
+ "humanizer": {
+  "desc": "Formats dates, sizes and durations for people to read"
+ },
+ "obsidian-mind": {
+  "desc": "Obsidian vault structured for working with AI"
+ },
+ "yutu": {
+  "desc": "Manage YouTube from the command line"
+ },
+ "pocketpaw": {
+  "desc": "Open source agent that runs on your computer"
+ },
+ "papra": {
+  "desc": "Self-hosted document archive with search and text recognition"
+ },
+ "ebook-treasure-chest": {
+  "desc": "Collection of free technical ebooks"
+ },
+ "openclaw-medical": {
+  "desc": "Medical skills for AI agents"
+ },
+ "web-tools-osint": {
+  "desc": "17 free web tools for research, such as archive.is, grep.app and urlscan.io"
+ },
+ "ossu-cs": {
+  "desc": "Free, complete computer science curriculum"
+ },
+ "coding-interview-university": {
+  "desc": "Study plan for software engineering interviews"
+ },
+ "system-design-primer": {
+  "desc": "How to design systems that scale"
+ },
+ "odin-project": {
+  "desc": "Free full-stack web development course"
+ },
+ "developer-roadmap": {
+  "desc": "Interactive roadmaps for careers in technology"
+ },
+ "data-engineering-zoomcamp": {
+  "desc": "Free, practical data engineering course"
+ },
+ "ml-for-beginners": {
+  "desc": "Microsoft's 12-week machine learning course"
+ },
+ "mlops-zoomcamp": {
+  "desc": "Free course on deploying and monitoring models"
+ },
+ "owasp-cheatsheet": {
+  "desc": "The reference for web security, by topic"
+ },
+ "book-of-secret-knowledge": {
+  "desc": "Linux, networking and command line knowledge"
+ },
+ "free-programming-books": {
+  "desc": "Free programming books in more than 40 languages"
+ },
+ "ui-ux-pro-max-skill": {
+  "desc": "Interface templates and advanced UI resources"
+ },
+ "opencut": {
+  "desc": "Open source video editor"
+ },
+ "folio": {
+  "desc": "Minimal portfolio template"
+ },
+ "godot-make-pro-2d-games": {
+  "desc": "Demos and tutorials for professional 2D games in Godot"
+ },
+ "reclip": {
+  "desc": "Lightweight video clipping and download tool"
+ },
+ "kohaku-terrarium": {
+  "desc": "Desktop interface for local development environments"
+ },
+ "waza": {
+  "desc": "Skills for everyday engineering habits"
+ },
+ "markdown-viewer-skills": {
+  "desc": "Richer rendering for Markdown documents"
+ },
+ "generative-manim": {
+  "desc": "Creates math animations with AI and Manim"
+ },
+ "ministack": {
+  "desc": "Lightweight local cloud services for development"
+ },
+ "swingmx": {
+  "desc": "Self-hosted music player and server"
+ },
+ "rapidapi-free-list": {
+  "desc": "Directory of free APIs on RapidAPI"
+ },
+ "vibecoding-waitlist": {
+  "desc": "Free services for collecting waitlist emails"
+ },
+ "dsacademy-realtime-apis": {
+  "desc": "Five free APIs with real-time data"
+ },
+ "weather-api": {
+  "desc": "Real-time weather, 14-day forecast and history"
+ },
+ "weatherbit-api": {
+  "desc": "Weather history, current data and forecasts"
+ },
+ "gnews-api": {
+  "desc": "Simple API for searching world news"
+ },
+ "current-news-api": {
+  "desc": "World news updated by the minute, by region and language"
+ },
+ "nyt-api": {
+  "desc": "Articles, book reviews and archives from The New York Times"
+ },
+ "gemini-api": {
+  "desc": "Google's multimodal AI models"
+ },
+ "claude-api": {
+  "desc": "API for Anthropic's Claude models"
+ },
+ "grok-api": {
+  "desc": "API for xAI's Grok models"
+ },
+ "football-data-org": {
+  "desc": "Public football data: matches, tables and squads"
+ },
+ "nba-api": {
+  "desc": "Python client for NBA.com statistics"
+ },
+ "espn-api": {
+  "desc": "Sports results and schedules"
+ },
+ "nfse-api-federal": {
+  "desc": "Official documentation for Brazil's electronic service invoice"
+ },
+ "sped-nfe": {
+  "desc": "PHP library for issuing Brazilian electronic invoices",
+  "guide": "Talks directly to the tax authority of every Brazilian state: builds the XML, signs it and checks the protocol.\n#### Install\n```\ncomposer require nfephp-org/sped-nfe\n```\n#### Sign with a digital certificate\n```\n$pfx = file_get_contents('path/to/certificate.pfx');\n$certificate = Certificate::readPfx($pfx, $password);\n$tools = new Tools($configJson, $certificate);\n```\nSet `tpAmb` to 2 for testing and 1 for production.\n#### In a real system\nThe tax service is slow and synchronous. Send invoices from a separate worker with a queue, so the app never waits for it."
+ },
+ "tecnospeed-ferramentas": {
+  "desc": "Free tools for Brazilian tax software developers",
+  "guide": "* **SEFAZ monitor**: shows whether a state's tax service is down, so you know the failure is not yours.\n* **XML validator and DANFE viewer**: checks invoices against the official schema and renders the PDF.\n* **Certificate converter**: turns a `.pfx` into `.key` and `.crt`."
+ },
+ "free-for-dev": {
+  "desc": "Cloud services, databases and APIs with free tiers",
+  "guide": "#### Where to start\n* **Hosting**: Vercel, Netlify, Render or Railway.\n* **Databases**: Supabase, Neon or MongoDB Atlas.\n* **Email**: Resend.\n* **DNS, CDN and protection**: Cloudflare.\n#### A zero-cost first version\nFront end on Vercel, database on Supabase, email with Resend and DNS on Cloudflare. Check the current limits before you depend on them."
+ },
+ "brasilapi": {
+  "desc": "Free Brazilian public data: postal codes, banks, holidays and rates",
+  "guide": "No key and no sign-up.\n#### Example\n```\nfetch('https://brasilapi.com.br/api/cep/v2/01001000')\n  .then(res => res.json())\n  .then(data => console.log(data));\n```\n#### Main endpoints\n* `/api/cep/v2/{cep}`: address by postal code\n* `/api/feriados/v1/{year}`: national holidays\n* `/api/taxas/v1`: official rates, such as Selic and CDI\n* `/api/banks/v1`: banks\n* `/api/ddd/v1/{ddd}`: cities by area code\n* `/api/pix/v1/participants`: institutions that use Pix\n* `/api/registrobr/v1/{domain}`: `.br` domains\n* `/api/ncm/v1`: Mercosur product codes\n* `/api/ibge/uf/v1`: states"
+ },
+ "knowledge-catalog-okf": {
+  "desc": "Google Cloud's format for knowledge that people and agents can read",
+  "guide": "A folder of Markdown files that both people and AI agents can read.\n#### Structure\n```\nmy-bundle/\n  index.md\n  log.md\n  concept.md\n  category/\n    index.md\n    concept.md\n```\n#### Each concept\nStarts with YAML between `---` lines. `type` is required; `title`, `description`, `resource`, `tags` and `timestamp` help agents find it. The rest is free Markdown."
+ },
+ "optimizer-duck": {
+  "desc": "Portable Windows optimizer with privacy controls",
+  "guide": "#### Before anything\nCreate a system restore point: press `Win + R`, type `systempropertiesprotection`, press Enter and click Create.\n#### What to change\n* **Privacy**: turn off telemetry and the advertising ID.\n* **Performance**: adjust process priority and network limits.\n* **Clean up**: remove preinstalled apps you do not use."
+ },
+ "ponytail": {
+  "desc": "Keeps AI agents from writing more code than needed",
+  "guide": "Makes an AI agent stop and think before writing code.\n#### The ladder\n1. Is it needed now? If not, drop it.\n2. Does the language already do it?\n3. Does the browser or system already do it?\n4. Is there a library already installed?\n5. Does one line solve it?\n6. Only then, write the least code that works.\n#### Leave a note\n```\n<!-- ponytail: the browser already does this -->\n<input type=\"date\">\n```"
+ },
+ "gourmet-codegen": {
+  "desc": "Step-by-step method for building backends with AI",
+  "guide": "#### Principles\n* Keep business rules apart from the database and the framework.\n* Protect routes with tokens.\n* Track database changes with migrations.\n* Test the use cases.\n#### Ask for one step at a time\n1. Entities, with no database.\n2. Use cases and contracts.\n3. Database, migrations and authentication.\n4. Routes and controllers.\n5. Tests.\n#### Check it yourself\nSecrets only in `.env`, no stack traces in production, and no database code inside the business rules."
+ },
+ "testing-jest": {
+  "desc": "Unit testing pattern for Next.js with Jest",
+  "guide": "#### Setup\n* `jest.config.ts` uses `next/jest`.\n* `jest.setup.ts` imports `@testing-library/jest-dom`.\n* Scripts: `test`, `test:watch` and `test:coverage`.\n#### What to test first\n* Who can access each area.\n* Labels and terms that change by type of business.\n* Prices and plans.\n#### Tips\nStart with pure logic, not visual tests. Do not change production code beyond what makes it testable."
+ },
+ "proteus": {
+  "desc": "Structured vulnerability research for Claude Code and Codex",
+  "guide": "Security research on your own code, with local history.\n* Helps the agent think through how an attack would happen.\n* Records findings in a local database, so it does not repeat work.\n* Nothing confidential leaves your network.\n#### Install in Claude Code\n```\n/plugin marketplace add rafabd1/Proteus\n```\nNeeds Node.js 24 or newer. Findings are saved in `.proteus.db`."
+ },
+ "callmebot": {
+  "desc": "Free WhatsApp alerts to your own phone",
+  "guide": "#### Register, once\n1. Add the number shown on the official site to your contacts.\n2. Send: `I allow callmebot to send me messages`.\n3. The bot replies with your API key.\n#### Send an alert\n```\ncurl \"https://api.callmebot.com/whatsapp.php?phone=[number]&text=Deploy+finished&apikey=[key]\"\n```\nIt only sends to your own number. Do not include private data."
+ },
+ "socraticode": {
+  "desc": "Local server that helps agents understand large codebases",
+  "guide": "* Splits code by class and function, not by size.\n* Combines keyword and meaning-based search.\n* Shows what breaks if you change something.\n#### Start\n```\ndocker compose up -d\n```\nThen register the server in Claude Code and mount your project folder."
+ },
+ "open-mock": {
+  "desc": "49 realistic chat and notification mockups",
+  "guide": "* **Presentations**: show alerts without exposing a real customer.\n* **Documentation**: clear images made from text.\n* **Prototypes**: agree on a flow before building it.\nAlways label them as examples. Never present a mockup as a real conversation."
+ },
+ "understand-anything": {
+  "desc": "Turns a codebase into an interactive knowledge graph",
+  "guide": "#### Commands\n* `/understand` maps the project.\n* `/understand-knowledge --wiki <path>` turns a wiki into a graph.\n* `/understand-diff` shows what your change affects before you push.\nFollow the official repository to install it, and read the script before running it."
+ },
+ "claude-skills-collection": {
+  "desc": "Open collection of skills for Claude and Claude Code",
+  "guide": "204 skills in 13 categories.\n* **engineering/tdd**: a disciplined test-first loop.\n* **productivity/grill-me**: questions your plan before you code.\n* **productivity/caveman**: short answers that save tokens.\n* **productivity/handoff**: summarizes the session for the next agent.\n#### Use one\nCopy its `.md` file to `.agents/skills/[name]/SKILL.md` in your project."
+ },
+ "architecture-manual": {
+  "desc": "Practical decisions on caching, resilience and data modeling",
+  "guide": "#### Cache\nUse it for data read ten times more than written. Always set an expiry: from 5 minutes to 24 hours.\n#### Resilience\n* **Circuit breaker**: stop calling a service that is failing.\n* **Retries**: wait longer each time, with some randomness.\n#### Data\n* **Cassandra**: very high write volume, no joins.\n* **MongoDB**: nested data that changes shape.\n* **Over a million rows**: load in batches or with `COPY`, never one by one."
+ },
+ "yt-dlp": {
+  "desc": "Command line media downloader for over 1,700 sites",
+  "guide": "Needs Python 3.10 or newer, and FFmpeg to join audio and video.\n#### Install\n```\npython3 -m pip install -U yt-dlp\n```\n#### Best quality\n```\nyt-dlp -f \"bv+ba\" \"URL\"\n```\n#### Audio only\n```\nyt-dlp -x --audio-format mp3 \"URL\"\n```\nDownload only what you have the right to keep."
+ },
+ "stirling-pdf": {
+  "desc": "Self-hosted PDF tools: merge, edit, convert and recognize text",
+  "guide": "Sensitive documents never leave your network.\n#### Install\n```\ndocker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf\n```\n#### Useful for\n* Joining receipts into one file, signing and covering private data.\n* Making scanned PDFs searchable."
+ },
+ "homepage": {
+  "desc": "Dashboard for the status of your servers and services",
+  "guide": "Reads Docker labels, so services appear without manual setup.\n* **At work**: ERP, monitoring and databases on one page.\n* **At home**: Pi-hole, Plex and downloads."
+ },
+ "localsend": {
+  "desc": "Sends files between devices on the same network, with no internet",
+  "guide": "Open the app on both devices and they find each other. Files travel encrypted over the local network.\nGood for large files between computers without using the office internet."
+ },
+ "appflowy": {
+  "desc": "Open source alternative to Notion with local AI",
+  "guide": "Works offline and connects to local models through Ollama.\nGood for an internal wiki: manuals, onboarding, database schemas and incident steps."
+ },
+ "immich": {
+  "desc": "Self-hosted photo backup with smart search",
+  "guide": "* Search photos by describing them.\n* Groups people automatically.\n#### Careful\nIt changes quickly. Never use it as your only backup. Keep 3 copies, on 2 kinds of storage, with 1 in another place."
+ },
+ "reactive-resume": {
+  "desc": "Free resume builder with live preview",
+  "guide": "Creates the PDF in your browser. You can connect your own OpenAI, Gemini or Anthropic key for writing suggestions."
+ },
+ "whisper": {
+  "desc": "Speech recognition and translation in 99 languages, offline",
+  "guide": "Needs Python, PyTorch and FFmpeg.\n#### Install\n```\npip install -U openai-whisper\n```\n#### Which model\n* `tiny` and `base`: about 1 GB of memory, fast, less accurate.\n* `large-v3`: best result, needs 10 GB or more.\nGood for turning long meetings into documentation at no cost per minute."
+ },
+ "n8n": {
+  "desc": "Visual workflow automation with hundreds of integrations",
+  "guide": "Visual blocks and code in the same flow.\n* **AI agents** with access to your database and tools.\n* **Stock sync** between a shop and your own system.\n#### In production\nUse the image `docker.n8n.io/n8nio/n8n`. For heavy use, turn on queue mode with Redis."
+ },
+ "firecrawl": {
+  "desc": "Turns websites into clean Markdown or JSON for AI",
+  "guide": "* Removes menus and pop-ups, keeping the content.\n* Returns typed JSON when you give it a schema.\n* Works with coding agents through MCP.\nRespect each site's terms and limits."
+ },
+ "trellis": {
+  "desc": "Keeps Claude Code context between sessions",
+  "guide": "Creates a `.trellis/` folder with tasks, rules and progress, so a new session starts where the last one stopped.\n#### Start\n```\ntrellis init\n```\nThen follow the cycle: plan, build, check and write down what you learned."
+ },
+ "app-models": {
+  "desc": "Our standards for desktop, mobile and hybrid apps",
+  "guide": "#### What we use\n* **Desktop**: Tauri with Next.js and Tailwind.\n* **Mobile**: React Native with Expo.\n* **Hybrid**: Next.js PWA with Capacitor.\n#### Security\n* Keep secrets in the system's own secure storage.\n* Pin certificates for financial data.\n* Never expose shell access to the interface.\n* Use a strict content security policy."
+ },
+ "librepods": {
+  "desc": "AirPods features on Linux and Android",
+  "guide": "Noise control, ear detection and exact battery level, plus head gestures. Useful if you work on Linux and own AirPods."
+ },
+ "pixelrag": {
+  "desc": "Search documents as images, keeping tables and layout",
+  "guide": "Takes a picture of each page and lets the model read the image, so tables and charts survive.\n#### With Claude Code\n```\nuv tool install pixelrag\nclaude plugin marketplace add StarTrail-org/PixelRAG\nclaude plugin install pixelbrowse@pixelrag-plugins\n```"
+ },
+ "arcdlp": {
+  "desc": "Private desktop app for downloading video and audio",
+  "guide": "Uses yt-dlp on your own computer, with no telemetry and none of the ads found on converter sites."
+ },
+ "clean-architecture-dotnet": {
+  "desc": "Clean Architecture starter for .NET",
+  "guide": "Keeps Domain, Application, Infrastructure and Web apart from day one. Comes with dependency injection and Entity Framework Core."
+ },
+ "profile-readme-generator": {
+  "desc": "Visual builder for GitHub profile READMEs",
+  "guide": "Build a visual README without memorizing badge syntax."
+ },
+ "joypad-os": {
+  "desc": "Firmware that connects modern controllers to retro consoles",
+  "guide": "Turns low-cost boards such as RP2040 and ESP32 into controller adapters. Example: a PS4 controller on a Nintendo 64."
+ },
+ "pytube-downloader": {
+  "desc": "Simple desktop app for saving YouTube videos and playlists",
+  "guide": "Saves whole course playlists to watch offline, without the terminal. Download only what you have the right to keep."
+ },
+ "design-md": {
+  "desc": "Google Labs format that teaches design systems to AI agents",
+  "guide": "Combines YAML (colors and fonts) with Markdown (why and where to use them), so agents follow your brand and keep text readable."
+ },
+ "whatsapp-api": {
+  "desc": "Node.js REST API for WhatsApp messages, with queues",
+  "guide": "Separates receiving a request from sending the message, which keeps it stable.\n#### Careful\nIt goes against WhatsApp's terms and can get a number banned. Use it only for study."
+ },
+ "altstore": {
+  "desc": "Alternative app store for iOS without jailbreak",
+  "guide": "Signs apps with your own free Apple ID and renews them over Wi-Fi from your computer, so they do not expire after 7 days."
+ },
+ "face-recognition-sdk": {
+  "desc": "On-premise face recognition for Windows and Linux",
+  "guide": "Runs fully offline, for example for door access or time clocks. Face data is sensitive: get consent and follow your local privacy law."
+ },
+ "sparkle": {
+  "desc": "Windows tuning and DNS manager with a visual interface",
+  "guide": "Puts Windows repair commands (sfc, chkdsk and cleanmgr) and DNS settings in one visual place."
+ },
+ "claude-bug-bounty": {
+  "desc": "Claude Code automations for bug bounty research",
+  "guide": "Skills and prompts based on real reports, for finding flaws from the terminal. Only test programs that authorize you."
+ },
+ "skillkit": {
+  "desc": "Write a skill once, use it across dozens of AI agents",
+  "guide": "Write a skill in Node.js and use it in more than 30 agents. Good for teams where each person uses a different tool."
+ },
+ "go-whatsapp-web-multidevice": {
+  "desc": "Lightweight WhatsApp REST API in Go",
+  "guide": "Uses little memory. Includes webhooks and sticker conversion. It is unofficial, so the number can be banned."
+ },
+ "scrcpy-gui": {
+  "desc": "Visual interface for mirroring Android screens",
+  "guide": "Adjust quality, resolution and rotation visually, or use the phone as a webcam."
+ },
+ "fast-alpr": {
+  "desc": "Fast license plate recognition",
+  "guide": "Reads many plate formats, on CPU, GPU or a Raspberry Pi. Plates can identify people, so follow your local privacy law."
+ },
+ "exercises-dataset": {
+  "desc": "1,324 exercises with animations and instructions",
+  "guide": "JSON with muscle groups, equipment, images and steps in several languages.\n#### License\nFor education and non-commercial research only. The images belong to ExerciseDB (AscendAPI). A paid app needs its own images or a commercial license."
+ },
+ "restudy": {
+  "desc": "Study platform with AI quizzes, flashcards and Pomodoro",
+  "guide": "Brazilian platform. Turns PDFs and text into quizzes and spaced repetition cards, with a Pomodoro timer and study calendar."
+ },
+ "seanime": {
+  "desc": "Media server for your local anime and manga library",
+  "guide": "Tracks progress through AniList and plays video with advanced subtitles and upscaling. Use it with files you have the right to keep."
+ },
+ "erpnext": {
+  "desc": "Complete open source ERP for finance, manufacturing and stock",
+  "guide": "Accounting, stock, manufacturing, assets and projects, built with Python and Vue. A great reference for modeling a business system."
+ },
+ "mineru": {
+  "desc": "Converts PDF, DOCX and PPTX into structured Markdown and JSON",
+  "guide": "Handles columns, scans, tables and formulas. Runs offline, on CPU or GPU."
+ },
+ "voicebox": {
+  "desc": "Local voice studio for speech and dictation",
+  "guide": "Speech in 23 languages, dictation with Whisper, and a server that lets agents talk to you. Only clone a voice with that person's permission."
+ },
+ "ai-website-cloner-template": {
+  "desc": "Rebuilds a site's interface as clean code with Claude Code",
+  "guide": "The agent reads colors, spacing and type, then rebuilds the page in components. Use it on your own sites or to study, not to copy someone else's brand."
+ },
+ "anthropic-cybersecurity-skills": {
+  "desc": "Large open library of cybersecurity skills for AI agents",
+  "guide": "817 skills mapped to MITRE ATT&CK and NIST, for auditing and forensics. Use them on systems you are authorized to test."
+ },
+ "agent-native": {
+  "desc": "Framework for SaaS apps built around AI agents"
+ },
+ "astryx": {
+  "desc": "Meta's design system, readable by people and agents",
+  "guide": "Built by Meta with React and StyleX. Accessible components, themes, and a `swizzle` command to copy a component into your project."
+ },
+ "obsidian-smart2brain": {
+  "desc": "Connects AI assistants to your Obsidian notes, privately",
+  "guide": "Chat with your notes and get links to the originals. With Ollama, nothing leaves your computer."
+ },
+ "applier-in": {
+  "desc": "Automates LinkedIn job applications",
+  "guide": "Fills in repeated Easy Apply forms.\n#### Careful\nAutomation goes against LinkedIn's terms and can suspend your profile. Use it only to study how it works."
+ },
+ "flipoff": {
+  "desc": "Split-flap airport display in the browser, with sound",
+  "guide": "Plain JavaScript, no dependencies. Good for a decorative screen."
+ },
+ "wififorge": {
+  "desc": "Virtual Wi-Fi lab for learning security without hardware",
+  "guide": "Docker lab with virtual access points, for learning about WEP, WPA, WPA2, WPA3 and WPS legally and without extra hardware."
+ },
+ "traceix": {
+  "desc": "Security checks on files for AI coding agents",
+  "guide": "Lets agents such as Cursor and Cline check a file's reputation before running it."
+ },
+ "awesome-cv": {
+  "desc": "Clean LaTeX template for resumes and cover letters",
+  "guide": "Easy colors and fonts. Export to PDF with XeTeX or LuaTeX."
+ },
+ "alexandria-audiobook": {
+  "desc": "Turns text into audiobooks with several AI voices",
+  "guide": "Assigns a voice to each character, adds sounds such as laughter, and exports M4B with chapters. Runs locally on a GPU."
+ },
+ "invio": {
+  "desc": "Minimal self-hosted invoicing",
+  "guide": "Public invoice links, change history, PDF export and two-factor sign-in. Built with SvelteKit and Docker."
+ },
+ "t3mp3st": {
+  "desc": "Study of multi-agent security simulation",
+  "guide": "Shows how several AI assistants could test an application's defenses.\n#### Careful\nOnly in simulated environments, or with written permission."
+ }
+}
